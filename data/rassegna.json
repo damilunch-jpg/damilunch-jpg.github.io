@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-11-28T12:51:54+01:00",
+  "aggiornato": "2026-11-28T21:09:57+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -12,7 +12,7 @@
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 1
+      "nuove": 4
     },
     {
       "id": "ilcaffe",
@@ -47,6 +47,18 @@
       ]
     },
     {
+      "url": "https://www.latinacorriere.it/truffe-agli-anziani-i-carabinieri-a-villa-tommasini-a-terracina",
+      "titolo": "Truffe agli anziani: i carabinieri a Villa Tommasini a Terracina",
+      "anteprima": "Un importante momento di vicinanza e sensibilizzazione per la sicurezza della terza età si è tenuto ieri pomeriggio presso il Centro Sociale “Villa Tommasini” di Terracina. Circa 50 anziani hanno partecipato all’incontro organizzato dall’arma dei…",
+      "data": "2026-11-28",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "terracina"
+      ]
+    },
+    {
       "url": "https://www.latinatoday.it/attualita/trasporto-pubblico-cori-rocca-massima-orari.html",
       "titolo": "Trasporto pubblico, cambiano gli orari delle linee tra Cori e Rocca Massima",
       "anteprima": "Astral Spa ha annunciato che, a partire da lunedì 30 novembre 2026, entreranno in vigore alcuni aggiornamenti agli orari delle linee CO1CIRC, relativa alla circolare di Cori, e CRMS",
@@ -60,9 +72,83 @@
       ]
     },
     {
+      "url": "https://www.latinacorriere.it/sezze-torna-il-mercatino-di-natale-del-centro-diurno-carla-tamantini",
+      "titolo": "Sezze, torna il Mercatino di Natale del Centro diurno “Carla Tamantini”",
+      "anteprima": "Un appuntamento che unisce creatività, solidarietà e senso di appartenenza. Torna a Sezze il tradizionale Mercatino di Natale del Centro diurno “Carla Tamantini”, in programma per mercoledì 2 e venerdì 4 dicembre, dalle 9:30 alle 11:30, presso il…",
+      "data": "2026-11-28",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "sezze"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/roccagorga-pascolo-illegale-sul-bosco-bruciato-multato-lallevatore",
+      "titolo": "Roccagorga, pascolo illegale sul bosco bruciato: multato l’allevatore",
+      "anteprima": "Sorpreso un gregge di capre a pascolare senza alcuna custodia all’interno di un’area boscata già devastata dalle fiamme. È quanto accertato nei giorni scorsi dai carabinieri forestali del nucleo di Priverno durante un controllo ambientale in…",
+      "data": "2026-11-28",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "priverno",
+        "roccagorga"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/11/28/pascolo-abusivo-in-area-percorsa-da-un-incendio-allevatore-multato-a-roccagorga",
+      "titolo": "Pascolo abusivo in area percorsa da un incendio, allevatore multato a Roccagorga",
+      "anteprima": "Nei giorni scorsi, a seguito di un’attività di controllo ambientale in località La Selva, nel Comune di Roccagorga, i carabinieri del nucleo forestale di Priverno hanno accertato la presenza di un gregge di capre al pascolo senza custode in un’area…",
+      "data": "2026-11-28",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "priverno",
+        "roccagorga"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/economia/giovani-imprenditori-intelligenza-artificiale-confronto-cori.html",
+      "titolo": "I giovani imprenditori si confrontano su AI, trasformazione digitale e cybersicurezza",
+      "anteprima": "Incontro a Cori con il gruppo dei giovani imprenditori di Unindustria",
+      "data": "2026-11-28",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cori"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/11/28/fucile-con-matricola-abrasa-in-camera-60enne-di-sezze-arrestato",
+      "titolo": "Fucile con matricola abrasa in camera, 60enne di Sezze arrestato",
+      "anteprima": "Nella mattinata do venerdì, a Sezze, i carabinieri della Stazione locale hanno tratto in arresto in flagranza di reato un 60enne del posto, ritenuto responsabile di detenzione di arma clandestina. Inoltre, l’indagato è stato deferito in stato di…",
+      "data": "2026-11-28",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "sezze"
+      ]
+    },
+    {
       "url": "https://www.latinacorriere.it/cisterna-supera-il-72-di-differenziata-a-palazzo-caetani-il-punto-sui-risultati",
       "titolo": "Cisterna, supera il 72% di differenziata: a Palazzo Caetani il punto sui risultati",
       "anteprima": "Oltre il 72% di raccolta differenziata, un servizio porta a porta esteso a tutto il territorio comunale e nuovi investimenti in innovazione e organizzazione. Sono i risultati raggiunti da Cisterna Ambiente, al centro dell’evento “Thematic Review…",
+      "data": "2026-11-28",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/cisterna-volley-sfida-salvezza-a-pordenone-mercoledi-ce-la-lube",
+      "titolo": "Cisterna Volley, sfida salvezza a Pordenone. Mercoledì c’è la Lube",
+      "anteprima": "Di Francesco Marigliani. Seconda trasferta di fila per il Cisterna Volley, stavolta ospite della neo promossa Tinet Prata di Pordenone. I pontini devono trovare in fretta una quadra e rimettersi in carreggiata, con la classifica che inizia a vedere…",
       "data": "2026-11-28",
       "testata": "latinacorriere",
       "testataNome": "Latina Corriere",
