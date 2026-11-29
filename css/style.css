@@ -1368,9 +1368,68 @@ body[data-page="forum"] h1 {
   font-size: 0.88rem;
 }
 
-.forum-msg p {
+.forum-msg p,
+.forum-testo {
   margin: 0;
   white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.forum-testo a {
+  text-decoration: underline;
+}
+
+.forum-piccolo {
+  font-size: 0.85rem;
+}
+
+.forum-grande {
+  font-size: 1.25rem;
+}
+
+.forum-titolo {
+  display: block;
+  font-size: 1.35rem;
+  font-weight: 800;
+  line-height: 1.25;
+  margin: 0.15rem 0;
+}
+
+.forum-strumenti {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0.35rem 0 0.2rem;
+}
+
+.forum-strumenti select {
+  width: auto;
+  max-width: 9rem;
+}
+
+.forum-aiuto {
+  margin: 0 0 0.45rem;
+  color: var(--testo-soft);
+  font-size: 0.88rem;
+}
+
+.forum-scrivi {
+  min-height: 8rem;
+  max-width: 40rem;
+  padding: 0.55rem 0.65rem;
+  border: 1px solid var(--bordo);
+  border-radius: 8px;
+  background: var(--bianco);
+}
+
+.forum-anteprima {
+  max-width: 40rem;
+  margin-top: 0.55rem;
+  padding: 0.7rem 0.8rem;
+  border: 1px dashed var(--bordo);
+  border-radius: 8px;
+  background: var(--sfondo);
 }
 
 .forum-schede {
