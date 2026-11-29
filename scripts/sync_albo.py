@@ -47,6 +47,8 @@ ROME_SLOTS = {
     (1, 0): "retry",
     (2, 30): "retry",
     (4, 0): "retry",
+    # Se i ritenti non sono arrivati all'invio, alle 13:00 si manda comunque l'email.
+    (13, 0): "email",
 }
 
 DATE_RE = re.compile(r"\b(\d{2})[./-](\d{2})[./-](\d{4})\b")
@@ -71,8 +73,9 @@ def output(name: str, value: str) -> None:
 def scheduled_mode(schedule: str, offset_hours: float):
     """Traduce il cron UTC nell'orario di Roma con l'offset attuale (CET/CEST).
 
-    Ritorna "full", "retry" oppure None se questo cron, con l'ora legale di
-    oggi, non corrisponde a uno degli orari previsti.
+    Ritorna "full" (00:00, primo giro), "retry" (01:00, 02:30, 04:00),
+    "email" (13:00, solo invio di riserva) oppure None se questo cron,
+    con l'ora legale di oggi, non corrisponde a uno degli orari previsti.
     """
     parts = (schedule or "").split()
     if len(parts) < 2:
@@ -1444,11 +1447,21 @@ def write_outputs(comuni_state: dict):
 
 def main(argv):
     plan = run_plan()
+    if plan == "email":
+        print("Ore 13:00 a Roma: nessuna nuova lettura. Si invia l'email solo se manca ancora.")
+        output("procedi", "email")
+        output("giro", "fallback")
+        return 0
     if plan is None:
-        print("Questo cron non cade in una finestra prevista (00:00, 01:00, 02:30, 04:00 ora di Roma): ignorato.")
+        print("Questo cron non cade in una finestra prevista (00:00, 01:00, 02:30, 04:00, 13:00 ora di Roma): ignorato.")
         output("procedi", "false")
+        output("giro", "")
         return 0
     output("procedi", "true")
+    if plan == "full" and os.environ.get("GITHUB_EVENT_NAME") == "schedule":
+        output("giro", "primo")
+    else:
+        output("giro", "successivo")
     only = ""
     if "--only" in argv:
         only = argv[argv.index("--only") + 1]

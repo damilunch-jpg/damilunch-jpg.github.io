@@ -12,10 +12,13 @@ import os
 import smtplib
 import ssl
 import subprocess
+from datetime import datetime
 from email.message import EmailMessage
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
+ROME = ZoneInfo("Europe/Rome")
 MARCATORE = "<!-- albo-email-inviata -->"
 
 
@@ -40,6 +43,21 @@ def corpo_release(tag: str) -> str | None:
     except json.JSONDecodeError:
         return None
     return data.get("body") or ""
+
+
+def tag_di_oggi() -> str:
+    return "albo-" + datetime.now(ROME).date().isoformat()
+
+
+def decidi_invio(giro: str, ha_zip_nuovo: bool, note: str | None) -> str:
+    """salta_primo, salta_gia, invia o niente. Non contatta la rete."""
+    if giro == "primo":
+        return "salta_primo"
+    if note is not None and gia_inviata(note):
+        return "salta_gia"
+    if ha_zip_nuovo or note is not None:
+        return "invia"
+    return "niente"
 
 
 def segna_inviata(tag: str, body: str) -> None:
@@ -86,35 +104,51 @@ def main() -> int:
         testo += f"Zip: {zip_url or '(link non disponibile)'}\n"
         msg.set_content(testo)
     else:
+        giro = (os.environ.get("GIRO") or "").strip()
+        info = {}
         riepilogo_path = ROOT / "dist" / "riepilogo.json"
-        if not riepilogo_path.exists():
-            print("Nessun riepilogo: invio saltato")
-            return 0
-        info = json.loads(riepilogo_path.read_text(encoding="utf-8"))
-        if info.get("pubblica") is False:
-            print("Zip non pubblicato: email non inviata")
-            return 0
-        if not info.get("zip"):
-            print("Nessun atto nuovo: email non inviata")
-            return 0
-        tag = info.get("tag") or ""
+        if riepilogo_path.exists():
+            try:
+                info = json.loads(riepilogo_path.read_text(encoding="utf-8"))
+            except json.JSONDecodeError:
+                info = {}
+        ha_zip_nuovo = bool(info.get("zip")) and info.get("pubblica") is not False
+        tag = (info.get("tag") if ha_zip_nuovo else "") or tag_di_oggi()
         note = corpo_release(tag)
-        if note is not None and gia_inviata(note):
+        scelta = decidi_invio(giro, ha_zip_nuovo, note)
+        if scelta == "salta_primo":
+            print("Primo giro della giornata (Roma): aggiorno solo lo zip, senza email.")
+            return 0
+        if scelta == "salta_gia":
             print(f"Email già inviata per {tag}: non la reinvio.")
             return 0
+        if scelta == "niente":
+            print(f"Nessuna release {tag} e nessuno zip nuovo: email non inviata.")
+            return 0
+        repo = (os.environ.get("GITHUB_REPOSITORY") or "damilunch-jpg/damilunch-jpg.github.io").strip()
+        if not release:
+            release = f"https://github.com/{repo}/releases/tag/{tag}"
+        if not zip_url:
+            zip_url = f"https://github.com/{repo}/releases/download/{tag}/{tag}.zip"
         giorno = tag.replace("albo-", "")
         msg["Subject"] = f"Albo pretorio – atti del {giorno}"
-        testo = (
-            "Zip degli atti nuovi degli albi pretori sincronizzati. "
-            "Il file non è allegato: si scarica dai link qui sotto.\n\n"
-            f"Atti: {info.get('atti', 0)}\n"
-            f"Documenti scaricati: {info.get('documenti', 0)}\n"
-            f"Atti senza file (documento non pubblico senza login): {info.get('senza_file', 0)}\n"
-        )
-        if release:
-            testo += f"\nRelease: {release}\n"
-        if zip_url:
-            testo += f"Zip: {zip_url}\n"
+        if ha_zip_nuovo:
+            testo = (
+                "Zip degli atti nuovi degli albi pretori sincronizzati. "
+                "Il file non è allegato: si scarica dai link qui sotto.\n\n"
+                f"Atti: {info.get('atti', 0)}\n"
+                f"Documenti scaricati: {info.get('documenti', 0)}\n"
+                f"Atti senza file (documento non pubblico senza login): {info.get('senza_file', 0)}\n"
+            )
+        else:
+            pulite = (note or "").replace(MARCATORE, "").strip()
+            testo = (
+                "Zip degli atti nuovi degli albi pretori sincronizzati. "
+                "Il file non è allegato: si scarica dai link qui sotto.\n\n"
+            )
+            if pulite:
+                testo += pulite + "\n"
+        testo += f"\nRelease: {release}\nZip: {zip_url}\n"
         testo += (
             "\nDentro lo zip ci sono indice.csv e PROMPT.txt. "
             "Il prompt si può incollare in ChatGPT insieme ai documenti: è un primo filtro, non una consulenza legale.\n"
@@ -130,17 +164,18 @@ def main() -> int:
         print(f"Invio non riuscito: {exc.__class__.__name__}: {exc}")
         return 1
     if not prova:
-        tag = ""
+        tag = tag_di_oggi()
         riepilogo_path = ROOT / "dist" / "riepilogo.json"
         if riepilogo_path.exists():
             try:
-                tag = json.loads(riepilogo_path.read_text(encoding="utf-8")).get("tag") or ""
+                trovato = json.loads(riepilogo_path.read_text(encoding="utf-8")).get("tag") or ""
+                if trovato:
+                    tag = trovato
             except json.JSONDecodeError:
-                tag = ""
-        if tag:
-            note = corpo_release(tag)
-            if note is not None:
-                segna_inviata(tag, note)
+                pass
+        note = corpo_release(tag)
+        if note is not None:
+            segna_inviata(tag, note)
     print("Email di prova inviata" if prova else "Email inviata")
     return 0
 
