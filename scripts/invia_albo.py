@@ -11,10 +11,49 @@ import json
 import os
 import smtplib
 import ssl
+import subprocess
 from email.message import EmailMessage
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+MARCATORE = "<!-- albo-email-inviata -->"
+
+
+def gia_inviata(body: str) -> bool:
+    return MARCATORE in (body or "")
+
+
+def corpo_release(tag: str) -> str | None:
+    if not tag:
+        return None
+    result = subprocess.run(
+        ["gh", "release", "view", tag, "--json", "body"],
+        check=False,
+        capture_output=True,
+        text=True,
+    )
+    if result.returncode != 0:
+        print((result.stderr or result.stdout or "release non letta").strip())
+        return None
+    try:
+        data = json.loads(result.stdout or "{}")
+    except json.JSONDecodeError:
+        return None
+    return data.get("body") or ""
+
+
+def segna_inviata(tag: str, body: str) -> None:
+    if gia_inviata(body):
+        return
+    notes = (body or "").rstrip() + "\n\n" + MARCATORE + "\n"
+    result = subprocess.run(
+        ["gh", "release", "edit", tag, "--notes", notes],
+        check=False,
+        capture_output=True,
+        text=True,
+    )
+    if result.returncode != 0:
+        print((result.stderr or result.stdout or "marcatore non salvato").strip())
 
 
 def main() -> int:
@@ -59,6 +98,10 @@ def main() -> int:
             print("Nessun atto nuovo: email non inviata")
             return 0
         tag = info.get("tag") or ""
+        note = corpo_release(tag)
+        if note is not None and gia_inviata(note):
+            print(f"Email già inviata per {tag}: non la reinvio.")
+            return 0
         giorno = tag.replace("albo-", "")
         msg["Subject"] = f"Albo pretorio – atti del {giorno}"
         testo = (
@@ -86,6 +129,18 @@ def main() -> int:
     except Exception as exc:
         print(f"Invio non riuscito: {exc.__class__.__name__}: {exc}")
         return 1
+    if not prova:
+        tag = ""
+        riepilogo_path = ROOT / "dist" / "riepilogo.json"
+        if riepilogo_path.exists():
+            try:
+                tag = json.loads(riepilogo_path.read_text(encoding="utf-8")).get("tag") or ""
+            except json.JSONDecodeError:
+                tag = ""
+        if tag:
+            note = corpo_release(tag)
+            if note is not None:
+                segna_inviata(tag, note)
     print("Email di prova inviata" if prova else "Email inviata")
     return 0
 

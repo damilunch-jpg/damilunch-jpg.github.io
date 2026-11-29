@@ -60,6 +60,14 @@ def now_iso() -> str:
     return datetime.now(ROME).isoformat(timespec="seconds")
 
 
+def output(name: str, value: str) -> None:
+    path = os.environ.get("GITHUB_OUTPUT")
+    if not path:
+        return
+    with open(path, "a", encoding="utf-8") as handle:
+        handle.write(f"{name}={value}\n")
+
+
 def scheduled_mode(schedule: str, offset_hours: float):
     """Traduce il cron UTC nell'orario di Roma con l'offset attuale (CET/CEST).
 
@@ -1438,7 +1446,9 @@ def main(argv):
     plan = run_plan()
     if plan is None:
         print("Questo cron non cade in una finestra prevista (00:00, 01:00, 02:30, 04:00 ora di Roma): ignorato.")
+        output("procedi", "false")
         return 0
+    output("procedi", "true")
     only = ""
     if "--only" in argv:
         only = argv[argv.index("--only") + 1]
