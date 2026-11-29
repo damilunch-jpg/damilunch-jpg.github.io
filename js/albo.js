@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_albo.py. Elenco degli atti letti dagli albi pretori. */
 window.M5S_ALBO = {
-  "aggiornato": "2026-11-29T04:37:10+01:00",
+  "aggiornato": "2026-11-29T07:02:19+01:00",
   "comuni": {
     "cori": {
       "ok": true,
@@ -445,7 +445,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Il portale dell'albo segnala una manutenzione in corso",
       "fonte": "https://servizionline.comune.sonnino.latina.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201895",
-      "aggiornato": "2026-11-29T04:37:10+01:00",
+      "aggiornato": "2026-11-29T07:02:19+01:00",
       "atti": []
     },
     "roccagorga": {
@@ -672,7 +672,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059016/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059016",
-      "aggiornato": "2026-11-29T04:32:02+01:00",
+      "aggiornato": "2026-11-29T07:02:06+01:00",
       "atti": [
         {
           "titolo": "Servizio di igiene urbana - Affidamento per lo smaltimento dei tipi di rifiuto, codice EER 20.01.32 (Medicinali diversi da quelli di cui alla voce 20.01.31), EER 20.01.34 (Batterie e accumulatori, diversi da quelli di cui alla voce 20.01.33) e EER 08.03.1...",
@@ -730,7 +730,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059005",
-      "aggiornato": "2026-11-29T04:25:14+01:00",
+      "aggiornato": "2026-11-29T07:00:39+01:00",
       "atti": [
         {
           "titolo": "Prot_Par 0060416 del 27-11-2026 - Verbale n. 14 e n. 15 del 19_11_2026 PRIMA e SECONDA SEDUTA della II° Commissione consiliare Urbanistica e decentramento - Lavori pubblici e trasporti.",
@@ -788,7 +788,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059028/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059028",
-      "aggiornato": "2026-11-29T04:25:14+01:00",
+      "aggiornato": "2026-11-29T07:00:39+01:00",
       "atti": [
         {
           "titolo": "L.R. N. 24 del 15 novembre 2019 \"Disposizioni in materia di servizi culturali regionali e di valorizzazione culturale\" PIANO 2025 - Affidamento degli interventi linea A (conto corrente) - A.2 Materiali informativi e di approfondimento, fornitura materiale pubblicitario eventi Mostra e Convegno su San Lidano/Attività educative del Museo Archeologico di Sezze, alla Ditta B.P. Service Audio& Luci, con sede a Sezze (LT). Impegno di spesa",
@@ -937,7 +937,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile: il sito non ha risposto in tempo",
       "fonte": "https://www.halleyweb.com/c059019/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059019",
-      "aggiornato": "2026-11-29T04:26:40+01:00",
+      "aggiornato": "2026-11-29T07:02:06+01:00",
       "atti": [
         {
           "titolo": "Organizzazione delle iniziative natalizie \"Priverno Città d'Arte\" - Natale 2026 Approvazione del programma - indirizzi.",
@@ -1235,7 +1235,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.comunedisermoneta.it/c059027/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-11-29T04:32:30+01:00",
+      "aggiornato": "2026-11-29T07:02:06+01:00",
       "atti": [
         {
           "titolo": "Disciplina temporanea di DIVIETO SOSTA VEICOLARE area parcheggio antistante Chiesa S. Tommaso d'Aquino loc. Pontenuovo rif. \" 3^ Giornata del Ringraziamento \"",
@@ -1349,7 +1349,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-11-29T04:32:30+01:00",
+      "aggiornato": "2026-11-29T07:02:06+01:00",
       "atti": [
         {
           "titolo": "Convocazione del Consiglio Comunale in sessione \"URGENZA\" DEL 26/11/2026",
