@@ -66,9 +66,14 @@ create table if not exists public.posts (
   id uuid primary key default gen_random_uuid(),
   thread_id uuid not null references public.threads (id) on delete cascade,
   author_id uuid not null references public.profiles (id) on delete cascade,
-  corpo text not null check (char_length(corpo) between 1 and 8000),
+  corpo text not null check (char_length(corpo) between 1 and 15000),
   created_at timestamptz not null default now()
 );
+
+alter table public.posts drop constraint if exists posts_corpo_check;
+alter table public.posts drop constraint if exists posts_corpo_lunghezza;
+alter table public.posts add constraint posts_corpo_lunghezza
+  check (char_length(corpo) between 1 and 15000);
 
 create table if not exists public.access_requests (
   id uuid primary key default gen_random_uuid(),

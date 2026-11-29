@@ -86,7 +86,7 @@ declare
   payload jsonb;
   elemento jsonb;
   nuovi jsonb := '[]'::jsonb;
-  tag text;
+  v_tag text;
   corpo text;
   atti text;
   zip_url text;
@@ -144,16 +144,16 @@ begin
     where coalesce(t.value->>'tag_name', '') ~ '^albo-[0-9]{4}-[0-9]{2}-[0-9]{2}$'
     order by t.value->>'tag_name'
   loop
-    tag := elemento->>'tag_name';
+    v_tag := elemento->>'tag_name';
     begin
-      giorno := substring(tag from 6)::date;
+      giorno := substring(v_tag from 6)::date;
     exception when others then
       continue;
     end;
     if giorno < (timezone('Europe/Rome', now()))::date - 30 then
       continue;
     end if;
-    if exists (select 1 from forum_private.albo_forum_pubblicati p where p.tag = tag) then
+    if exists (select 1 from forum_private.albo_forum_pubblicati p where p.tag = v_tag) then
       continue;
     end if;
     nuovi := nuovi || jsonb_build_array(elemento);
@@ -168,13 +168,12 @@ begin
 
   select p.id into admin_id
   from public.profiles p
-  where lower(p.email) = 'damilunch@gmail.com'
-    and p.role = 'admin'
+  where p.role = 'admin'
     and p.blocked = false
   limit 1;
   if admin_id is null then
     insert into forum_private.albo_forum_log (esito, dettaglio)
-    values ('errore', 'profilo admin damilunch@gmail.com non trovato');
+    values ('errore', 'profilo admin non trovato');
     delete from forum_private.albo_forum_richieste where id = new.id;
     return new;
   end if;
@@ -231,24 +230,24 @@ begin
     from jsonb_array_elements(nuovi) as t(value)
     order by t.value->>'tag_name'
   loop
-    tag := elemento->>'tag_name';
+    v_tag := elemento->>'tag_name';
     if exists (
       select 1 from public.posts p
       where p.thread_id = discussione
-        and position(tag in p.corpo) > 0
+        and position(v_tag in p.corpo) > 0
     ) or exists (
-      select 1 from forum_private.albo_forum_pubblicati g where g.tag = tag
+      select 1 from forum_private.albo_forum_pubblicati g where g.tag = v_tag
     ) then
-      insert into forum_private.albo_forum_pubblicati (tag) values (tag)
+      insert into forum_private.albo_forum_pubblicati (tag) values (v_tag)
       on conflict do nothing;
       continue;
     end if;
 
-    giorno := substring(tag from 6)::date;
+    giorno := substring(v_tag from 6)::date;
     mese := extract(month from giorno)::int;
     atti := substring(coalesce(elemento->>'body', '') from 'Atti nuovi: ([0-9]+)');
-    release_url := 'https://github.com/damilunch-jpg/damilunch-jpg.github.io/releases/tag/' || tag;
-    zip_url := 'https://github.com/damilunch-jpg/damilunch-jpg.github.io/releases/download/' || tag || '/' || tag || '.zip';
+    release_url := 'https://github.com/damilunch-jpg/damilunch-jpg.github.io/releases/tag/' || v_tag;
+    zip_url := 'https://github.com/damilunch-jpg/damilunch-jpg.github.io/releases/download/' || v_tag || '/' || v_tag || '.zip';
 
     corpo := 'Atti del ' || extract(day from giorno)::int || ' ' || mesi[mese] || ' ' || extract(year from giorno)::int || '.'
       || E'\n';
@@ -258,11 +257,11 @@ begin
       corpo := corpo || 'Atti nuovi: ' || atti || '.';
     end if;
     corpo := corpo || E'\n\n' || 'Zip: ' || zip_url || E'\n' || 'Release: ' || release_url
-      || E'\n\n' || 'Riferimento: ' || tag;
+      || E'\n\n' || 'Riferimento: ' || v_tag;
 
     insert into public.posts (thread_id, author_id, corpo)
     values (discussione, admin_id, corpo);
-    insert into forum_private.albo_forum_pubblicati (tag) values (tag)
+    insert into forum_private.albo_forum_pubblicati (tag) values (v_tag)
     on conflict do nothing;
     inseriti := inseriti + 1;
   end loop;

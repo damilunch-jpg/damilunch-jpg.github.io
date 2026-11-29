@@ -544,7 +544,7 @@
       corpo += "</article>";
     });
     if (!profilo.blocked) {
-      corpo += '<form id="forum-risposta" class="forum-box forum-form"><label for="risposta-corpo">Rispondi</label><textarea id="risposta-corpo" required maxlength="8000"></textarea>';
+      corpo += '<form id="forum-risposta" class="forum-box forum-form"><label for="risposta-corpo">Rispondi</label><textarea id="risposta-corpo" required maxlength="15000"></textarea>';
       corpo += '<div class="forum-azioni"><button type="submit">Pubblica risposta</button></div></form>';
     }
     pagina({ titolo: thread.data.titolo, briciole: briciole(percorso), corpo: corpo });
@@ -637,7 +637,7 @@
       briciole: briciole(percorso),
       corpo:
         '<form id="forum-nuova" class="forum-box forum-form"><label for="nuova-titolo">Titolo</label><input id="nuova-titolo" required minlength="3" maxlength="180">' +
-        '<label for="nuova-corpo">Messaggio</label><textarea id="nuova-corpo" required maxlength="8000"></textarea>' +
+        '<label for="nuova-corpo">Messaggio</label><textarea id="nuova-corpo" required maxlength="15000"></textarea>' +
         '<div class="forum-azioni"><button type="submit">Apri discussione</button></div><p id="forum-avviso" class="forum-errore" role="alert" hidden></p></form>'
     });
     $("#forum-nuova").addEventListener("submit", function (ev) {
