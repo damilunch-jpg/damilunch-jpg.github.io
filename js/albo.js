@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_albo.py. Elenco degli atti letti dagli albi pretori. */
 window.M5S_ALBO = {
-  "aggiornato": "2026-11-29T10:00:37+01:00",
+  "aggiornato": "2026-11-29T12:49:45+01:00",
   "comuni": {
     "cori": {
       "ok": true,
@@ -445,7 +445,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Il portale dell'albo segnala una manutenzione in corso",
       "fonte": "https://servizionline.comune.sonnino.latina.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201895",
-      "aggiornato": "2026-11-29T10:00:37+01:00",
+      "aggiornato": "2026-11-29T12:49:45+01:00",
       "atti": []
     },
     "roccagorga": {
@@ -668,11 +668,11 @@ window.M5S_ALBO = {
       ]
     },
     "norma": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://www.halleyweb.com/c059016/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059016",
-      "aggiornato": "2026-11-29T10:00:23+01:00",
+      "aggiornato": "2026-11-29T12:48:06+01:00",
       "atti": [
         {
           "titolo": "Servizio di igiene urbana - Affidamento per lo smaltimento dei tipi di rifiuto, codice EER 20.01.32 (Medicinali diversi da quelli di cui alla voce 20.01.31), EER 20.01.34 (Batterie e accumulatori, diversi da quelli di cui alla voce 20.01.33) e EER 08.03.1...",
@@ -726,11 +726,11 @@ window.M5S_ALBO = {
       ]
     },
     "cisterna-di-latina": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059005",
-      "aggiornato": "2026-11-29T09:58:56+01:00",
+      "aggiornato": "2026-11-29T12:39:18+01:00",
       "atti": [
         {
           "titolo": "Prot_Par 0060416 del 27-11-2026 - Verbale n. 14 e n. 15 del 19_11_2026 PRIMA e SECONDA SEDUTA della II° Commissione consiliare Urbanistica e decentramento - Lavori pubblici e trasporti.",
@@ -784,12 +784,40 @@ window.M5S_ALBO = {
       ]
     },
     "sezze": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://www.halleyweb.com/c059028/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059028",
-      "aggiornato": "2026-11-29T09:58:56+01:00",
+      "aggiornato": "2026-11-29T12:38:47+01:00",
       "atti": [
+        {
+          "titolo": "Scuola primaria di Melogrosso - Interventi di riparazione, manutenzione e ottimizzazione funzionale della centrale termica. Decisione di contrarre e contestuale affidamento diretto all'impresa ASSITECNICA R.G. DI RANELLUCCI MARCO, ai sensi degli artt. 17, comma 2, e 50, comma 1, lett. b), del D.Lgs. n. 36/2023. Assunzione dell'impegno di spesa. CIG: BE085BD2F7.",
+          "data": "2026-11-28",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27058"
+        },
+        {
+          "titolo": "Fornitura e posa in opera di conglomerato bituminoso a caldo per ripristino strade del territorio comunale - CIG BBBCE965EF - Assunzione impegno di spesa per liquidazione contributo di gara ANAC",
+          "data": "2026-11-28",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27055"
+        },
+        {
+          "titolo": "Cimitero comunale - Accoglimento dell'istanza di rimborso della somma versata per l'assegnazione provvisoria di un loculo cimiteriale, a seguito della regolarizzazione della concessione della tomba di famiglia e della traslazione della salma. Assunzione dell'impegno di spesa.",
+          "data": "2026-11-28",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27057"
+        },
+        {
+          "titolo": "Cimitero Comunale - Accettazione della rinuncia assegnazione del loculo n. 152, secondo livello, Corpo \"C\", Restituzione deposito cauzionale di  1500,00. Impegno di spesa.",
+          "data": "2026-11-28",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27053"
+        },
         {
           "titolo": "L.R. N. 24 del 15 novembre 2019 \"Disposizioni in materia di servizi culturali regionali e di valorizzazione culturale\" PIANO 2025 - Affidamento degli interventi linea A (conto corrente) - A.2 Materiali informativi e di approfondimento, fornitura materiale pubblicitario eventi Mostra e Convegno su San Lidano/Attività educative del Museo Archeologico di Sezze, alla Ditta B.P. Service Audio& Luci, con sede a Sezze (LT). Impegno di spesa",
           "data": "2026-11-27",
@@ -805,25 +833,11 @@ window.M5S_ALBO = {
           "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27040"
         },
         {
-          "titolo": "L.R. N. 24 del 15 novembre 2019 \"Disposizioni in materia di servizi culturali regionali e di valorizzazione culturale\" PIANO 2025 - Affidamento degli interventi linea A (conto corrente) - A.1 -Attività educative, fornitura servizi audio e video, eventi Mostra e Convegno su San Lidano/Attività educative del Museo Archeologico di Sezze, alla Ditta B.P. Service Audio& Luci, con sede a Sezze (LT). Impegno di spesa",
-          "data": "2026-11-27",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27038"
-        },
-        {
           "titolo": "Impegno di spesa per rilegatura registri di stato civile.",
           "data": "2026-11-27",
           "tipo": "",
           "numero": "",
           "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27042"
-        },
-        {
-          "titolo": "Convocazione Consiglio comunale",
-          "data": "2026-11-27",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27036"
         },
         {
           "titolo": "Accertamento somme compensi celebrazioni Matrimoni di rito civile periodo novembre/dicembre 2026",
@@ -833,60 +847,11 @@ window.M5S_ALBO = {
           "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27044"
         },
         {
-          "titolo": "Pubblicazione di matrimonio di Ciocca Enrico-dario e Cerroni Marina",
+          "titolo": "Lavori di manutenzione straordinaria, riqualificazione delle finiture interne ed esterne e realizzazione del basamento in calcestruzzo armato per l'alloggiamento dei serbatoi di riserva idrica antincendio dell'Auditorium \"Mario Costa\" di Sezze. Approvazione del progetto esecutivo e decisione di contrarre per l'affidamento diretto dei lavori, ai sensi degli artt. 17 e 50, comma 1, lettera a), del D.Lgs. n. 36/2023 e ss.mm.ii., mediante consultazione di un unico operatore economico attraverso la p",
           "data": "2026-11-26",
           "tipo": "",
           "numero": "",
-          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27034"
-        },
-        {
-          "titolo": "Decreto ingiuntivo RG 2079/2026 Compagnia dei Lepini Fondazione e Partecipazione/Comune di Sezze (riconoscimento del debito delibera di C.C. n. 42/2026) - impegno di spesa.",
-          "data": "2026-11-26",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27033"
-        },
-        {
-          "titolo": "Avviso pubblico \"LazioAggrega\", finalizzato alla costituzione dei Centri di Aggregazione Giovanile nella Regione Lazio. CUP C11J24000030002. \"Progetto UPGRADE\". APPROVAZIONE RENDICONTAZIONE FINALE.",
-          "data": "2026-11-26",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27035"
-        },
-        {
-          "titolo": "Affidamento luminarie natalizie 2026",
-          "data": "2026-11-26",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27032"
-        },
-        {
-          "titolo": ": AFFIDAMENTO INCARICO DEL \"SERVIZIO DI SPAMPA IMBUSTAMENTO E POSTALIZZAZIONE E RECAPITO\" PER IL COMUNE DI SEZZE(LT). Affidamento ai sensi dell'art. 50 comma 1 lett. b) del D.Lgs. n. 36/2023 all'operatore economico società Mercurio Service - P.I. 01413270669; CIG: BDF88E0799",
-          "data": "2026-11-25",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27031"
-        },
-        {
-          "titolo": "Accertamento dell'entrata relativa al finanziamento statale destinato alla realizzazione di interventi in materia di legalità - Importo  26.737,28 - Presa d'atto della disponibilità dello stanziamento sul capitolo di spesa n. 372 del bilancio di previsione 2026-2028.",
-          "data": "2026-11-22",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27030"
-        },
-        {
-          "titolo": "Riconoscimento debito fuori bilancio ai sensi dell'art. 194 del D. Lgs 267/2000 comma 1 lettera a) Sentenze nn. 597/2025 e 336/2026 Tribunale Civile di Latina - pagamento spese di lite.",
-          "data": "2026-11-19",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27027"
-        },
-        {
-          "titolo": "Riconoscimento debiti fuori bilancio ex art 194 T.U.E.L. (Dlgs 267/2000)- Decreto ingiuntivo RG 2079/2026 Compagnia dei Lepini Fondazione e Partecipazione/Comune di Sezze",
-          "data": "2026-11-19",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27028"
+          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27051"
         },
         {
           "titolo": "Decisione a contrarre e contestuale affidamento diretto ai sensi degli artt. 17 c.2 e 50 c.1 lett.b del D.LGS. n. 36/2023 della fornitura di n. 50 cartelli informativi e di segnalazione per la videosorveglianza in favore della soc. La Piaia srl - CIG: BDCA280707",
@@ -896,18 +861,46 @@ window.M5S_ALBO = {
           "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27045"
         },
         {
-          "titolo": "L.R. N. 24 del 15 novembre 2019 \"Disposizioni in materia di servizi culturali regionali e di valorizzazione culturale\" PIANO 2025 - Affidamento degli interventi linea A (conto corrente) - A.2 Materiali informativi e di approfondimento, fornitura Audio-guida turistica per l'Archivio Storico Comunale di Sezze, la Biblioteca Comunale V. Flacco di Sezze Centro, la Biblioteca Comunale di Sezze Scalo ed il Museo Archeologico di Sezze, alla Ditta SketchIdea di Martelletta Marco, con sede a Sezze (LT). ",
-          "data": "2026-11-16",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27029"
-        },
-        {
           "titolo": "Impegno per rimborso spese funzionamento della Seconda Sottocommissione Elettorale Circondariale di Latina per l'anno 2026",
           "data": "2026-11-16",
           "tipo": "",
           "numero": "",
           "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27041"
+        },
+        {
+          "titolo": "Lavori di risanamento ed impermeabilizzazione della copertura causa infiltrazioni presso Scuola Infanzia Piagge Marine 12. CUP C11J23001560005 - Assunzione impegno di spesa per liquidazione contributo di gara ANAC",
+          "data": "2026-11-12",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27049"
+        },
+        {
+          "titolo": "Interventi di messa in sicurezza del territorio a rischio idrogeologico - Località Casali CUP C18H24000000001 - Presa d'atto del finanziamento assegnato nell'ambito delle risorse di cui all'art. 1, commi 139 e seguenti, della Legge 30 dicembre 2018, n. 145, in attuazione del decreto interministeriale 1° aprile 2026 - Accertamento dell'entrata ai sensi dell'art. 179 del D.Lgs. n. 267/2000 e ricognizione della copertura finanziaria dell'intervento - Capitolo E 40593 e capitolo U 20721.",
+          "data": "2026-11-11",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27047"
+        },
+        {
+          "titolo": "Fornitura di n. 20 climatizzatori portatili per gli uffici comunali. Presa d'atto della mancata stipula entro il termine di cui all'art. 55, comma 1, del D.Lgs. n. 36/2023, revoca dell'affidamento a MyO S.p.A. ai sensi dell'art. 18, comma 6, del medesimo decreto e disimpegno della spesa. CIG BC983FB133.",
+          "data": "2026-11-11",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27048"
+        },
+        {
+          "titolo": "Decisione a contrarre, affidamento diretto ai sensi degli artt. 17, comma 2, e 50, comma 1, lett. b), del D.Lgs. n. 36/2023 e contestuale impegno di spesa in favore di Dirittoitalia S.r.l. per il servizio di formazione specialistica \"Master formativo in materia di espropri, occupazioni illegittime e laboratorio pratico\" - Giornate del 10, 20 e 26 novembre 2026. Importo complessivo massimo  1.202,00. CIG BDA6570F0C - CPV 80510000-2.",
+          "data": "2026-11-05",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27054"
+        },
+        {
+          "titolo": "Lavori di ristrutturazione ed efficientamento energetico dell'Impianto Sportivo Comunale \"Augusto Tasciotti\" - CUP C13I25000180004- Costituzione del gruppo di lavoro ai sensi dell'art. 45 del D.Lgs. n. 36/2023 e assunzione dell'impegno di spesa per gli incentivi per funzioni tecniche",
+          "data": "2026-10-15",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27046"
         },
         {
           "titolo": "Nuova carta di identità elettronica - CIE - Impegno di spesa per riversamento di competenza Statale dal 01/09/2026 al 31/10/2026",
@@ -917,27 +910,34 @@ window.M5S_ALBO = {
           "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27043"
         },
         {
-          "titolo": "Riconoscimento debito fuori bilancio ai sensi dell'art. 194 del D.Lgs 267/2000 comma 1 lettera a) e s.m.i atto di precetto per decreto ingiuntivo n. 355/2026 del 23/03/2026 del Tribunale di Latina - Soc. Coop. MEDIHOSPES.",
-          "data": "2026-03-23",
+          "titolo": "Autorizzazione integrativa al subappalto, ai sensi dell'art. 119 del D.Lgs. 31 marzo 2023, n. 36, in favore della Società M.A. LAVORO S.R.L.S. per l'esecuzione di lavorazioni rientranti nella categoria OG1 nell'ambito dell'appalto dei lavori di demolizione e ricostruzione del nuovo edificio da destinare ad Asilo Nido e Centro Sociale nel Comune di Sezze - Integrazione della determinazione R.G. n. 465 del 27/07/2026 - CUP C16F24000020006 - CUP C15E24000300005 - CIG B41719D685.",
+          "data": "2026-07-27",
           "tipo": "",
           "numero": "",
-          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27026"
+          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27052"
         },
         {
-          "titolo": "Decreto ingiuntivo n. 355/2026 del 23/03/2026 del Tribunale di Latina in favore della Soc. Coop. MEDIHOSPES (riconoscimento del debito delibera di C.C. n. 40/2026) - impegno di spesa",
-          "data": "2026-03-23",
+          "titolo": "PIANO STRAORDINARIO DI POTENZIAMENTO DEI SERVIZI PER IL LAVORO E DELLE POLITICHE ATTIVE DEL LAVORO DEL LAZIO. PIANO NAZIONALE DI RIPRESA E RESILIENZA (PNRR), MISSIONE 5 \"INCLUSIONE E COESIONE\", COMPONENTE 1 \"POLITICHE PER IL LAVORO\", INVESTIMENTO 1.1 \"POTENZIAMENTO DEI CENTRI PER L'IMPIEGO (PES) DGR 16/05/2024 N. 337 AGGIORNAMENTO DEL PIANO REGIONALE DI POTENZIAMENTO DEI CENTRI PER L'IMPIEGO DELLA REGIONE LAZIO. INERVENTO DI MANUTENZIONE STRAORDINARIA, RESTAURO E RISANAMENTO CONSERVATIVO DELLIMM",
+          "data": "2024-05-16",
           "tipo": "",
           "numero": "",
-          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27037"
+          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27056"
+        },
+        {
+          "titolo": "Riqualificazione dell'area destinata al mercato settimanale in località Anfiteatro - Opere stradali. L.R. Lazio n. 22/2019 - Annualità 2022/2024 - D.G.R. n. 275 del 10/05/2022. Presa d'atto delle modifiche contrattuali legittimamente autorizzate, approvazione degli elaborati di variante rimodulata, della contabilità finale, del certificato di regolare esecuzione e del quadro economico conclusivo. Adempimenti di rendicontazione regionale. CUP C13D21002890002 - CIG A0465174EB.",
+          "data": "2022-05-10",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27050"
         }
       ]
     },
     "priverno": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile: il sito non ha risposto in tempo",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://www.halleyweb.com/c059019/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059019",
-      "aggiornato": "2026-11-29T10:00:23+01:00",
+      "aggiornato": "2026-11-29T12:47:32+01:00",
       "atti": [
         {
           "titolo": "Organizzazione delle iniziative natalizie \"Priverno Città d'Arte\" - Natale 2026 Approvazione del programma - indirizzi.",
@@ -1231,11 +1231,11 @@ window.M5S_ALBO = {
       ]
     },
     "sermoneta": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://www.comunedisermoneta.it/c059027/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-11-29T10:00:23+01:00",
+      "aggiornato": "2026-11-29T12:49:12+01:00",
       "atti": [
         {
           "titolo": "Disciplina temporanea di DIVIETO SOSTA VEICOLARE area parcheggio antistante Chiesa S. Tommaso d'Aquino loc. Pontenuovo rif. \" 3^ Giornata del Ringraziamento \"",
@@ -1245,11 +1245,39 @@ window.M5S_ALBO = {
           "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29613"
         },
         {
+          "titolo": "Servizi pubblici a domanda individuale. Determinazione delle tariffe e contribuzioni e individuazione del tasso di copertura dei costi di gestione per l'anno 2027.",
+          "data": "2026-11-26",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29614"
+        },
+        {
           "titolo": "Proroga Protocollo d'Intesa tra Enel X Way Italia S.r.l. ed il Comune di Sermoneta per la gestione della rete di ricarica urbana di veicoli elettrici.",
           "data": "2026-11-26",
           "tipo": "",
           "numero": "",
           "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29610"
+        },
+        {
+          "titolo": "Documento Unico di Programmazione (DUP) periodo 2027-2029 (art. 170 co. 1 del D.Lgs. 267/2000) - Presentazione",
+          "data": "2026-11-26",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29617"
+        },
+        {
+          "titolo": "Destinazione Proventi SANZIONI al CdS rif. Annualità 2027",
+          "data": "2026-11-26",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29618"
+        },
+        {
+          "titolo": "CANONE UNICO PATRIMONIALE E CANONE MERCATALE - APPROVAZIONE TARIFFE PER L'ANNO 2027",
+          "data": "2026-11-26",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29616"
         },
         {
           "titolo": "Approvazione delle linee di indirizzo per la valorizzazione dell'immobile comunale denominato \"Ostello di San Nicola\",",
@@ -1259,6 +1287,13 @@ window.M5S_ALBO = {
           "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29611"
         },
         {
+          "titolo": "Aggiornamento canoni utilizzo palestre scolastiche e impianti sportivi di proprietà del Comune di Sermoneta",
+          "data": "2026-11-26",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29619"
+        },
+        {
           "titolo": "AVVISO PUBBLICO rivolto ai comuni soci del Consorzio Industriale del Lazio per la raccolta di proposte progettuali finalizzate allo sviluppo delle aree produttive, artigianali ed industriali da inserire nel programma triennale delle opere pubbliche del Consorzio - PROGETTO PER LO SVILUPPO DELL'AREA ARTIGIANALE DI SERMONETA - FINITURA/RIFACIMENTO STRADE CONSORTILI, IMPIANTO DI ILLUMINAZIONE PUBBLICA E SISTEMI DI CONTROLLO ACCESSI - Approvazione del Progetto di Fattibilità Tecnico Economica (PFTE)",
           "data": "2026-11-26",
           "tipo": "",
@@ -1266,11 +1301,18 @@ window.M5S_ALBO = {
           "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29609"
         },
         {
-          "titolo": "SCIA per modifica di impianti radioelettrici esistenti. Impianto localizzato in Sermoneta, Via Tufette snc",
-          "data": "2026-11-25",
+          "titolo": "APPROVAZIONE DELLO SCHEMA DI BILANCIO DI PREVISIONE FINANZIARIO 2026-2028 (ART. 11 D.LGS. N. 118/2011)",
+          "data": "2026-11-26",
           "tipo": "",
           "numero": "",
-          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29603"
+          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29620"
+        },
+        {
+          "titolo": "APPROVAZIONE DEL PIANO TARIFFARIO DEI SERVIZI PUBBLICI LOCALI PER L'ANNUALITA 2027",
+          "data": "2026-11-26",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29615"
         },
         {
           "titolo": "DET.N.26/2025 NUOVA NOMINA COMMISSIONE AGRARIA. COMPONENTE AGRONOMO D'AMBROGIO EMANUELE. FATT-PA N.11/2026 - LIQUIDAZIONE DI SPESA (CIG: B801C020D6)",
@@ -1278,20 +1320,6 @@ window.M5S_ALBO = {
           "tipo": "",
           "numero": "",
           "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29612"
-        },
-        {
-          "titolo": "Variazione al Piano Esecutivo di Gestione (PEG) 2026-2028 ai sensi dell'art. 175, comma 5-bis D. Lgs. n. 267/2000.",
-          "data": "2026-11-24",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29605"
-        },
-        {
-          "titolo": "VARIAZIONE D'URGENZA AL BILANCIO DI PREVISIONE FINANZIARIO 2026/2028 (ART. 175, COMMA 4, DEL D.LGS. N. 267/2000)",
-          "data": "2026-11-24",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29604"
         },
         {
           "titolo": "RELAZIONE DELLA PERFORMANCE 2025 - APPROVAZIONE",
@@ -1313,43 +1341,15 @@ window.M5S_ALBO = {
           "tipo": "",
           "numero": "",
           "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29607"
-        },
-        {
-          "titolo": "REALIZZAZIONE ED INSTALLAZIONE DI PENSILINE CO.TRA.L. SUL TERRITORIO COMUNALE - Prenotazione della spesa.",
-          "data": "2026-11-20",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29599"
-        },
-        {
-          "titolo": "Liquidazione fattura n. 3/PA del 19/11/2026 emessa per prestazioni professionali svolte relative ai Servizi Tecnici per la redazione della progettazione esecutiva dei lavori di \"MANUTENZIONE STRAORDINARIA DEI PARCHI PUBBLICI E DELLE AREE VERDI COMUNALI\" (CUP: G92F26000240004 - CIG: BC45A18634). Beneficiario: Arch. Mirian VACCA (Rif. impegno di spesa Determinazione Area 3 n. 206/2026).",
-          "data": "2026-11-19",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29601"
-        },
-        {
-          "titolo": "Liquidazione fattura n. FPA 4/26 del 16/11/2026 emessa per prestazioni professionali svolte relative ai Servizi Tecnici per la progettazione esecutiva e direzione dei lavori compresi adempimenti per coordinamento della sicurezza (D.LGS.81/2008 e ss.mm.ii.) per i lavori di \"MANUTENZIONE STRAORDINARIA DEGLI IMPIANTI TERMICI ED ELETTRICI AL SERVIZIO DEGLI IMMOBILI COMUNALI\" (CUP: G92B26003450004 - CIG: BC8D5FFD9D). Beneficiario: Ing. Paolo D'ATINO (Rif. impegno di spesa Determinazione Area 3 n. 233",
-          "data": "2026-11-16",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29600"
-        },
-        {
-          "titolo": "\"LAVORI DI MANUTENZIONE STRAORDINARIA DEI PLESSI SCOLASTICI COMUNALI (Lotto 1 - Cat. OG 1) - CUP: G92B26003200004 - CIG: BC998F7250)\" - APPROVAZIONE DELLA MODIFICA DEL CONTRATTO IN CORSO DI ESECUZIONE, AI SENSI DELL'ART. 120, COMMA 3, DEL D. LGS. 31/03/2024 N. 36.",
-          "data": "2024-03-31",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29602"
         }
       ]
     },
     "rocca-massima": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-11-29T10:00:23+01:00",
+      "aggiornato": "2026-11-29T12:49:35+01:00",
       "atti": [
         {
           "titolo": "Convocazione del Consiglio Comunale in sessione \"URGENZA\" DEL 26/11/2026",
@@ -1378,20 +1378,6 @@ window.M5S_ALBO = {
           "tipo": "",
           "numero": "",
           "url": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_dettaglio.php?id_pubbl=8136"
-        },
-        {
-          "titolo": "Anticipazione di tesoreria, ai sensi dell'art. 222 del D.lgs. n. 267/2000 e s.m.i. - Annualità 2027",
-          "data": "2026-11-11",
-          "tipo": "",
-          "numero": "",
-          "url": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_dettaglio.php?id_pubbl=8135"
-        },
-        {
-          "titolo": "Anticipazione di tesoreria, ai sensi dell'art. 222 del D.lgs. n. 267/2000 e s.m.i. - Annualità 2026",
-          "data": "2026-11-11",
-          "tipo": "",
-          "numero": "",
-          "url": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_dettaglio.php?id_pubbl=8134"
         },
         {
           "titolo": "Approvazione valutazione performance del Segretario Generale e dei Responsabili di Settore - Anno 2025",
