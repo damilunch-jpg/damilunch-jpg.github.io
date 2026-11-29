@@ -1,7 +1,8 @@
 -- Forum del Gruppo Territoriale Lepini Ausoni.
 -- Da eseguire nel SQL Editor di Supabase (piano free). Non usa la service_role nel sito.
 -- Ruoli: registrato, iscritto (approvato dallo staff), staff (moderatori del gruppo),
--- admin (uno solo: Damiano, damilunch@gmail.com). Lo staff non nomina altri staff.
+-- admin (un solo profilo con role = 'admin', nominato a mano nel SQL Editor).
+-- Lo staff non nomina altri staff. Non committare l'indirizzo dell'admin.
 -- Sezioni: Sezione aperta, Area iscritti M5S, Area staff.
 -- Dentro ogni sezione ci sono le macroaree. Generale è quella predefinita.
 
@@ -629,25 +630,9 @@ begin
   alter table public.threads alter column category_id set not null;
 end $$;
 
--- Se l'account esiste già, è l'unico admin. Il trigger è spento solo per questo update.
-do $$
-begin
-  if to_regclass('public.profiles') is null then
-    return;
-  end if;
-  if not exists (select 1 from public.profiles where lower(email) = 'damilunch@gmail.com') then
-    return;
-  end if;
-  alter table public.profiles disable trigger forum_proteggi_profilo;
-  update public.profiles
-  set role = 'staff'
-  where role = 'admin' and lower(email) <> 'damilunch@gmail.com';
-  update public.profiles
-  set role = 'admin'
-  where lower(email) = 'damilunch@gmail.com';
-  alter table public.profiles enable trigger forum_proteggi_profilo;
-exception
-  when others then
-    alter table public.profiles enable trigger forum_proteggi_profilo;
-    raise;
-end $$;
+-- L'admin è il profilo che ha già role = 'admin'. Questo file non promuove e non
+-- toglie quel ruolo. Per nominarlo la prima volta, nel SQL Editor, senza
+-- committare l'indirizzo (sostituire EMAIL_ADMIN solo in quella sessione):
+--   alter table public.profiles disable trigger forum_proteggi_profilo;
+--   update public.profiles set role = 'admin' where lower(email) = 'EMAIL_ADMIN';
+--   alter table public.profiles enable trigger forum_proteggi_profilo;

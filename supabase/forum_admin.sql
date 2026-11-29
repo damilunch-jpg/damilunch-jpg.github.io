@@ -1,6 +1,11 @@
 -- Ruolo admin, sopra lo staff del Gruppo Territoriale.
 -- Idempotente. Da eseguire nel SQL Editor di Supabase.
--- Un solo admin: damilunch@gmail.com. Dal frontend non si può nominare un altro admin.
+-- Un solo admin: il profilo con role = 'admin'. Dal frontend non si può nominarne un altro.
+-- Non committare l'indirizzo. Per nominarlo, nel SQL Editor, sostituire EMAIL_ADMIN
+-- solo in quella sessione:
+--   alter table public.profiles disable trigger forum_proteggi_profilo;
+--   update public.profiles set role = 'admin' where lower(email) = 'EMAIL_ADMIN';
+--   alter table public.profiles enable trigger forum_proteggi_profilo;
 
 -- ---------------------------------------------------------------------------
 -- Ruolo
@@ -209,25 +214,4 @@ create policy posts_staff_cancella on public.posts
     )
   );
 
--- ---------------------------------------------------------------------------
--- Promozione dell'unico admin
--- ---------------------------------------------------------------------------
-
-do $$
-begin
-  alter table public.profiles disable trigger forum_proteggi_profilo;
-  update public.profiles
-  set role = 'staff'
-  where role = 'admin' and lower(email) <> 'damilunch@gmail.com';
-  update public.profiles
-  set role = 'admin'
-  where lower(email) = 'damilunch@gmail.com';
-  if not found then
-    raise exception 'profilo damilunch@gmail.com non trovato';
-  end if;
-  alter table public.profiles enable trigger forum_proteggi_profilo;
-exception
-  when others then
-    alter table public.profiles enable trigger forum_proteggi_profilo;
-    raise;
-end $$;
+-- Nessun update dei ruoli: rieseguire questo file non deve togliere l'admin già nominato.
