@@ -1,18 +1,18 @@
 {
-  "aggiornato": "2026-11-28T21:09:57+01:00",
+  "aggiornato": "2026-11-29T20:18:05+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 5
+      "nuove": 3
     },
     {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 4
+      "nuove": 2
     },
     {
       "id": "ilcaffe",
@@ -34,6 +34,30 @@
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinacorriere.it/latina-finiscono-nel-canale-con-lauto-salvati-tre-giovani-dalla-polizia",
+      "titolo": "Latina, finiscono nel canale con l’auto: salvati tre giovani dalla polizia",
+      "anteprima": "Una tragedia sfiorata alle porte di Latina. Tre ragazzi residenti a Sezze Scalo, due ventenni e un sedicenne, sono stati estratti vivi dal fondo di un canale dopo che la loro auto è volata fuori strada, finendo completamente nascosta tra la folta…",
+      "data": "2026-11-29",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "sezze"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/cisterna-pd-aspettiamo-rocca-per-la-casa-della-comunita",
+      "titolo": "Cisterna, PD: “Aspettiamo Rocca per la Casa della Comunità”",
+      "anteprima": "Il Partito Democratico di Cisterna chiede che il presidente della Regione Lazio, Francesco Rocca, venga personalmente a Cisterna per visitare e inaugurare la Casa della Comunità presso la struttura del San Valentino. «La sanità territoriale non può…",
+      "data": "2026-11-29",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
     {
       "url": "https://www.latinatoday.it/attualita/viabilita-sezze-strade-lavori-pubblici.html",
       "titolo": "Viabilità, a Sezze 500mila euro per la manutenzione e la riqualificazione delle strade",
