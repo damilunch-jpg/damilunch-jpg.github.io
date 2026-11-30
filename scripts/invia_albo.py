@@ -36,7 +36,10 @@ def corpo_release(tag: str) -> str | None:
         text=True,
     )
     if result.returncode != 0:
-        print((result.stderr or result.stdout or "release non letta").strip())
+        err = (result.stderr or result.stdout or "release non letta").strip()
+        print(err)
+        if "GH_TOKEN" in err or "not logged" in err.lower():
+            raise SystemExit(1)
         return None
     try:
         data = json.loads(result.stdout or "{}")
