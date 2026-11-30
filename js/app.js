@@ -1009,6 +1009,7 @@
         ". Il collegamento all'albo pretorio online e l'elenco automatico degli atti saranno aggiunti quando l'indirizzo ufficiale sarà confermato.</p>";
       html += "</section>";
       mount.innerHTML = html;
+      integraArticoli(slug, comune);
       return;
     }
 
@@ -1054,6 +1055,157 @@
     if (comune.alboAutomatico !== false) html += renderAlboElenco(slug);
     html += "</section>";
     mount.innerHTML = html;
+    integraArticoli(slug, comune);
+  }
+
+  function estrattoArticolo(corpo) {
+    var testo = String(corpo || "").replace(/\[[^\]\n]+\]/g, "").replace(/\*\*/g, "");
+    testo = testo.replace(/\s+/g, " ").replace(/^\s+|\s+$/g, "");
+    if (testo.length > 180) testo = testo.slice(0, 177) + "…";
+    return testo;
+  }
+
+  function immagineSicura(url) {
+    var valore = String(url || "").replace(/^\s+|\s+$/g, "");
+    if (!valore) return "";
+    if (!/^https:\/\/\S+$/i.test(valore) || valore.length > 500) return "";
+    return valore;
+  }
+
+  function cardArticoloVivo(articolo, slug) {
+    var quando = String(articolo.created_at || "").slice(0, 10);
+    var img = immagineSicura(articolo.immagine_url);
+    var href = encodeURIComponent(slug) + ".html#articolo=" + encodeURIComponent(articolo.id);
+    return (
+      '<article class="card">' +
+      (img ? '<img class="articolo-img" src="' + escapeHtml(img) + '" alt="">' : "") +
+      '<div class="meta"><span class="badge-tipo badge-articolo">Articolo</span>' +
+      (quando ? '<time datetime="' + escapeHtml(quando) + '">' + escapeHtml(formatDate(quando)) + "</time>" : "") +
+      "</div><h3><a href=\"" + href + "\">" + escapeHtml(articolo.titolo) + "</a></h3>" +
+      '<p class="excerpt">' + escapeHtml(estrattoArticolo(articolo.corpo)) + "</p></article>"
+    );
+  }
+
+  function puoInserireArticolo(profilo, slug) {
+    if (!profilo || profilo.blocked) return false;
+    if (profilo.role === "admin" || profilo.role === "staff") return true;
+    return profilo.role === "publisher" && profilo.comune === slug;
+  }
+
+  function integraArticoli(slug, comune) {
+    var base = basePath();
+    clientNewsletter().then(function (client) {
+      return Promise.all([
+        client.auth.getSession(),
+        client.from("articoli_sito").select("id, titolo, corpo, immagine_url, created_at, comune").eq("comune", slug).eq("pubblicato", true).order("created_at", { ascending: false })
+      ]).then(function (coppia) {
+        return { client: client, session: coppia[0], elenco: coppia[1] };
+      });
+    }).then(function (tutto) {
+      var sessione = tutto.session && tutto.session.data && tutto.session.data.session;
+      var utente = sessione && sessione.user;
+      var articoli = (tutto.elenco && !tutto.elenco.error && tutto.elenco.data) || [];
+      var profiloPromessa = utente
+        ? tutto.client.from("profiles").select("id, role, blocked, comune").eq("id", utente.id).maybeSingle()
+        : Promise.resolve({ data: null });
+      return profiloPromessa.then(function (profilo) {
+        disegnaZonaArticoli(slug, comune, articoli, profilo && profilo.data, tutto.client);
+      });
+    }).catch(function () {});
+    if (!window.__articoliHash) {
+      window.__articoliHash = true;
+      window.addEventListener("hashchange", function () {
+        if (document.body.getAttribute("data-page") === "comune") {
+          renderComune(document.body.getAttribute("data-comune"));
+        }
+      });
+    }
+  }
+
+  function disegnaZonaArticoli(slug, comune, articoli, profilo, client) {
+    var box = document.getElementById("articoli-zona");
+    if (!box) {
+      var titolo = document.querySelector("#contenuto .section-title");
+      if (!titolo) return;
+      box = document.createElement("div");
+      box.id = "articoli-zona";
+      titolo.insertAdjacentElement("afterend", box);
+    }
+    var idAperto = (window.location.hash || "").indexOf("#articolo=") === 0
+      ? decodeURIComponent(window.location.hash.slice("#articolo=".length))
+      : "";
+    var aperto = null;
+    articoli.forEach(function (a) { if (a.id === idAperto) aperto = a; });
+    var html = "";
+    if (puoInserireArticolo(profilo, slug)) {
+      html += '<p class="forum-azioni"><button type="button" id="apri-articolo">Inserisci un articolo</button></p>';
+      html += '<form id="form-articolo" class="forum-box forum-form" hidden>';
+      html += '<label for="articolo-titolo">Titolo</label><input id="articolo-titolo" required minlength="3" maxlength="180">';
+      html += "<label>Testo</label>";
+      html += window.M5S_FORMATO ? window.M5S_FORMATO.editorMessaggio("articolo-corpo") : "";
+      html += '<label for="articolo-immagine">Immagine (indirizzo https, facoltativo)</label><input id="articolo-immagine" type="url" inputmode="url" placeholder="https://">';
+      html += '<div class="forum-azioni"><button type="submit">Pubblica articolo</button></div>';
+      html += '<p id="articolo-msg" class="forum-errore" role="alert" hidden></p></form>';
+    }
+    if (aperto) {
+      var img = immagineSicura(aperto.immagine_url);
+      html += '<article class="card articolo-vivo"><p><a href="' + encodeURIComponent(slug) + '.html">← Torna agli articoli di ' + escapeHtml(comune.nome) + "</a></p>";
+      html += "<h2>" + escapeHtml(aperto.titolo) + "</h2>";
+      if (img) html += '<img class="articolo-img" src="' + escapeHtml(img) + '" alt="">';
+      html += '<div class="forum-testo">' + (window.M5S_FORMATO ? window.M5S_FORMATO.formattaMessaggio(aperto.corpo) : escapeHtml(aperto.corpo)) + "</div></article>";
+    }
+    if (articoli.length && !aperto) {
+      html += '<div class="lista-articoli">';
+      articoli.forEach(function (a) { html += cardArticoloVivo(a, slug); });
+      html += "</div>";
+    }
+    box.innerHTML = html;
+    if (window.M5S_FORMATO && document.getElementById("articolo-corpo")) window.M5S_FORMATO.collegaEditor("articolo-corpo");
+    var apri = document.getElementById("apri-articolo");
+    var form = document.getElementById("form-articolo");
+    if (apri && form) apri.addEventListener("click", function () { form.hidden = !form.hidden; });
+    if (form) form.addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      var msg = document.getElementById("articolo-msg");
+      var titolo = (document.getElementById("articolo-titolo").value || "").replace(/^\s+|\s+$/g, "");
+      var corpo = window.M5S_FORMATO ? window.M5S_FORMATO.leggiEditor("articolo-corpo") : "";
+      var immagine = immagineSicura(document.getElementById("articolo-immagine").value);
+      var scritta = (document.getElementById("articolo-immagine").value || "").replace(/^\s+|\s+$/g, "");
+      msg.hidden = false;
+      if (titolo.length < 3) {
+        msg.textContent = "Il titolo deve avere almeno 3 caratteri.";
+        return;
+      }
+      if (!corpo) {
+        msg.textContent = "Scrivi il testo dell'articolo.";
+        return;
+      }
+      if (corpo.length > 15000) {
+        msg.textContent = "Il testo supera i 15000 caratteri.";
+        return;
+      }
+      if (scritta && !immagine) {
+        msg.textContent = "L'immagine deve essere un indirizzo https.";
+        return;
+      }
+      msg.textContent = "Pubblicazione in corso…";
+      client.from("articoli_sito").insert({
+        comune: slug,
+        titolo: titolo,
+        corpo: corpo,
+        immagine_url: immagine || null,
+        author_id: profilo.id,
+        pubblicato: true
+      }).then(function (esito) {
+        if (esito.error) {
+          msg.textContent = "Articolo non pubblicato. Controlla di avere il permesso per questo comune.";
+          return;
+        }
+        renderComune(slug);
+      }).catch(function () {
+        msg.textContent = "Articolo non pubblicato. Controlla la connessione e riprova.";
+      });
+    });
   }
 
   function formatStamp(iso) {

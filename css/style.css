@@ -1153,7 +1153,8 @@ body[data-page="forum"] h1 {
   color: var(--grigio-scuro);
 }
 
-.forum-badge-staff {
+.forum-badge-staff,
+.forum-badge-publisher {
   background: var(--grigio-scuro);
   color: var(--giallo);
 }
@@ -1421,6 +1422,11 @@ body[data-page="forum"] h1 {
   border: 1px solid var(--bordo);
   border-radius: 8px;
   background: var(--bianco);
+}
+
+.btn-inserisci,
+#apri-articolo {
+  margin: 0 0 0.8rem;
 }
 
 .forum-anteprima {

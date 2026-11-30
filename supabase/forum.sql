@@ -16,10 +16,13 @@ create table if not exists public.profiles (
   id uuid primary key references auth.users (id) on delete cascade,
   email text not null,
   display_name text not null,
-  role text not null default 'registrato' check (role in ('registrato', 'iscritto', 'staff', 'admin')),
+  role text not null default 'registrato' check (role in ('registrato', 'iscritto', 'staff', 'publisher', 'admin')),
   blocked boolean not null default false,
+  comune text,
   created_at timestamptz not null default now()
 );
+
+alter table public.profiles add column if not exists comune text;
 
 create table if not exists public.sections (
   id uuid primary key default gen_random_uuid(),
@@ -143,7 +146,7 @@ set search_path = public
 as $$
   select exists (
     select 1 from public.profiles
-    where id = auth.uid() and role in ('staff', 'admin') and blocked = false
+    where id = auth.uid() and role in ('staff', 'publisher', 'admin') and blocked = false
   );
 $$;
 
@@ -170,6 +173,7 @@ as $$
   select case role
     when 'admin' then 'Admin'
     when 'staff' then 'Staff'
+    when 'publisher' then 'Publisher'
     when 'iscritto' then 'Iscritto'
     else 'Registrato'
   end
@@ -188,9 +192,9 @@ as $$
     when auth.uid() is null then false
     when public.forum_bloccato() then false
     when public.forum_ruolo() = 'admin' then true
-    when visibilita = 'aperta' then public.forum_ruolo() in ('registrato', 'iscritto', 'staff')
-    when visibilita = 'iscritti' then public.forum_ruolo() in ('iscritto', 'staff')
-    when visibilita = 'staff' then public.forum_ruolo() = 'staff'
+    when visibilita = 'aperta' then public.forum_ruolo() in ('registrato', 'iscritto', 'staff', 'publisher')
+    when visibilita = 'iscritti' then public.forum_ruolo() in ('iscritto', 'staff', 'publisher')
+    when visibilita = 'staff' then public.forum_ruolo() in ('staff', 'publisher')
     else false
   end;
 $$;
@@ -286,8 +290,16 @@ begin
     raise exception 'non si può nominare un admin da qui';
   end if;
 
-  if new.role not in ('registrato', 'iscritto', 'staff', 'admin') then
+  if new.role not in ('registrato', 'iscritto', 'staff', 'publisher', 'admin') then
     raise exception 'ruolo non valido';
+  end if;
+
+  if new.role = 'publisher' and new.comune is null then
+    raise exception 'un publisher deve avere un comune';
+  end if;
+
+  if new.role <> 'publisher' and new.comune is not null then
+    raise exception 'il comune si assegna solo a un publisher';
   end if;
 
   if old.role = 'admin' then
@@ -301,15 +313,18 @@ begin
     return new;
   end if;
 
-  if public.forum_e_staff() then
+  if public.forum_ruolo() in ('staff', 'publisher') then
     if old.role not in ('registrato', 'iscritto') or new.role not in ('registrato', 'iscritto') then
-      raise exception 'lo staff non può nominare o togliere lo staff, né agire su staff o admin';
+      raise exception 'lo staff non può nominare o togliere lo staff o un publisher, né agire su staff, publisher o admin';
+    end if;
+    if new.comune is not null then
+      raise exception 'solo l''admin assegna il comune';
     end if;
     return new;
   end if;
 
-  if new.role is distinct from old.role or new.blocked is distinct from old.blocked then
-    raise exception 'solo lo staff del gruppo può cambiare ruolo o blocco';
+  if new.role is distinct from old.role or new.blocked is distinct from old.blocked or new.comune is distinct from old.comune then
+    raise exception 'solo l''admin può cambiare ruolo, blocco o comune';
   end if;
 
   return new;
