@@ -1,13 +1,13 @@
 /* Generato da scripts/sync_albo.py. Elenco degli atti letti dagli albi pretori. */
 window.M5S_ALBO = {
-  "aggiornato": "2026-11-29T12:49:45+01:00",
+  "aggiornato": "2026-11-30T05:07:24+01:00",
   "comuni": {
     "cori": {
       "ok": true,
       "esito": "atti",
       "errore": "",
       "fonte": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1233954",
-      "aggiornato": "2026-11-29T04:31:30+01:00",
+      "aggiornato": "2026-11-30T04:58:35+01:00",
       "atti": [
         {
           "titolo": "LIQUIDAZIONE FATTURE - AMBIENTE & RISORSE S.R.L. 25-11-2026/I001015 (2026.01.917) - AMBIENTE & RISORSE S.R.L. 25-11-2026/I001014 (2026.01.918) (DETERMINA/2026/987/26-11-2026)(AREA 6 - AREA TECNICA - URBANISTICA - AMBIENTE - 231)",
@@ -226,8 +226,15 @@ window.M5S_ALBO = {
       "esito": "atti",
       "errore": "",
       "fonte": "https://servizionline.comune.bassiano.lt.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200145",
-      "aggiornato": "2026-11-29T04:32:02+01:00",
+      "aggiornato": "2026-11-30T04:59:40+01:00",
       "atti": [
+        {
+          "titolo": "ORDINANZA N.19/2026OGGETTO: ORDINANZA PER DISCIPLINARE LA SOSTA ED IL TRANSITO VEICOLARE IN OCCASIONE DELLA PULIZIA MURA MEDIEVALI COMUNE DI BASSIANO. PER IL GIORNO MARTEDI’ 01 DICEMBRE 2026 DALLE ORE 07:00 FINO A FINE LAVORI.",
+          "data": "2026-11-29",
+          "tipo": "Ordinanze",
+          "numero": "500/2026",
+          "url": "https://servizionline.comune.bassiano.lt.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200145&w3cbt=S&StwEvent=91000302&IdMePubblica=11111"
+        },
         {
           "titolo": "LIQUIDAZIONE DI SPESA PER SERVIZIO CATTURA E RICOVERO ANIMALI RANDAGI – CIG ASSEGNATO N° BB4DED0BCA - DITTA VETERINARIA PACIFICO – FATTURA FT.PA 107. (DETERMINA/2026/308/26-11-2026)(POLIZIA LOCALE - 23)",
           "data": "2026-11-26",
@@ -425,13 +432,6 @@ window.M5S_ALBO = {
           "url": "https://servizionline.comune.bassiano.lt.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200145&w3cbt=S&StwEvent=91000302&IdMePubblica=11081"
         },
         {
-          "titolo": "LIQUIDAZIONE DI SPESA – AGENZIA DELLE ENTRATE (DETERMINA/2026/291/09-11-2026)(FINANZIARIO - 51)",
-          "data": "2026-11-09",
-          "tipo": "Determinazione dirigenziale",
-          "numero": "470/2026",
-          "url": "https://servizionline.comune.bassiano.lt.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200145&w3cbt=S&StwEvent=91000302&IdMePubblica=11080"
-        },
-        {
           "titolo": "COMUNE DI BASSIANO",
           "data": "2026-11-09",
           "tipo": "Avviso pubblico",
@@ -445,7 +445,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Il portale dell'albo segnala una manutenzione in corso",
       "fonte": "https://servizionline.comune.sonnino.latina.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201895",
-      "aggiornato": "2026-11-29T12:49:45+01:00",
+      "aggiornato": "2026-11-30T05:07:24+01:00",
       "atti": []
     },
     "roccagorga": {
@@ -453,7 +453,7 @@ window.M5S_ALBO = {
       "esito": "atti",
       "errore": "",
       "fonte": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_roccagorga/",
-      "aggiornato": "2026-11-29T04:34:39+01:00",
+      "aggiornato": "2026-11-30T05:06:37+01:00",
       "atti": [
         {
           "titolo": "DETERMINAZIONE DIPARTIMENTO 1 N. 580 DEL 27-11-2026.",
@@ -652,27 +652,20 @@ window.M5S_ALBO = {
           "url": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_roccagorga/ordinanze/2026/Pratica_1794764317785/"
         },
         {
-          "titolo": "ORDINANZA AREA VIGILANZA N.59 DEL 12-13-2026 AVENTE AD OGGETTO NUOVA REGOLAMENTAZIONE TEMPORANEA DELLA CIRCOLAZIONE STRADALE IN VIA C. COLOMBO IN DATA 13-11-2026 DAL CIVICO 56 AL CIVICO 86.",
-          "data": "2026-11-13",
-          "tipo": "Ordinanze",
-          "numero": "59",
-          "url": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_roccagorga/ordinanze/2026/Pratica_1794567356281/"
-        },
-        {
-          "titolo": "ORDINANZA AREA VIGILANZA N. 58 DEL 12-11-2026 AVENTE AD OGGETTO NUOVA REGOLAMENTAZIONE TEMPORANEA DELLA CIRCOLAZIONE STRADALE IN VIA C.COLOMBO ED IN LARGO 10 NOVEMBRE IN DATA 15 NOVEMBRE 2026.",
-          "data": "2026-11-13",
-          "tipo": "Ordinanze",
-          "numero": "58",
-          "url": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_roccagorga/ordinanze/2026/Pratica_1794567259122/"
+          "titolo": "Pubblicazione avviso deposito del motociclo, di colore blu, marca Yamaha, modello Majesty, targato AF29968 presso custode acquirente convenzionato \"Italsoccorso Ditta Falso\" in Pontinia (LT) via Migliara 47 n. 1100",
+          "data": "2026-11-05",
+          "tipo": "Avvisi",
+          "numero": "1100",
+          "url": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_roccagorga/avvisi/2026/Pratica_1793886272471/"
         }
       ]
     },
     "norma": {
-      "ok": true,
-      "esito": "atti",
-      "errore": "",
+      "ok": false,
+      "esito": "errore",
+      "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059016/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059016",
-      "aggiornato": "2026-11-29T12:48:06+01:00",
+      "aggiornato": "2026-11-30T04:59:40+01:00",
       "atti": [
         {
           "titolo": "Servizio di igiene urbana - Affidamento per lo smaltimento dei tipi di rifiuto, codice EER 20.01.32 (Medicinali diversi da quelli di cui alla voce 20.01.31), EER 20.01.34 (Batterie e accumulatori, diversi da quelli di cui alla voce 20.01.33) e EER 08.03.1...",
@@ -726,11 +719,11 @@ window.M5S_ALBO = {
       ]
     },
     "cisterna-di-latina": {
-      "ok": true,
-      "esito": "atti",
-      "errore": "",
+      "ok": false,
+      "esito": "errore",
+      "errore": "Fonte non raggiungibile",
       "fonte": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059005",
-      "aggiornato": "2026-11-29T12:39:18+01:00",
+      "aggiornato": "2026-11-30T04:52:11+01:00",
       "atti": [
         {
           "titolo": "Prot_Par 0060416 del 27-11-2026 - Verbale n. 14 e n. 15 del 19_11_2026 PRIMA e SECONDA SEDUTA della II° Commissione consiliare Urbanistica e decentramento - Lavori pubblici e trasporti.",
@@ -784,11 +777,11 @@ window.M5S_ALBO = {
       ]
     },
     "sezze": {
-      "ok": true,
-      "esito": "atti",
-      "errore": "",
+      "ok": false,
+      "esito": "errore",
+      "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059028/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059028",
-      "aggiornato": "2026-11-29T12:38:47+01:00",
+      "aggiornato": "2026-11-30T04:52:11+01:00",
       "atti": [
         {
           "titolo": "Scuola primaria di Melogrosso - Interventi di riparazione, manutenzione e ottimizzazione funzionale della centrale termica. Decisione di contrarre e contestuale affidamento diretto all'impresa ASSITECNICA R.G. DI RANELLUCCI MARCO, ai sensi degli artt. 17, comma 2, e 50, comma 1, lett. b), del D.Lgs. n. 36/2023. Assunzione dell'impegno di spesa. CIG: BE085BD2F7.",
@@ -933,11 +926,11 @@ window.M5S_ALBO = {
       ]
     },
     "priverno": {
-      "ok": true,
-      "esito": "atti",
-      "errore": "",
+      "ok": false,
+      "esito": "errore",
+      "errore": "Fonte non raggiungibile: il sito non ha risposto in tempo",
       "fonte": "https://www.halleyweb.com/c059019/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059019",
-      "aggiornato": "2026-11-29T12:47:32+01:00",
+      "aggiornato": "2026-11-30T04:53:40+01:00",
       "atti": [
         {
           "titolo": "Organizzazione delle iniziative natalizie \"Priverno Città d'Arte\" - Natale 2026 Approvazione del programma - indirizzi.",
@@ -1016,7 +1009,7 @@ window.M5S_ALBO = {
       "esito": "atti",
       "errore": "",
       "fonte": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00034611",
-      "aggiornato": "2026-11-29T04:30:54+01:00",
+      "aggiornato": "2026-11-30T04:57:59+01:00",
       "atti": [
         {
           "titolo": "VARIAZIONI COLTURALI AGEA - ANNO 2026 - RICHIESTA PUBBLICIZZAZIONE ELENCHI DEL COMUNE DI ROCCASECCA DEI VOLSCI (H444) [D.L. 262/2006 E S.M.I.] (PROT. A/2026/5400/26-11-2026)",
@@ -1231,11 +1224,11 @@ window.M5S_ALBO = {
       ]
     },
     "sermoneta": {
-      "ok": true,
-      "esito": "atti",
-      "errore": "",
+      "ok": false,
+      "esito": "errore",
+      "errore": "Fonte non raggiungibile",
       "fonte": "https://www.comunedisermoneta.it/c059027/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-11-29T12:49:12+01:00",
+      "aggiornato": "2026-11-30T05:00:02+01:00",
       "atti": [
         {
           "titolo": "Disciplina temporanea di DIVIETO SOSTA VEICOLARE area parcheggio antistante Chiesa S. Tommaso d'Aquino loc. Pontenuovo rif. \" 3^ Giornata del Ringraziamento \"",
@@ -1345,11 +1338,11 @@ window.M5S_ALBO = {
       ]
     },
     "rocca-massima": {
-      "ok": true,
-      "esito": "atti",
-      "errore": "",
+      "ok": false,
+      "esito": "errore",
+      "errore": "Fonte non raggiungibile",
       "fonte": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-11-29T12:49:35+01:00",
+      "aggiornato": "2026-11-30T05:00:02+01:00",
       "atti": [
         {
           "titolo": "Convocazione del Consiglio Comunale in sessione \"URGENZA\" DEL 26/11/2026",
@@ -1393,7 +1386,7 @@ window.M5S_ALBO = {
       "esito": "atti",
       "errore": "",
       "fonte": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597",
-      "aggiornato": "2026-11-29T04:36:57+01:00",
+      "aggiornato": "2026-11-30T05:07:11+01:00",
       "atti": [
         {
           "titolo": "PR FESR LAZIO 2021–2027. INTERVENTI DI EFFICIENZA ENERGETICA E REALIZZAZIONE DI SISTEMI DI PRODUZIONE DI ENERGIA DA FONTI RINNOVABILI NELLA SCUOLA GAETANO LATINI DEL COMUNE DI CECCANO (FR). CUP B84D25000780008 – CODICE IDENTIFICATIVO A0850B0014. DETERMINAZIONE A CONTRARRE, AI SENSI DELL'ART. 17, COMMA 1, DEL D.LGS. N. 36/2023 E DELL'ART. 192 DEL D.LGS. N. 267/2000. PROCEDURA NEGOZIATA SENZA BANDO AI SENSI DELL'ART. 50, COMMA 1, LETT. C), DEL D.LGS. N. 36/2023. (DETERMINA/2026/1335/28-11-2026)",
@@ -1612,7 +1605,7 @@ window.M5S_ALBO = {
       "esito": "atti",
       "errore": "",
       "fonte": "https://comune.lenola.lt.it/albo-pretorio",
-      "aggiornato": "2026-11-29T04:32:30+01:00",
+      "aggiornato": "2026-11-30T05:00:02+01:00",
       "atti": [
         {
           "titolo": "Deliberazione C.C. n. 30 del 03.11.2026- Approvazione del regolamento della Biblioteca Comunale di Lenola - Centro Polivalente Pietro Ingrao",
@@ -1831,77 +1824,77 @@ window.M5S_ALBO = {
       "esito": "atti",
       "errore": "",
       "fonte": "https://www.comune.montesanbiagio.lt.it/EG0/EGHOMEPAGE.HBL?ss=1&F=MC09&en=eg255&freeze=1",
-      "aggiornato": "2026-11-29T04:30:25+01:00",
+      "aggiornato": "2026-11-30T04:57:28+01:00",
       "atti": [
         {
           "titolo": "VARIAZIONI COMPENSATIVE TRA CAPITOLI DI SPESA APPARTENENTI ALLO STESSO MACROAGGREGATO (ART. 175, COMMA 5-QUATER, LETT. A), D.LGS. N. 267/000)",
           "data": "2026-11-27",
           "tipo": "DETERMINE",
           "numero": "26/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN018684.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN047485.pdf"
         },
         {
           "titolo": "LIQUIDAZIONE FATTURA A FAVORE DELLA ROSA ROSSA SOCIETA' COOPERATIVA SOCIALE A.R.L. PER IL SERVIZIO DI ASSISTENZA SCOLASTICA SPECIALISTICA - A.S. 2026/2027",
           "data": "2026-11-27",
           "tipo": "DETERMINE",
           "numero": "184/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN018861.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN047588.pdf"
         },
         {
           "titolo": "IL FESTIVAL DELLE EMOZIONI, LIQUIDAZIONE DI SPESA A FAVORE DEI FRATELLI LATILLA PER LA DIREZIONE ARTISTICA DEL PROGETTO.",
           "data": "2026-11-27",
           "tipo": "DETERMINE",
           "numero": "188/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN018783.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN047510.pdf"
         },
         {
           "titolo": "AVVISO PUBBLICO L.R. N. 24/2019, PIANO ANNUALE 2025. AVVISO PUBBLICO PER L'ASSEGNAZIONE DI CONTRIBUTI A FAVORE DEI SERVIZI CULTURALI INSERITI NELLE ORGANIZZAZIONI REGIONALI O.B.R., O.M.R. E O.A.R. - SUPPORTO NELLA CURA E REALIZZAZIONE DI EVENTI E INIZIATIVE INSERITE NEL PROGRAMMA PER L'ANNO 2025. IMPEGNO DI SPESA E LIQUIDAZIONE A FAVORE DELL'ASSOCIAZIONE KOINE' APS",
           "data": "2026-11-27",
           "tipo": "DETERMINE",
           "numero": "192/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN018581.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN047382.pdf"
         },
         {
           "titolo": "AVVISO PUBBLICO \"L.R. N. 24/2019, PIANO ANNUALE 2025. AVVISO PUBBLICO PER L'ASSEGNAZIONE DI CONTRIBUTI A FAVORE DEI SERVIZI CULTURALI INSERITI NELLE ORGANIZZAZIONI REGIONALI O.B.R., O.M.R. E O.A.R. PER L'ANNO 2025 PER REALIZZAZIONE DI INTERVENTI DI CUI ALLA LINEA B. INTEGRAZIONE IMPEGNO DI SPESA E LIQUIDAZIONE A FAVORE DI MONDO MUSICA DI RECCHIA MAURIZIO",
           "data": "2026-11-27",
           "tipo": "DETERMINE",
           "numero": "189/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN018659.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN047460.pdf"
         },
         {
           "titolo": "AVVISO PUBBLICO \"L.R. N. 24/2019, PIANO ANNUALE 2025. AVVISO PUBBLICO PER L'ASSEGNAZIONE DI CONTRIBUTI A FAVORE DEI SERVIZI CULTURALI INSERITI NELLE ORGANIZZAZIONI REGIONALI O.B.R., O.M.R. E O.A.R. PER L'ANNO 2025 PER REALIZZAZIONE DI INTERVENTI DI CUI ALLA LINEA B. INTEGRAZIONE IMPEGNO DI SPESA E LIQUIDAZIONE A FAVORE DI CM IMPIANTITEC SAS DI COSIMO MONACO & C.",
           "data": "2026-11-27",
           "tipo": "DETERMINE",
           "numero": "190/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN018634.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN047432.pdf"
         },
         {
           "titolo": "AVVISO PUBBLICO \"L.R. N. 24/2019, PIANO ANNUALE 2025. AVVISO PUBBLICO PER L'ASSEGNAZIONE DI CONTRIBUTI A FAVORE DEI SERVIZI CULTURALI INSERITI NELLE ORGANIZZAZIONI REGIONALI O.B.R., O.M.R. E O.A.R. PER L'ANNO 2025 PER REALIZZAZIONE DI INTERVENTI DI CUI ALLA LINEA B. AFFIDAMENTO DIRETTO ID 6967277 E IMPEGNO DI SPESA A FAVORE DI G.A.M. GONZAGARREDI MONTESSORI S.R.L. IN SIGLA \"GAM SRL\"",
           "data": "2026-11-27",
           "tipo": "DETERMINE",
           "numero": "187/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN018808.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN047535.pdf"
         },
         {
           "titolo": "AVVISO PUBBLICO \"L.R. N. 24/2019, PIANO ANNUALE 2025. AVVISO PUBBLICO PER L'ASSEGNAZIONE DI CONTRIBUTI A FAVORE DEI SERVIZI CULTURALI INSERITI NELLE ORGANIZZAZIONI REGIONALI O.B.R., O.M.R. E O.A.R. - SUPPORTO NELLA CURA E REALIZZAZIONE DI EVENTI E INIZIATIVE INSERITE NEL PROGRAMMA PER L'ANNO 2025. IMPEGNO DI SPESA E LIQUIDAZIONE A FAVORE DE LA ROSA ROSSA - SOCIETA' COOPERATIVA SOCIALE",
           "data": "2026-11-27",
           "tipo": "DETERMINE",
           "numero": "191/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN018609.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN047407.pdf"
         },
         {
           "titolo": "AFFIDAMENTO DIRETTO AI SENSI DELL'ART. 50, COMMA 1, LETT. A) DEL D.LGS. N. 36/2023 E S.M.I. PER LA NOLEGGIO, INSTALLAZIONE E MANUTENZIONE LUMINARIE NATALIZIE 2026 AGGIUDICAZIONE, RATIFICA DI STIPULA EX ART. 18, COMMA 1 DEL D.LGS. N. 36/2023 E S.M.I. - RDO MEPA N. 6930752",
           "data": "2026-11-27",
           "tipo": "DETERMINE",
           "numero": "186/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN018886.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN047613.pdf"
         },
         {
           "titolo": "AFFIDAMENTO DIRETTO AI SENSI DELL'ART. 50, COMMA 1, LETT. A) DEL D.LGS. N. 36/2023 E S.M.I. PER IL SERVIZIO DI COLONIE MARINE. RDO N. 6366302. LIQUIDAZIONE DELLA SPESA A FAVORE DELLA COOP. \"LA ROSA ROSSA\"",
           "data": "2026-11-27",
           "tipo": "DETERMINE",
           "numero": "185/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN018836.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN047560.pdf"
         }
       ]
     }
