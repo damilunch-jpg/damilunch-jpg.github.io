@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-11-29T20:18:05+01:00",
+  "aggiornato": "2026-11-30T02:56:42+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -13,7 +13,7 @@ window.M5S_RASSEGNA = {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 2
+      "nuove": 3
     },
     {
       "id": "ilcaffe",
@@ -51,6 +51,18 @@ window.M5S_RASSEGNA = {
       "url": "https://www.latinacorriere.it/cisterna-pd-aspettiamo-rocca-per-la-casa-della-comunita",
       "titolo": "Cisterna, PD: “Aspettiamo Rocca per la Casa della Comunità”",
       "anteprima": "Il Partito Democratico di Cisterna chiede che il presidente della Regione Lazio, Francesco Rocca, venga personalmente a Cisterna per visitare e inaugurare la Casa della Comunità presso la struttura del San Valentino. «La sanità territoriale non può…",
+      "data": "2026-11-29",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/cisterna-volley-torna-il-sorriso-a-pordenone-e-3-1",
+      "titolo": "Cisterna Volley, torna il sorriso: a Pordenone è 3-1",
+      "anteprima": "La Cisterna Volley ritrova la vittoria. Nella 7ª giornata di andata della Superlega 2026/2027, i pontini espugnano il campo della Tinet Prata di Pordenone per 3-1 e tornano a sorridere dopo un periodo complicato. Un successo costruito con solidità…",
       "data": "2026-11-29",
       "testata": "latinacorriere",
       "testataNome": "Latina Corriere",
