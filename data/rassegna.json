@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-11-30T02:56:42+01:00",
+  "aggiornato": "2026-11-30T12:41:02+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -12,7 +12,7 @@
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 3
+      "nuove": 1
     },
     {
       "id": "ilcaffe",
@@ -24,16 +24,88 @@
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 4
+      "nuove": 5
     },
     {
       "id": "frosinonetoday",
       "nome": "Frosinone Today",
       "esito": "ok",
-      "nuove": 0
+      "nuove": 1
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinatoday.it/sport/volley/pordenone-cisterna-1-3-tabellini-29-novembre-2026.html",
+      "titolo": "Riecco il Cisterna Volley: torna la vittoria, tre punti importanti a Pordenone",
+      "anteprima": "Il successo in trasferta per i pontini che dopo cinque sconfitte consecutive tornano a muovere la classifica: successo in quattro set contro Tinet Prata di Pordenone",
+      "data": "2026-11-30",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/fondi-la-forza-di-reagire-prevenzione-e-difesa-personale",
+      "titolo": "Fondi, “La forza di reagire”: prevenzione e difesa personale",
+      "anteprima": "Una mattinata di confronto, sensibilizzazione e formazione per promuovere la prevenzione della violenza sulle donne e fornire strumenti concreti per affrontare situazioni di pericolo. Si è svolta domenica 29 novembre, nella Sala Carlo Lizzani del…",
+      "data": "2026-11-30",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/11/30/fondi-imparare-a-difendersi-per-riconoscere-la-violenza-azzurro-donna-porta-lautodifesa-a-convegno",
+      "titolo": "Fondi, imparare a difendersi per riconoscere la violenza: Azzurro Donna porta l’autodifesa a convegno",
+      "anteprima": "La consapevolezza può essere il primo strumento di difesa. Imparare a leggere i segnali di una situazione rischiosa, conoscere le possibilità di protezione e acquisire sicurezza nelle proprie capacità: sono stati questi i temi che hanno…",
+      "data": "2026-11-30",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/11/30/fondi-il-pacinotti-scende-in-campo-contro-il-gioco-dazzardo-studenti-coinvolti-nel-progetto-non-e-un-gioco",
+      "titolo": "Fondi, il Pacinotti scende in campo contro il gioco d’azzardo: studenti coinvolti nel progetto “Non è un gioco”",
+      "anteprima": "Il gioco d’azzardo non è un passatempo innocuo e i numeri registrati nel territorio pontino raccontano una realtà sempre più preoccupante. Da questa consapevolezza nasce il progetto “Non è un gioco”, promosso dalla Caritas diocesana di Gaeta, che…",
+      "data": "2026-11-30",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.frosinonetoday.it/politica/ceccano-presidio-forza-nuova-mozione-divieto-concessione-spazi-pubblici.html",
+      "titolo": "Ceccano, presidio di Forza Nuova in piazza. Presentata una mozione per vietare la concessione di spazi pubblici alle organizzazioni antidemocratiche",
+      "anteprima": "La proposta prevede la modifica del regolamento comunale, introducendo l'obbligo di sottoscrivere una dichiarazione di adesione ai valori costituzionali dell'antifascismo e di ripudio di ogni forma di razzismo e discriminazione",
+      "data": "2026-11-30",
+      "testata": "frosinonetoday",
+      "testataNome": "Frosinone Today",
+      "logo": "img/testate/frosinonetoday.png",
+      "comuni": [
+        "ceccano"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/politica/beni-confiscati-progetti-finanziati-regione-lazio-latina.html",
+      "titolo": "Beni confiscati alla criminalità: 2,1 milioni per 12 immobili nel Lazio. Due i progetti a Latina",
+      "anteprima": "Finanziamenti, per un totale di oltre 250mila euro, a Fondi e San Felice Circeo. Regimenti: “ Il riutilizzo di un bene confiscato va ben oltre il recupero di un immobile: rappresenta una vittoria concreta dello Stato sul potere mafioso”",
+      "data": "2026-11-30",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "fondi"
+      ]
+    },
     {
       "url": "https://www.latinacorriere.it/latina-finiscono-nel-canale-con-lauto-salvati-tre-giovani-dalla-polizia",
       "titolo": "Latina, finiscono nel canale con l’auto: salvati tre giovani dalla polizia",
