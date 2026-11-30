@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_albo.py. Elenco degli atti letti dagli albi pretori. */
 window.M5S_ALBO = {
-  "aggiornato": "2026-11-30T05:07:24+01:00",
+  "aggiornato": "2026-11-30T07:44:17+01:00",
   "comuni": {
     "cori": {
       "ok": true,
@@ -445,7 +445,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Il portale dell'albo segnala una manutenzione in corso",
       "fonte": "https://servizionline.comune.sonnino.latina.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201895",
-      "aggiornato": "2026-11-30T05:07:24+01:00",
+      "aggiornato": "2026-11-30T07:44:17+01:00",
       "atti": []
     },
     "roccagorga": {
@@ -665,7 +665,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059016/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059016",
-      "aggiornato": "2026-11-30T04:59:40+01:00",
+      "aggiornato": "2026-11-30T07:44:04+01:00",
       "atti": [
         {
           "titolo": "Servizio di igiene urbana - Affidamento per lo smaltimento dei tipi di rifiuto, codice EER 20.01.32 (Medicinali diversi da quelli di cui alla voce 20.01.31), EER 20.01.34 (Batterie e accumulatori, diversi da quelli di cui alla voce 20.01.33) e EER 08.03.1...",
@@ -723,7 +723,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059005",
-      "aggiornato": "2026-11-30T04:52:11+01:00",
+      "aggiornato": "2026-11-30T07:42:32+01:00",
       "atti": [
         {
           "titolo": "Prot_Par 0060416 del 27-11-2026 - Verbale n. 14 e n. 15 del 19_11_2026 PRIMA e SECONDA SEDUTA della II° Commissione consiliare Urbanistica e decentramento - Lavori pubblici e trasporti.",
@@ -781,7 +781,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059028/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059028",
-      "aggiornato": "2026-11-30T04:52:11+01:00",
+      "aggiornato": "2026-11-30T07:42:32+01:00",
       "atti": [
         {
           "titolo": "Scuola primaria di Melogrosso - Interventi di riparazione, manutenzione e ottimizzazione funzionale della centrale termica. Decisione di contrarre e contestuale affidamento diretto all'impresa ASSITECNICA R.G. DI RANELLUCCI MARCO, ai sensi degli artt. 17, comma 2, e 50, comma 1, lett. b), del D.Lgs. n. 36/2023. Assunzione dell'impegno di spesa. CIG: BE085BD2F7.",
@@ -930,7 +930,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile: il sito non ha risposto in tempo",
       "fonte": "https://www.halleyweb.com/c059019/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059019",
-      "aggiornato": "2026-11-30T04:53:40+01:00",
+      "aggiornato": "2026-11-30T07:44:04+01:00",
       "atti": [
         {
           "titolo": "Organizzazione delle iniziative natalizie \"Priverno Città d'Arte\" - Natale 2026 Approvazione del programma - indirizzi.",
@@ -1228,7 +1228,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.comunedisermoneta.it/c059027/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-11-30T05:00:02+01:00",
+      "aggiornato": "2026-11-30T07:44:04+01:00",
       "atti": [
         {
           "titolo": "Disciplina temporanea di DIVIETO SOSTA VEICOLARE area parcheggio antistante Chiesa S. Tommaso d'Aquino loc. Pontenuovo rif. \" 3^ Giornata del Ringraziamento \"",
@@ -1342,7 +1342,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-11-30T05:00:02+01:00",
+      "aggiornato": "2026-11-30T07:44:04+01:00",
       "atti": [
         {
           "titolo": "Convocazione del Consiglio Comunale in sessione \"URGENZA\" DEL 26/11/2026",
