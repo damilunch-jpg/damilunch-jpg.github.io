@@ -754,6 +754,7 @@
     html += '<a class="filtro' + (tipo === "articolo" ? " is-active" : "") + '" href="' + base + 'gruppo.html#articolo">Articoli</a>';
     html += '<a class="filtro' + (tipo === "comunicato" ? " is-active" : "") + '" href="' + base + 'gruppo.html#comunicato">Comunicati stampa</a>';
     html += "</div>";
+    html += '<div id="articoli-zona"></div>';
 
     if (tipo === "tutti" || tipo === "articolo" || tipo === "comunicato") {
       var articoli = [];
@@ -771,6 +772,7 @@
       }
     }
     mount.innerHTML = html;
+    integraArticoli(null, null);
     if (!mount.getAttribute("data-gruppo-hash")) {
       mount.setAttribute("data-gruppo-hash", "1");
       window.addEventListener("hashchange", renderGruppo);
@@ -983,7 +985,8 @@
       '<h1 class="page-title">' +
       escapeHtml(comune.nome) +
       "</h1>" +
-      "<h2 class=\"section-title\">Articoli e aggiornamenti</h2>";
+      "<h2 class=\"section-title\">Articoli e aggiornamenti</h2>" +
+      '<div id="articoli-zona"></div>';
 
     if (list.length) {
       html += '<div class="lista-articoli">';
@@ -1072,14 +1075,20 @@
     return valore;
   }
 
-  function cardArticoloVivo(articolo, slug) {
+  function cardArticoloVivo(articolo, gruppo) {
     var quando = String(articolo.created_at || "").slice(0, 10);
     var img = immagineSicura(articolo.immagine_url);
-    var href = encodeURIComponent(slug) + ".html#articolo=" + encodeURIComponent(articolo.id);
+    var href = gruppo
+      ? "gruppo.html#articolo=" + encodeURIComponent(articolo.id)
+      : encodeURIComponent(articolo.comune) + ".html#articolo=" + encodeURIComponent(articolo.id);
+    var luogo = gruppo
+      ? (articolo.comune ? nomeComune(articolo.comune) : "Gruppo territoriale")
+      : "";
     return (
       '<article class="card">' +
       (img ? '<img class="articolo-img" src="' + escapeHtml(img) + '" alt="">' : "") +
       '<div class="meta"><span class="badge-tipo badge-articolo">Articolo</span>' +
+      (luogo ? '<span class="tag">' + escapeHtml(luogo) + "</span>" : "") +
       (quando ? '<time datetime="' + escapeHtml(quando) + '">' + escapeHtml(formatDate(quando)) + "</time>" : "") +
       "</div><h3><a href=\"" + href + "\">" + escapeHtml(articolo.titolo) + "</a></h3>" +
       '<p class="excerpt">' + escapeHtml(estrattoArticolo(articolo.corpo)) + "</p></article>"
@@ -1089,15 +1098,17 @@
   function puoInserireArticolo(profilo, slug) {
     if (!profilo || profilo.blocked) return false;
     if (profilo.role === "admin" || profilo.role === "staff") return true;
+    if (!slug) return false;
     return profilo.role === "publisher" && profilo.comune === slug;
   }
 
   function integraArticoli(slug, comune) {
-    var base = basePath();
     clientNewsletter().then(function (client) {
+      var richiesta = client.from("articoli_sito").select("id, titolo, corpo, immagine_url, created_at, comune").eq("pubblicato", true).order("created_at", { ascending: false });
+      if (slug) richiesta = richiesta.eq("comune", slug);
       return Promise.all([
         client.auth.getSession(),
-        client.from("articoli_sito").select("id, titolo, corpo, immagine_url, created_at, comune").eq("comune", slug).eq("pubblicato", true).order("created_at", { ascending: false })
+        richiesta
       ]).then(function (coppia) {
         return { client: client, session: coppia[0], elenco: coppia[1] };
       });
@@ -1149,14 +1160,20 @@
     }
     if (aperto) {
       var img = immagineSicura(aperto.immagine_url);
-      html += '<article class="card articolo-vivo"><p><a href="' + encodeURIComponent(slug) + '.html">← Torna agli articoli di ' + escapeHtml(comune.nome) + "</a></p>";
+      var indietro = slug
+        ? encodeURIComponent(slug) + ".html"
+        : "gruppo.html";
+      var etichettaIndietro = slug ? "agli articoli di " + comune.nome : "agli articoli del gruppo";
+      var luogo = slug ? "" : (aperto.comune ? nomeComune(aperto.comune) : "Gruppo territoriale");
+      html += '<article class="card articolo-vivo"><p><a href="' + indietro + '">← Torna ' + escapeHtml(etichettaIndietro) + "</a></p>";
       html += "<h2>" + escapeHtml(aperto.titolo) + "</h2>";
+      if (luogo) html += '<p class="meta"><span class="tag">' + escapeHtml(luogo) + "</span></p>";
       if (img) html += '<img class="articolo-img" src="' + escapeHtml(img) + '" alt="">';
       html += '<div class="forum-testo">' + (window.M5S_FORMATO ? window.M5S_FORMATO.formattaMessaggio(aperto.corpo) : escapeHtml(aperto.corpo)) + "</div></article>";
     }
     if (articoli.length && !aperto) {
       html += '<div class="lista-articoli">';
-      articoli.forEach(function (a) { html += cardArticoloVivo(a, slug); });
+      articoli.forEach(function (a) { html += cardArticoloVivo(a, !slug); });
       html += "</div>";
     }
     box.innerHTML = html;
@@ -1198,10 +1215,13 @@
         pubblicato: true
       }).then(function (esito) {
         if (esito.error) {
-          msg.textContent = "Articolo non pubblicato. Controlla di avere il permesso per questo comune.";
+          msg.textContent = slug
+            ? "Articolo non pubblicato. Controlla di avere il permesso per questo comune."
+            : "Articolo non pubblicato. Solo staff e admin possono pubblicare nel Gruppo territoriale.";
           return;
         }
-        renderComune(slug);
+        if (slug) renderComune(slug);
+        else renderGruppo();
       }).catch(function () {
         msg.textContent = "Articolo non pubblicato. Controlla la connessione e riprova.";
       });

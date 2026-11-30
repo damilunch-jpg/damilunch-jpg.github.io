@@ -190,7 +190,7 @@ grant execute on function public.forum_puo_scrivere_articolo(text) to authentica
 
 create table if not exists public.articoli_sito (
   id uuid primary key default gen_random_uuid(),
-  comune text not null,
+  comune text,
   titolo text not null check (char_length(titolo) between 3 and 180),
   corpo text not null check (char_length(corpo) between 1 and 15000),
   immagine_url text,
@@ -198,7 +198,8 @@ create table if not exists public.articoli_sito (
   pubblicato boolean not null default true,
   created_at timestamptz not null default now(),
   constraint articoli_sito_comune_check check (
-    comune in (
+    comune is null
+    or comune in (
       'sezze', 'fondi', 'cisterna-di-latina', 'priverno', 'monte-san-biagio',
       'roccasecca-dei-volsci', 'cori', 'bassiano', 'norma', 'lenola',
       'sermoneta', 'terracina', 'rocca-massima', 'roccagorga', 'ceccano', 'sonnino'
