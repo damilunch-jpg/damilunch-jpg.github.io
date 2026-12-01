@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-01T03:14:33+01:00",
+  "aggiornato": "2026-12-01T20:30:37+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -13,7 +13,7 @@ window.M5S_RASSEGNA = {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 3
+      "nuove": 2
     },
     {
       "id": "ilcaffe",
@@ -25,16 +25,126 @@ window.M5S_RASSEGNA = {
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 3
+      "nuove": 6
     },
     {
       "id": "frosinonetoday",
       "nome": "Frosinone Today",
       "esito": "ok",
-      "nuove": 2
+      "nuove": 0
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinacorriere.it/sonnino-sorpreso-a-caccia-nel-parco-dei-monti-ausoni",
+      "titolo": "Sonnino, sorpreso a caccia nel Parco dei Monti Ausoni",
+      "anteprima": "I Carabinieri del nucleo forestale di Priverno, sono intervenuti in località Cascano Campo Soriano nel territorio di Sonnino. A seguito di un controllo del territorio, i militari hanno sorpreso un soggetto che stava cacciando all’ interno del Parco…",
+      "data": "2026-12-01",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "priverno",
+        "sonnino"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/attualita/rita-coluzzi-100-anni-sermoneta.html",
+      "titolo": "Rita Coluzzi spegne 100 candeline e diventa \"sindaca\" per un giorno",
+      "anteprima": "Il compleanno della centenaria di Sermoneta celebrato insieme alla famiglia e indossando la fascia tricolore dalla prima cittadina Giuseppina Giovannoli",
+      "data": "2026-12-01",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "sermoneta"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/politica/raccolta-differenziata-cisterna-aumento-report-arpa.html",
+      "titolo": "Raccolta differenziata, un +24% in un anno: “Il ‘modello Cisterna’ funziona”",
+      "anteprima": "Il Comune commenta con soddisfazione il dato emerso dall’ultimo rapporto di Arpa Lazio: la percentuale di differenziata è passata dal 43% del 2024 al 67% del 2025",
+      "data": "2026-12-01",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/priverno-ignora-il-divieto-di-avvicinamento-arrestato-54enne",
+      "titolo": "Priverno, ignora il divieto di avvicinamento: arrestato 54enne",
+      "anteprima": "Ha violato il divieto di avvicinamento all’ex moglie e al figlio minorenne, finendo in manette. È quanto accaduto nel pomeriggio di ieri a Priverno, dove i Carabinieri della locale Stazione hanno arrestato in flagranza di reato un uomo di 54 anni…",
+      "data": "2026-12-01",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "priverno"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/viola-divieo-avvicinamento-casa-ex-moglie-arresto-priverno.html",
+      "titolo": "Non può avvicinare la ex moglie, ma si presenta sotto casa sua. Scatta l’arresto",
+      "anteprima": "A lanciare l’allarme è stata la donna che ha allertato i carabinieri subito intervenuti. In manette a Priverno un uomo di 54 anni",
+      "data": "2026-12-01",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "priverno"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/01/incendio-alla-chiesa-a-doganella-di-ninfa-distrutto-lingresso",
+      "titolo": "Incendio alla chiesa a Doganella di Ninfa, distrutto l’ingresso",
+      "anteprima": "Chiesa a fuoco, a Cisterna di Latina. Un episodio accaduto nella prima mattinata di lunedì presso l’edificio religioso intitolato a Santa Maria Assunta, nella frazione Doganella di Ninfa, distruggendo quasi completamente il portone d’ingresso in…",
+      "data": "2026-12-01",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/01/fondi-messa-in-sicurezza-di-via-ponte-tavolato-voto-unanime-in-consiglio",
+      "titolo": "Fondi, messa in sicurezza di via Ponte Tavolato: voto unanime in consiglio",
+      "anteprima": "Con voto unanime del consiglio comunale, lunedì mattina a Fondi è stata approvata la messa in sicurezza e l’adeguamento di via Ponte Tavolato, con correlata realizzazione di un tracciato di collegamento con viale Piemonte. Come spiegato dal…",
+      "data": "2026-12-01",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/01/fondi-il-brunello-di-montalcino-torna-a-incontrare-la-gastronomia-pontina",
+      "titolo": "Fondi, il Brunello di Montalcino torna a incontrare la gastronomia pontina",
+      "anteprima": "Venerdì 4 dicembre 2026 torna a Fondi ‘Brunello a Palazzo’, giunto alla sua decima edizione. Il percorso enogastronomico porta in città il Brunello di Montalcino, uno dei più prestigiosi vini rossi italiani, prodotto in Toscana da uve Sangiovese, e…",
+      "data": "2026-12-01",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/01/a-caccia-nel-parco-ausoni-denunciato-dai-carabinieri-forestali",
+      "titolo": "A caccia nel Parco Ausoni, denunciato dai carabinieri forestali",
+      "anteprima": "Nei giorni scorsi, nell’ambito delle attività di controllo del territorio finalizzato alla prevenzione e repressione degli illeciti in materia venatoria, i carabinieri del nucleo forestale di Priverno sono intervenuti a Sonnino, in località Cascano…",
+      "data": "2026-12-01",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "priverno",
+        "sonnino"
+      ]
+    },
     {
       "url": "https://www.latinatoday.it/cronaca/spari-sezze-scalo-2023-arresto.html",
       "titolo": "Spari nel piazzale di Sezze Scalo: un avvertimento alla fazione criminale contrapposta",
