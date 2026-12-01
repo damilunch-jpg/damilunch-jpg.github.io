@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-11-30T12:41:02+01:00",
+  "aggiornato": "2026-12-01T03:14:33+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -13,7 +13,7 @@ window.M5S_RASSEGNA = {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 1
+      "nuove": 3
     },
     {
       "id": "ilcaffe",
@@ -25,16 +25,64 @@ window.M5S_RASSEGNA = {
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 5
+      "nuove": 3
     },
     {
       "id": "frosinonetoday",
       "nome": "Frosinone Today",
       "esito": "ok",
-      "nuove": 1
+      "nuove": 2
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinatoday.it/cronaca/spari-sezze-scalo-2023-arresto.html",
+      "titolo": "Spari nel piazzale di Sezze Scalo: un avvertimento alla fazione criminale contrapposta",
+      "anteprima": "Tre anni dopo i fatti è stato arrestato un 58enne: esplose almeno sei colpi di pistola contro un'auto in cui c'erano due uomini",
+      "data": "2026-11-30",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "sezze"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/sezze-vita-di-strada-il-libro-di-sandy-medioli",
+      "titolo": "Sezze, “Vita di strada”: il libro di Sandy Medioli",
+      "anteprima": "Ci sono storie che nascono dal bisogno di non dimenticare. È da questo desiderio che prende forma “Vita di strada”, il primo libro di Sandy Medioli, nata a Sezze nel 1983 e oggi residente a Rivalta di Torino. Un’opera autobiografica che riporta al…",
+      "data": "2026-11-30",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "sezze"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/11/30/sezze-colpi-di-pistola-a-sezze-scalo-58enne-ai-domiciliari",
+      "titolo": "Sezze, colpi di pistola a Sezze Scalo: 58enne ai domiciliari",
+      "anteprima": "È finito agli arresti domiciliari un uomo di 58 anni residente a Sezze, raggiunto da un’ordinanza cautelare per la presunta detenzione e il porto illegale di una pistola in luogo pubblico. Il provvedimento, emesso dal Giudice per le indagini…",
+      "data": "2026-11-30",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "sezze"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/sezze-scalo-sparatoria-nel-piazzale-arrestato-dopo-oltre-tre-anni",
+      "titolo": "Sezze Scalo, sparatoria nel piazzale: arrestato dopo oltre tre anni",
+      "anteprima": "L’episodio risale al 5 gennaio 2023. Secondo la ricostruzione degli investigatori, l’uomo di 58 anni finito ai domiciliari, avrebbe esploso diversi colpi di pistola nell’ambito di una contrapposizione legata a interessi illeciti. Un regolamento di…",
+      "data": "2026-11-30",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "sezze"
+      ]
+    },
     {
       "url": "https://www.latinatoday.it/sport/volley/pordenone-cisterna-1-3-tabellini-29-novembre-2026.html",
       "titolo": "Riecco il Cisterna Volley: torna la vittoria, tre punti importanti a Pordenone",
@@ -87,6 +135,18 @@ window.M5S_RASSEGNA = {
       "url": "https://www.frosinonetoday.it/politica/ceccano-presidio-forza-nuova-mozione-divieto-concessione-spazi-pubblici.html",
       "titolo": "Ceccano, presidio di Forza Nuova in piazza. Presentata una mozione per vietare la concessione di spazi pubblici alle organizzazioni antidemocratiche",
       "anteprima": "La proposta prevede la modifica del regolamento comunale, introducendo l'obbligo di sottoscrivere una dichiarazione di adesione ai valori costituzionali dell'antifascismo e di ripudio di ogni forma di razzismo e discriminazione",
+      "data": "2026-11-30",
+      "testata": "frosinonetoday",
+      "testataNome": "Frosinone Today",
+      "logo": "img/testate/frosinonetoday.png",
+      "comuni": [
+        "ceccano"
+      ]
+    },
+    {
+      "url": "https://www.frosinonetoday.it/eventi/ceccano-festa-di-san-nicola-2026.html",
+      "titolo": "Ceccano, Festa di San Nicola",
+      "anteprima": "Domenica 6 dicembre 2026, dalle ore 15:00, a Ceccano: in provincia di Frosinone, nel cuore della…",
       "data": "2026-11-30",
       "testata": "frosinonetoday",
       "testataNome": "Frosinone Today",
