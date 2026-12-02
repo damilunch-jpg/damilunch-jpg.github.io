@@ -1,19 +1,19 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-01T20:30:37+01:00",
+  "aggiornato": "2026-12-02T17:12:27+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 3
+      "nuove": 5
     },
     {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 2
+      "nuove": 5
     },
     {
       "id": "ilcaffe",
@@ -25,7 +25,7 @@ window.M5S_RASSEGNA = {
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 6
+      "nuove": 7
     },
     {
       "id": "frosinonetoday",
@@ -35,6 +35,114 @@ window.M5S_RASSEGNA = {
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinacorriere.it/porta-napoletana-nove-rinvii-a-giudizio-e-due-proscioglimenti",
+      "titolo": "“Porta Napoletana”: nove rinvii a giudizio e due proscioglimenti",
+      "anteprima": "Sono stati rinviati a giudizio Eduardo Marano, l’ex consigliere comunale di Terracina, Gavino De Gregorio, Sisto Maggi, Michele Minale, Silvia Giuliani, Marika Minale, Andrea Belviso, Mario di Sauro e Paolo Coppola. Queste le decisioni del giudice…",
+      "data": "2026-12-02",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "terracina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/sezze-ha-un-nuovo-maestro-di-karate-kevin-reiter",
+      "titolo": "Sezze ha un nuovo Maestro di Karate: Kevin Reiter",
+      "anteprima": "Cresce ancora la squadra tecnica dell’Asd Bonsai Karate Shito Ryu di Sezze, che festeggia un nuovo Maestro qualificato. Nello scorso fine settimana, dal 27 al 29 novembre, a Salsomaggiore Terme, si sono tenuti gli esami nazionali per le qualifiche…",
+      "data": "2026-12-02",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "sezze"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/02/priverno-viola-il-divieto-di-avvicinamento-allex-moglie-arrestato-un-54enne",
+      "titolo": "Priverno, viola il divieto di avvicinamento all’ex moglie: arrestato un 54enne",
+      "anteprima": "Un uomo di 54 anni, di origine rumena, è stato arrestato in flagranza dai Carabinieri a Priverno per aver violato il divieto di avvicinamento all’ex moglie e al figlio minorenne. Il provvedimento era già stato disposto nei suoi confronti…",
+      "data": "2026-12-02",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "priverno"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/priverno-lavori-illeciti-su-un-edificio-gia-sequestrato-una-denuncia",
+      "titolo": "Priverno, lavori illeciti su un edificio già sequestrato: una denuncia",
+      "anteprima": "Lavori abusivi su un edificio già oggetto di sequestro. Accade a Priverno, nello specifico nei pressi di Mezzagosto, dove i carabinieri Forestali hanno accertato l’illecito attuato, di fatto, in area gravata da uso civico e in assenza di titolo…",
+      "data": "2026-12-02",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "priverno"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/sport/volley/cisterna-lube-civitanova-presentazione-partita-2-dicembre-2026.html",
+      "titolo": "Il Cisterna Volley torna subito in campo: arriva la Lube Civitanova",
+      "anteprima": "Dopo il successo di domenica a Pordenone, i pontini subito chiamati a una vera impresa. In campo alle 20.30 di mercoledì 2 dicembre(in diretta su RaiSport)",
+      "data": "2026-12-02",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/fondi-il-sindaco-premia-gli-studenti-del-pacinotti-per-il-cortometraggio-sullinclusione",
+      "titolo": "Fondi, il sindaco premia gli studenti del “Pacinotti” per il cortometraggio sull’inclusione",
+      "anteprima": "In occasione della Giornata internazionale delle persone con disabilità, il Comune di Fondi incontrerà gli studenti dell’I.I.S. Pacinotti protagonisti del cortometraggio “Il Cantico: un abbraccio universale”. L’appuntamento è fissato per il 3…",
+      "data": "2026-12-02",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/02/cisterna-via-libera-alla-variazione-di-bilancio-oltre-un-milione-per-il-museo-archeologico-di-palazzo-caetani",
+      "titolo": "Cisterna, via libera alla variazione di Bilancio: oltre un milione per il Museo Archeologico di Palazzo Caetani",
+      "anteprima": "Il progetto del primo Museo Archeologico di Cisterna compie un nuovo passo avanti. Il Consiglio comunale ha approvato la variazione al Bilancio di previsione 2026-2028, destinando oltre 1,2 milioni di euro alla musealizzazione di Palazzo Caetani…",
+      "data": "2026-12-02",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/02/cisterna-la-raccolta-differenziata-sale-al-673-il-dato-certificato-da-arpa-lazio",
+      "titolo": "Cisterna, la raccolta differenziata sale al 67,3%: il dato certificato da Arpa Lazio",
+      "anteprima": "Cisterna cambia passo nella gestione dei rifiuti e supera ampiamente la soglia prevista dalla normativa nazionale. A fotografare il risultato è il rapporto 2025 di Arpa Lazio, che attribuisce al Comune pontino una percentuale di raccolta…",
+      "data": "2026-12-02",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/cisterna-dispersione-scolastica-il-patto-educativo",
+      "titolo": "Cisterna, dispersione scolastica: il patto educativo",
+      "anteprima": "Comune e scuole fanno squadra per costruire una comunità educante e offrire nuove opportunità alle giovani generazioni. È stato sottoscritto questa mattina, nella Sala delle Statue del Comune di Cisterna, il Patto Educativo di Comunità, un…",
+      "data": "2026-12-02",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
     {
       "url": "https://www.latinacorriere.it/sonnino-sorpreso-a-caccia-nel-parco-dei-monti-ausoni",
       "titolo": "Sonnino, sorpreso a caccia nel Parco dei Monti Ausoni",
@@ -85,9 +193,45 @@ window.M5S_RASSEGNA = {
       ]
     },
     {
+      "url": "https://www.latinatoday.it/eventi/teatro-gigi-proietti-stagione-2026-2027-priverno.html",
+      "titolo": "Priverno, da Ettore Bassi a Paola Quattrini: la nuova stagione del Teatro Gigi Proietti",
+      "anteprima": "Prende il via domenica 13 dicembre la stagione teatrale 2026-2027 del Teatro Comunale Gigi…",
+      "data": "2026-12-01",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "priverno"
+      ]
+    },
+    {
       "url": "https://www.latinatoday.it/cronaca/viola-divieo-avvicinamento-casa-ex-moglie-arresto-priverno.html",
       "titolo": "Non può avvicinare la ex moglie, ma si presenta sotto casa sua. Scatta l’arresto",
       "anteprima": "A lanciare l’allarme è stata la donna che ha allertato i carabinieri subito intervenuti. In manette a Priverno un uomo di 54 anni",
+      "data": "2026-12-01",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "priverno"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/eventi/natale-2026-al-sermoneta-shopping-center.html",
+      "titolo": "Natale al Sermoneta Shopping Center: tante sorprese per i bambini",
+      "anteprima": "Arriva il periodo natalizio e i centri commerciali si riempiono di persone che corrono di qua e…",
+      "data": "2026-12-01",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "sermoneta"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/eventi/natale-mercato-feste-2026-priverno.html",
+      "titolo": "Mercato delle feste di Natale: a Priverno le idee regalo sono a km zero",
+      "anteprima": "A Priverno per le feste si tiene una bella iniziativa che promuove il commercio locale e le…",
       "data": "2026-12-01",
       "testata": "latinatoday",
       "testataNome": "Latina Today",
