@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-02T19:19:15+01:00",
+  "aggiornato": "2026-12-02T21:39:30+01:00",
   "comuni": {
     "cori": {
       "ok": true,
@@ -444,7 +444,7 @@
       "esito": "errore",
       "errore": "Il portale dell'albo segnala una manutenzione in corso",
       "fonte": "https://servizionline.comune.sonnino.latina.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201895",
-      "aggiornato": "2026-12-02T19:19:15+01:00",
+      "aggiornato": "2026-12-02T21:39:30+01:00",
       "atti": []
     },
     "roccagorga": {
@@ -671,7 +671,7 @@
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059016/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059016",
-      "aggiornato": "2026-12-02T19:12:55+01:00",
+      "aggiornato": "2026-12-02T21:31:44+01:00",
       "atti": [
         {
           "titolo": "PROROGA AFFIDAMENTO INCARICO PROFESSIONALE QUALE ATTIVITÀ DI SUPPORTO TECNICO AL RUP ai sensi dell'art. 50, comma 1, lett. b), del Codice dei contratti pubblici di cui al Decreto Legislativo n. 36/2023; codice CIG BDF90127AA",
@@ -729,7 +729,7 @@
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059005",
-      "aggiornato": "2026-12-02T18:57:15+01:00",
+      "aggiornato": "2026-12-02T21:30:13+01:00",
       "atti": [
         {
           "titolo": "REGOLAMENTAZIONE PROVVISORIA DELLA CIRCOLAZIONE VEICOLARE MEDIANTE L'ISTITUZIONE DI DIVIETO DI SOSTA, DALLE ORE 08:00 ALLE ORE 16:00 DEL 03 E 04 DICEMBRE 2026 (E COMUNQUE FINO AL TERMINE DEI LAVORI), PER CONSENTIRE LO SVOLGIMENTO DEI LAVORI DI RIPRISTINO DELLA SEGNALETICA ORIZZONTALE IN VIA ALDO MORO.",
@@ -787,7 +787,7 @@
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059028/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059028",
-      "aggiornato": "2026-12-02T18:57:15+01:00",
+      "aggiornato": "2026-12-02T21:30:13+01:00",
       "atti": [
         {
           "titolo": "NOMINA RESPONSABILE DEL SETTORE II FINANZIARIO E PARTECIPATE EX ART. 110 C. 1 DEL TUEL.",
@@ -936,7 +936,7 @@
       "esito": "errore",
       "errore": "Fonte non raggiungibile: il sito non ha risposto in tempo",
       "fonte": "https://www.halleyweb.com/c059019/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059019",
-      "aggiornato": "2026-12-02T18:58:46+01:00",
+      "aggiornato": "2026-12-02T21:31:44+01:00",
       "atti": [
         {
           "titolo": "Regolamentazione provvisoria della circolazione, dalle ore 7:30 alle ore 12:30 e comunque fino ad ultimazione delle operazioni di taglio dell'erba, per i giorni 3 e 4 Dicembre 2026, in varie strade del centro urbano.",
@@ -1234,7 +1234,7 @@
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.comunedisermoneta.it/c059027/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-02T19:13:16+01:00",
+      "aggiornato": "2026-12-02T21:31:44+01:00",
       "atti": [
         {
           "titolo": "APPROVAZIONE DELLO SCHEMA DI CONTRATTO DI LOCAZIONE DA STIPULARSI CON IL MINISTERO DELL'INTERNO - PREFETTURA U.T.G. DI LATINA PER GLI IMMOBILI COMUNALI ADIBITI A STAZIONE DEI CARABINIERI E ALLOGGI COLLETTIVI DEL PERSONALE - PROVVEDIMENTI",
@@ -1348,7 +1348,7 @@
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-02T19:13:16+01:00",
+      "aggiornato": "2026-12-02T21:31:44+01:00",
       "atti": [
         {
           "titolo": "Convocazione del Consiglio Comunale in sessione \"URGENZA\" DEL 26/11/2026",
@@ -1388,18 +1388,102 @@
       ]
     },
     "ceccano": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Errore imprevisto: IncompleteRead(32453 bytes read)",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597",
-      "aggiornato": "2026-12-02T19:19:03+01:00",
+      "aggiornato": "2026-12-02T21:39:15+01:00",
       "atti": [
+        {
+          "titolo": "METANODOTTO DENOMINATO \"LAVORI DI MANTENIMENTO DELLA BRETELLA S.G.I. NUCLEO INDUSTRIALE FROSINONE NEI COMUNI DI CECCANO (FR) E FROSINONE\" TRATTO BRETELLA FAITO - KLOPMAN DN 200 (8\"), DP 24 BAR - COMUNICAZIONE DI DEPOSITO INDENNITÀ DI ASSERVIMENTO E DI OCCUPAZIONE TEMPORANEA. ORDINANZA DI DEPOSITO EMESSA DALLA PROVINCIA DI FROSINONE PROT. 15076/2025 DEL 28/04/2025. DEPOSITO INDENNITÀ ID05 CECCANO (FR).",
+          "data": "2026-12-02",
+          "tipo": "Atti Amministrativi Altri Enti",
+          "numero": "2059/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21532"
+        },
+        {
+          "titolo": "LIQUIDAZIONE FATTURA - SPEEDILY SOC.COOP. A R.L. 30-11-2026/15/SP (2026.AA.1878) (DETERMINA/2026/1348/02-12-2026)",
+          "data": "2026-12-02",
+          "tipo": "Determine",
+          "numero": "2061/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21534"
+        },
+        {
+          "titolo": "AFFIDAMENTO DIRETTO, AI SENSI DELL'ARTICOLO 50, COMMA 1, LETT. B), DEL D. LGS. 36/2023, DEL SERVIZIO DI NOLEGGIO, INSTALLAZIONE, MANUTENZIONE/ASSISTENZA TECNICA E SUCCESSIVO SMONTAGGIO DELLE LUMINARIE ARTISTICHE E DEGLI ADDOBBI SCENOGRAFICI IN OCCASIONE DELLE FESTIVITÀ NATALIZIE \"2026/2027\". DETERMINA A CONTRARRE. (DETERMINA/2026/1347/02-12-2026)",
+          "data": "2026-12-02",
+          "tipo": "Determine",
+          "numero": "2060/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21533"
+        },
+        {
+          "titolo": "SERVIZIO DELLA RACCOLTA DIFFERENZIATA INTEGRATA DOMICILIARE (PORTA A PORTA) DEI RIFIUTI SOLIDI URBANI, DEI SERVIZI DI IGIENE URBANA, CONNESSI E DI SPAZZAMENTO, NONCHÉ DELLA GESTIONE DEL CENTRO DI RACCOLTA DEL COMUNE DI CECCANO. IMPEGNO DI SPESA CANONE MENSILITÀ \"OTTOBRE 2026\" (DETERMINA/2026/1345/01-12-2026)",
+          "data": "2026-12-01",
+          "tipo": "Determine",
+          "numero": "2057/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21530"
+        },
+        {
+          "titolo": "PROGETTO \"GIOVANI INSIEME\" - COSTITUZIONE DI CENTRI D'AGGREGAZIONE GIOVANILE (C.A.G.), LEGGE REGIONALE 29 NOVEMBRE 2001, N. 29, DELIBERAZIONE DI GIUNTA REGIONALE N. 1084 DEL 13 DICEMBRE 2024, DETERMINAZIONE DIRIGENZIALE REGIONALE N. G15770 DEL 24.11.2025, DETERMINAZIONE DIRIGENZIALE REGIONE LAZIO N. G13865 DEL 12.10.2026 - AFFIDAMENTO DIRETTO AI SENSI DELL'ARTICOLO 50, COMMA 1, LETT. B), DEL D. LGS. 36/2023 PER LA FORNITURA DI UN IMPIANTO DI CONDIZIONAMENTO DA POSIZIONARE AL PIANO PRIMO DELL'IMM",
+          "data": "2026-12-01",
+          "tipo": "Determine",
+          "numero": "2058/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21531"
+        },
+        {
+          "titolo": "PROCEDURA NEGOZIATA SENZA BANDO, AI SENSI DELL'ARTICOLO 187 DEL D. LGS. 31 MARZO 2023, N. 36, PER L'AFFIDAMENTO IN CONCESSIONE DEL SERVIZIO DI DISTRIBUZIONE AUTOMATICA DI BEVANDE (CALDE E FREDDE) E SNACK (DOLCI E SALATI) PRESSO L'ISTITUTO COMPRENSIVO DI SUPINO, MOROLO E PATRICA. DURATA TRIENNALE. APPROVAZIONE VERBALE E DICHIARAZIONE DI GARA DESERTA. CODICE CIG: BC304866C8. (DETERMINA/2026/1343/01-12-2026)",
+          "data": "2026-12-01",
+          "tipo": "Determine",
+          "numero": "2055/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21528"
+        },
+        {
+          "titolo": "PROCEDURA DI GARA PER AFFIDAMENTO SERVIZIO COMUNALE DI REFEZIONE E MENSA SCOLASTICA IN FAVORE DEGLI ALUNNI DELLA SEZIONE PRIMAVERA, SCUOLA DELL'INFANZIA E SCUOLA PRIMARIA PER LA DURATA TEMPORALE DI CINQUE ANNUALITÀ SCOLASTICHE A DECORRERE DALL'ANNO SCOLASTICO \"2025/2026\". CODICE CIG B8D2FE10FF. INCENTIVI FUNZIONI TECNICHE EX ARTICOLO 45 DEL D. LGS. 36/2023. IMPEGNO SPESA. (DETERMINA/2026/1344/01-12-2026)",
+          "data": "2026-12-01",
+          "tipo": "Determine",
+          "numero": "2056/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21529"
+        },
+        {
+          "titolo": "OGGETTO: POR-FESR LAZIO 2014-2020 - ATTUAZIONE DELL'AZIONE 5.1.1. \" INTERVENTI DI MESSA IN SICUREZZA E PER L'AUMENTO DELLA RESILIENZA DEI TERRITORI PIU'ESPOSTI A RISCHIO DI EROSIONE COSTIERA\". INTERVENTO CODICE RENDIS N. 121R498/G1 CODICE MONITORAGGIO REGIONALE A0123E202 - CUP: B88H17000120006; CIG B04B4538A0 \"LAVORI DI SITEMAZIONE IDRAULICA LUNGO FIUME SACCO. LIQUIDAZIONE SAL N° 1 ALLA SOC. EDIL VALLE S.R.L. \" (DETERMINA/2026/1342/01-12-2026)",
+          "data": "2026-12-01",
+          "tipo": "Determine",
+          "numero": "2051/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21524"
+        },
+        {
+          "titolo": "METANODOTTO DENOMINATO \"LAVORI DI MANTENIMENTO DELLA BRETELLA S.G.I. NUCLEO INDUSTRIALE FROSINONE NEI COMUNI DI CECCANO (FR) E FROSINONE\" TRATTO ANTENNA VISCOLUBE DN 100 (4\"), DP 24 BAR - COMUNICAZIONE DI DEPOSITO INDENNITÀ DI ASSERVIMENTO E DI OCCUPAZIONE TEMPORANEA. ORDINANZA DI DEPOSITO INDENNITÀ ID04 CECCANO (FR).",
+          "data": "2026-12-01",
+          "tipo": "Atti Amministrativi Altri Enti",
+          "numero": "2054/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21527"
+        },
         {
           "titolo": "LIQUIDAZIONE FATTURE - SPEEDILY SOC.COOP. A R.L. 18-11-2026/14/SP (2026.AA.1790) - SPEEDILY SOC.COOP. A R.L. 18-11-2026/13/SP (2026.AA.1863) (DETERMINA/2026/1339/01-12-2026)",
           "data": "2026-12-01",
           "tipo": "Determine",
           "numero": "2049/2026",
           "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21522"
+        },
+        {
+          "titolo": "IMPEGNO E LIQUIDAZIONE QUOTA ASSOCIATIVA 2026 CONSORZIO INDUSTRIALE DEL LAZIO (DETERMINA/2026/1340/01-12-2026)",
+          "data": "2026-12-01",
+          "tipo": "Determine",
+          "numero": "2050/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21523"
+        },
+        {
+          "titolo": "DETERMINA A CONTRARRE PER L'AFFIDAMENTO DEL SERVIZIO DI CONSULENZA ED ASSISTENZA TECNICA FINALIZZATA ALL'OTTENIMENTO DELL'AUTORIZZAZIONE ALLO SCARICO ACQUE, AI SENSI DELL'ART. 124 DEL D.LGS. 152/2006 E SS.MM.II, DEL CENTRO DI RACCOLTA DEL COMUNE DI CECCANO, AI SENSI DELL'ART.50, COMMA 1 LETTERA B) DEL DECRETO LEGISLATIVO N.36/2023 (DETERMINA/2026/1341/01-12-2026)",
+          "data": "2026-12-01",
+          "tipo": "Determine",
+          "numero": "2052/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21525"
+        },
+        {
+          "titolo": "ADOZIONE PROGRAMMATA TRIENANLE DEI LAVORI PUBBLICI ANNI 2027/2029 ED ELENCO ANNUALE 2027 E PROGRAMMA TRIENNALE DEGLI ACQUISTI DI BENI E SERVIZI 2027/2029. RICHIESTA DI PUBBLICAZIONE AI SENSI DELL'ART. 5, COMMA 5, DELL'ALLEGATO I. 5 AL D.LGS. N. 36/2023",
+          "data": "2026-12-01",
+          "tipo": "Avvisi",
+          "numero": "2053/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21526"
         },
         {
           "titolo": "REALIZZAZIONE DELL'EVENTO SVOLTO PRESSO IL COMUNE DI SERRONE, RIENTRANTE NEL PROGETTO DENOMINATO \"I LUOGHI DEL CUORE\" FACENTE PARTE DELLA PROGETTUALITÀ \"BIBLIOCONNESSIONI – COMUNITA' CHE LEGGONO E CONDIVIDONO NELLA VALLE DEL SACCO\". LIQUIDAZIONE FATTURA ASSOCIAZIONE CULTURALE GRUPPO STORICO \"QUANDO IL PAPA ERA RE\". (DETERMINA/2026/1338/30-11-2026)",
@@ -1451,34 +1535,6 @@
           "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21507"
         },
         {
-          "titolo": "REALIZZAZIONE DI N. 8 EVENTI RIENTRANTI NEL PROGETTO DENOMINATO \"I LUOGHI DEL CUORE\" FACENTE PARTE DELLA PROGETTUALITÀ \"BIBLIOCONNESSIONI - COMUNITA' CHE LEGGONO E CONDIVIDONO NELLA VALLE DEL SACCO\". LIQUIDAZIONE FATTURA. (DETERMINA/2026/1325/27-11-2026)",
-          "data": "2026-11-27",
-          "tipo": "Determine",
-          "numero": "2028/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21501"
-        },
-        {
-          "titolo": "REALIZZAZIONE DELL'EVENTO SVOLTO PRESSO IL COMUNE DI SERRONE, RIENTRANTE NEL PROGETTO DENOMINATO \"I LUOGHI DEL CUORE\" FACENTE PARTE DELLA PROGETTUALITÀ \"BIBLIOCONNESSIONI – COMUNITA' CHE LEGGONO E CONDIVIDONO NELLA VALLE DEL SACCO\". LIQUIDAZIONE FATTURA - COMPAGNIA TEATRALE TETTE CA ME TENGO APS. (DETERMINA/2026/1322/27-11-2026)",
-          "data": "2026-11-27",
-          "tipo": "Determine",
-          "numero": "2025/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21498"
-        },
-        {
-          "titolo": "REALIZZAZIONE DELL'EVENTO SVOLTO NEL COMUNE DI PALIANO E RIENTRANTE NEL PROGETTO DENOMINATO \"I LUOGHI DEL CUORE\" FACENTE PARTE DELLA PROGETTUALITÀ \"BIBLIOCONNESSIONI – COMUNITA' CHE LEGGONO E CONDIVIDONO NELLA VALLE DEL SACCO\". LIQUIDAZIONE FATTURA (DETERMINA/2026/1317/27-11-2026)",
-          "data": "2026-11-27",
-          "tipo": "Determine",
-          "numero": "2020/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21493"
-        },
-        {
-          "titolo": "PUBBLICAZIONE ANNO 2026 NRO.47 UFFICIO 1 RIFERITA A FABRIZIO GALDI E IORDANOS ABRAHA",
-          "data": "2026-11-27",
-          "tipo": "Processi Verbali",
-          "numero": "2029/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21502"
-        },
-        {
           "titolo": "LIQUIDAZIONE FATTURA - LAUNDRY QUALITY SERVICE S.R.L. 18-11-2026/101-FE (2026.AA.1794) (DETERMINA/2026/1333/27-11-2026)",
           "data": "2026-11-27",
           "tipo": "Determine",
@@ -1528,34 +1584,6 @@
           "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21511"
         },
         {
-          "titolo": "FORNITURA, NOLEGGIO, INSTALLAZIONE E SMONTAGGIO LUMINARIE ARTISTICHE NATALIZIE \"2026/2027\". ATTO INDIRIZZO. (GIUNTA/2026/287/25-11-2026)",
-          "data": "2026-11-27",
-          "tipo": "Delibere di Giunta",
-          "numero": "2031/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21504"
-        },
-        {
-          "titolo": "FORNITURA DI MATERIALE STAMPABILE E COMUNICAZIONE, COME PREVISTO PER LA PROGETTUALITÀ \"BIBLIOCONNESSIONI – COMUNITA' CHE LEGGONO E CONDIVIDONO NELLA VALLE DEL SACCO\". LIQUIDAZIONE FATTURA (DETERMINA/2026/1324/27-11-2026)",
-          "data": "2026-11-27",
-          "tipo": "Determine",
-          "numero": "2027/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21500"
-        },
-        {
-          "titolo": "FORNITURA DI LIBRI IN ATTUAZIONE DEL PROGETTO DENOMINATO \"BIBLIORAP: OLTRE LA LINEA D'OMBRA\", DI CUI ALLA D.G.R. 883/2025. LIQUIDAZIONE FATTURA - LIBRERIE KAPPA S.R.L. (DETERMINA/2026/1321/27-11-2026)",
-          "data": "2026-11-27",
-          "tipo": "Determine",
-          "numero": "2024/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21497"
-        },
-        {
-          "titolo": "FORNITURA DI LIBRI IN ATTUAZIONE DEL PROGETTO DENOMINATO \"BIBLIORAP: OLTRE LA LINEA D'OMBRA\", DI CUI ALLA D.G.R. 883/2025. LIQUIDAZIONE FATTURA - LIBRERIE GIUNTI SRL (DETERMINA/2026/1320/27-11-2026)",
-          "data": "2026-11-27",
-          "tipo": "Determine",
-          "numero": "2023/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21496"
-        },
-        {
           "titolo": "EROGAZIONE CONTRIBUTO ECONOMICO AD UTENTE DEL SERVIZIO SOCIALE (DETERMINA/2026/1326/27-11-2026)",
           "data": "2026-11-27",
           "tipo": "Determine",
@@ -1570,39 +1598,11 @@
           "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21505"
         },
         {
-          "titolo": "COORDINAMENTO DEL SISTEMA BIBLIOTECARIO E GESTIONE ORGANIZZATIVA DELLE ATTIVITÀ DI RETE, COME PREVISTO PER LA PROGETTUALITÀ \"BIBLIOCONNESSIONI – COMUNITA' CHE LEGGONO E CONDIVIDONO NELLA VALLE DEL SACCO\". LIQUIDAZIONE FATTURA. (DETERMINA/2026/1319/27-11-2026)",
-          "data": "2026-11-27",
-          "tipo": "Determine",
-          "numero": "2022/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21495"
-        },
-        {
-          "titolo": "COORDINAMENTO DEL SISTEMA BIBLIOTECARIO E GESTIONE ORGANIZZATIVA DELLE ATTIVITÀ DI RETE INERENTI IL MONITORAGGIO DELLO STATO DI AGGIORNAMENTO, COMPLETEZZA E COERENZA DEL CATALOGO BIBLIOGRAFICO NONCHE' ATTRAVERSO ATTIVITÀ DI CATALOGAZIONE, COME PREVISTO PER LA PROGETTUALITÀ \"BIBLIOCONNESSIONI - COMUNITA' CHE LEGGONO E CONDIVIDONO NELLA VALLE DEL SACCO\". LIQUIDAZIONE FATTURA (DETERMINA/2026/1318/27-11-2026)",
-          "data": "2026-11-27",
-          "tipo": "Determine",
-          "numero": "2021/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21494"
-        },
-        {
           "titolo": "CONCESSIONE PATROCINIO COMUNALE GRATUITO PER UNA SERIE DI PROIEZIONI PUBBLICHE DA TENERSI NELLE GIORNATE DEL 28.11.2026, 05.12.2026, 15.12.2026 E 19.12.2026 PRESSO L'AUDITORIUM DELLA BIBLIOTECA COMUNALE A CURA DEL COMITATO \"CENTRO STORICO DI CECCANO\". (GIUNTA/2026/289/25-11-2026)",
           "data": "2026-11-27",
           "tipo": "Delibere di Giunta",
           "numero": "2033/2026",
           "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21506"
-        },
-        {
-          "titolo": "AFFIDAMENTO DIRETTO AI SENSI DELL'ARTICOLO 50, COMMA 1, LETT. B), DEL D. LGS. 36/2023, PER LA FORNITURA E SOSTITUZIONE DELLA BATTERIA DELL'AUTOVETTURA DI PROPRIETÀ COMUNALE TARGATA \"GH445EV\". IMPEGNO DI SPESA. (DETERMINA/2026/1323/27-11-2026)",
-          "data": "2026-11-27",
-          "tipo": "Determine",
-          "numero": "2026/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21499"
-        },
-        {
-          "titolo": "2^ EDIZIONE DEL CONCORSO DI POESIA DENOMINATO \"LIBERA ME\". INDIRIZZI E DETERMINAZIONI. (GIUNTA/2026/286/24-11-2026)",
-          "data": "2026-11-27",
-          "tipo": "Delibere di Giunta",
-          "numero": "2030/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21503"
         }
       ]
     },
