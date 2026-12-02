@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_m5s.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_UFFICIALE = {
-  "aggiornato": "2026-11-27T18:57:09+01:00",
+  "aggiornato": "2026-12-02T06:34:08+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -17,6 +17,16 @@ window.M5S_UFFICIALE = {
     }
   ],
   "voci": [
+    {
+      "url": "https://www.movimento5stelle.eu/torino-serve-nuovo-ospedale-ma-la-sanita-pubblica-va-tutelata-senza-sacrificare-ambiente",
+      "titolo": "A Torino serve un nuovo ospedale, ma la sanità pubblica va tutelata senza sacrificare l’ambiente",
+      "anteprima": "Tutelare la sanità pubblica senza sacrificare l’ambiente. La battaglia che il Movimento 5 Stelle sta combattendo in Piemonte, da mesi e mesi, va in questa direzione. La difesa della sanità e dell’ambiente sono due facce della stessa medaglia…",
+      "data": "2026-12-01",
+      "fonte": "nazionale",
+      "fonteNome": "Movimento 5 Stelle",
+      "etichetta": "Dal Nazionale",
+      "logo": "img/m5s/movimento5stelle.png"
+    },
     {
       "url": "https://www.movimento5stelle.eu/armi-si-cure-no-domenica-ad-avezzano-con-giuseppe-conte",
       "titolo": "Armi sì, cure no? Domenica ad Avezzano con Giuseppe Conte",
