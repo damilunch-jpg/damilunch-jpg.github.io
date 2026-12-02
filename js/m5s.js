@@ -1,13 +1,13 @@
 /* Generato da scripts/sync_m5s.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_UFFICIALE = {
-  "aggiornato": "2026-12-02T06:34:08+01:00",
+  "aggiornato": "2026-12-02T14:19:25+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "nazionale",
       "nome": "Movimento 5 Stelle",
       "esito": "ok",
-      "nuove": 1
+      "nuove": 2
     },
     {
       "id": "regionale",
@@ -17,6 +17,26 @@ window.M5S_UFFICIALE = {
     }
   ],
   "voci": [
+    {
+      "url": "https://www.movimento5stelle.eu/la-guerra-la-paghi-tu-come-ci-tolgono-soldi-per-spenderli-in-armi",
+      "titolo": "La guerra la paghi tu – Come ci tolgono i soldi per spenderli in armi",
+      "anteprima": "Ogni euro che va in un cacciabombardiere è un euro che manca a un pronto soccorso, a una scuola, a una pensione. E a pagare il conto non sono i governi, ma le famiglie: quelle che aspettano mesi per una visita specialistica, che non arrivano a fine…",
+      "data": "2026-12-02",
+      "fonte": "nazionale",
+      "fonteNome": "Movimento 5 Stelle",
+      "etichetta": "Dal Nazionale",
+      "logo": "img/m5s/movimento5stelle.png"
+    },
+    {
+      "url": "https://www.movimento5stelle.eu/dove-cresce-una-nota-cresce-la-pace",
+      "titolo": "Dove cresce una nota cresce la pace",
+      "anteprima": "Mentre il dibattito pubblico parla di economia di guerra e di miliardi spesi in armi, noi scegliamo di parlare di bambini, di musica e di futuro. Il Gruppo Territoriale M5S Alessandria vi invita a “Dove cresce una nota cresce la pace”, un incontro…",
+      "data": "2026-12-02",
+      "fonte": "nazionale",
+      "fonteNome": "Movimento 5 Stelle",
+      "etichetta": "Dal Nazionale",
+      "logo": "img/m5s/movimento5stelle.png"
+    },
     {
       "url": "https://www.movimento5stelle.eu/torino-serve-nuovo-ospedale-ma-la-sanita-pubblica-va-tutelata-senza-sacrificare-ambiente",
       "titolo": "A Torino serve un nuovo ospedale, ma la sanità pubblica va tutelata senza sacrificare l’ambiente",
