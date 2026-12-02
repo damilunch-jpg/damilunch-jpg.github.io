@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-02T21:39:30+01:00",
+  "aggiornato": "2026-12-03T00:00:45+01:00",
   "comuni": {
     "cori": {
       "ok": true,
@@ -444,7 +444,7 @@
       "esito": "errore",
       "errore": "Il portale dell'albo segnala una manutenzione in corso",
       "fonte": "https://servizionline.comune.sonnino.latina.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201895",
-      "aggiornato": "2026-12-02T21:39:30+01:00",
+      "aggiornato": "2026-12-03T00:00:45+01:00",
       "atti": []
     },
     "roccagorga": {
@@ -671,7 +671,7 @@
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059016/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059016",
-      "aggiornato": "2026-12-02T21:31:44+01:00",
+      "aggiornato": "2026-12-03T00:00:33+01:00",
       "atti": [
         {
           "titolo": "PROROGA AFFIDAMENTO INCARICO PROFESSIONALE QUALE ATTIVITÀ DI SUPPORTO TECNICO AL RUP ai sensi dell'art. 50, comma 1, lett. b), del Codice dei contratti pubblici di cui al Decreto Legislativo n. 36/2023; codice CIG BDF90127AA",
@@ -729,7 +729,7 @@
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059005",
-      "aggiornato": "2026-12-02T21:30:13+01:00",
+      "aggiornato": "2026-12-02T23:59:01+01:00",
       "atti": [
         {
           "titolo": "REGOLAMENTAZIONE PROVVISORIA DELLA CIRCOLAZIONE VEICOLARE MEDIANTE L'ISTITUZIONE DI DIVIETO DI SOSTA, DALLE ORE 08:00 ALLE ORE 16:00 DEL 03 E 04 DICEMBRE 2026 (E COMUNQUE FINO AL TERMINE DEI LAVORI), PER CONSENTIRE LO SVOLGIMENTO DEI LAVORI DI RIPRISTINO DELLA SEGNALETICA ORIZZONTALE IN VIA ALDO MORO.",
@@ -787,7 +787,7 @@
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059028/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059028",
-      "aggiornato": "2026-12-02T21:30:13+01:00",
+      "aggiornato": "2026-12-02T23:59:01+01:00",
       "atti": [
         {
           "titolo": "NOMINA RESPONSABILE DEL SETTORE II FINANZIARIO E PARTECIPATE EX ART. 110 C. 1 DEL TUEL.",
@@ -936,7 +936,7 @@
       "esito": "errore",
       "errore": "Fonte non raggiungibile: il sito non ha risposto in tempo",
       "fonte": "https://www.halleyweb.com/c059019/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059019",
-      "aggiornato": "2026-12-02T21:31:44+01:00",
+      "aggiornato": "2026-12-03T00:00:33+01:00",
       "atti": [
         {
           "titolo": "Regolamentazione provvisoria della circolazione, dalle ore 7:30 alle ore 12:30 e comunque fino ad ultimazione delle operazioni di taglio dell'erba, per i giorni 3 e 4 Dicembre 2026, in varie strade del centro urbano.",
@@ -1234,7 +1234,7 @@
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.comunedisermoneta.it/c059027/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-02T21:31:44+01:00",
+      "aggiornato": "2026-12-03T00:00:33+01:00",
       "atti": [
         {
           "titolo": "APPROVAZIONE DELLO SCHEMA DI CONTRATTO DI LOCAZIONE DA STIPULARSI CON IL MINISTERO DELL'INTERNO - PREFETTURA U.T.G. DI LATINA PER GLI IMMOBILI COMUNALI ADIBITI A STAZIONE DEI CARABINIERI E ALLOGGI COLLETTIVI DEL PERSONALE - PROVVEDIMENTI",
@@ -1348,7 +1348,7 @@
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-02T21:31:44+01:00",
+      "aggiornato": "2026-12-03T00:00:33+01:00",
       "atti": [
         {
           "titolo": "Convocazione del Consiglio Comunale in sessione \"URGENZA\" DEL 26/11/2026",
