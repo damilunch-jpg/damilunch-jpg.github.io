@@ -1,12 +1,12 @@
 {
-  "aggiornato": "2026-12-03T00:00:45+01:00",
+  "aggiornato": "2026-12-03T02:55:21+01:00",
   "comuni": {
     "cori": {
       "ok": true,
       "esito": "atti",
       "errore": "",
       "fonte": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1233954",
-      "aggiornato": "2026-12-02T19:12:18+01:00",
+      "aggiornato": "2026-12-03T02:51:13+01:00",
       "atti": [
         {
           "titolo": "PROCEDURA DI GARA PER SERVIZIO DI ASSISTENZA SCOLASTICA. IMPEGNO DI SPESA PLURIENNALECIG B3434A8E9F (DETERMINA/2026/1007/02-12-2026)(AREA 2 - WELFARE - 264)",
@@ -225,7 +225,7 @@
       "esito": "atti",
       "errore": "",
       "fonte": "https://servizionline.comune.bassiano.lt.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200145",
-      "aggiornato": "2026-12-02T19:12:55+01:00",
+      "aggiornato": "2026-12-03T02:51:54+01:00",
       "atti": [
         {
           "titolo": "APPROVAZIONE -AGGIORNAMENTO DEL CODICE DI COMPORTAMENTO (GIUNTA/2026/50/30-11-2026)",
@@ -444,7 +444,7 @@
       "esito": "errore",
       "errore": "Il portale dell'albo segnala una manutenzione in corso",
       "fonte": "https://servizionline.comune.sonnino.latina.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201895",
-      "aggiornato": "2026-12-03T00:00:45+01:00",
+      "aggiornato": "2026-12-03T02:55:21+01:00",
       "atti": []
     },
     "roccagorga": {
@@ -452,7 +452,7 @@
       "esito": "atti",
       "errore": "",
       "fonte": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_roccagorga/",
-      "aggiornato": "2026-12-02T19:17:43+01:00",
+      "aggiornato": "2026-12-03T02:54:32+01:00",
       "atti": [
         {
           "titolo": "ORDINANZA AREA VIGILANZA nr. 61 del 30.11.2026 AVENTE AD OGGETTO NUOVA REGOLAMENTAZIONE TEMPORANEA DELLA CIRCOLAZIONE STRADALE IN PIAZZA VI GENNAIO IL 02.12.2026 DALLE ORE 7:00 FINO A FINE LAVORI",
@@ -671,7 +671,7 @@
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059016/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059016",
-      "aggiornato": "2026-12-03T00:00:33+01:00",
+      "aggiornato": "2026-12-03T02:51:54+01:00",
       "atti": [
         {
           "titolo": "PROROGA AFFIDAMENTO INCARICO PROFESSIONALE QUALE ATTIVITÀ DI SUPPORTO TECNICO AL RUP ai sensi dell'art. 50, comma 1, lett. b), del Codice dei contratti pubblici di cui al Decreto Legislativo n. 36/2023; codice CIG BDF90127AA",
@@ -729,7 +729,7 @@
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059005",
-      "aggiornato": "2026-12-02T23:59:01+01:00",
+      "aggiornato": "2026-12-03T02:44:39+01:00",
       "atti": [
         {
           "titolo": "REGOLAMENTAZIONE PROVVISORIA DELLA CIRCOLAZIONE VEICOLARE MEDIANTE L'ISTITUZIONE DI DIVIETO DI SOSTA, DALLE ORE 08:00 ALLE ORE 16:00 DEL 03 E 04 DICEMBRE 2026 (E COMUNQUE FINO AL TERMINE DEI LAVORI), PER CONSENTIRE LO SVOLGIMENTO DEI LAVORI DI RIPRISTINO DELLA SEGNALETICA ORIZZONTALE IN VIA ALDO MORO.",
@@ -787,7 +787,7 @@
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059028/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059028",
-      "aggiornato": "2026-12-02T23:59:01+01:00",
+      "aggiornato": "2026-12-03T02:44:39+01:00",
       "atti": [
         {
           "titolo": "NOMINA RESPONSABILE DEL SETTORE II FINANZIARIO E PARTECIPATE EX ART. 110 C. 1 DEL TUEL.",
@@ -936,7 +936,7 @@
       "esito": "errore",
       "errore": "Fonte non raggiungibile: il sito non ha risposto in tempo",
       "fonte": "https://www.halleyweb.com/c059019/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059019",
-      "aggiornato": "2026-12-03T00:00:33+01:00",
+      "aggiornato": "2026-12-03T02:46:12+01:00",
       "atti": [
         {
           "titolo": "Regolamentazione provvisoria della circolazione, dalle ore 7:30 alle ore 12:30 e comunque fino ad ultimazione delle operazioni di taglio dell'erba, per i giorni 3 e 4 Dicembre 2026, in varie strade del centro urbano.",
@@ -1015,7 +1015,7 @@
       "esito": "atti",
       "errore": "",
       "fonte": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00034611",
-      "aggiornato": "2026-12-02T19:04:27+01:00",
+      "aggiornato": "2026-12-03T02:50:40+01:00",
       "atti": [
         {
           "titolo": "PUBBLICAZIONE MATRIMONIO GHRIBI - DHIFLAOUI",
@@ -1234,7 +1234,7 @@
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.comunedisermoneta.it/c059027/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-03T00:00:33+01:00",
+      "aggiornato": "2026-12-03T02:52:16+01:00",
       "atti": [
         {
           "titolo": "APPROVAZIONE DELLO SCHEMA DI CONTRATTO DI LOCAZIONE DA STIPULARSI CON IL MINISTERO DELL'INTERNO - PREFETTURA U.T.G. DI LATINA PER GLI IMMOBILI COMUNALI ADIBITI A STAZIONE DEI CARABINIERI E ALLOGGI COLLETTIVI DEL PERSONALE - PROVVEDIMENTI",
@@ -1348,7 +1348,7 @@
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-03T00:00:33+01:00",
+      "aggiornato": "2026-12-03T02:52:16+01:00",
       "atti": [
         {
           "titolo": "Convocazione del Consiglio Comunale in sessione \"URGENZA\" DEL 26/11/2026",
@@ -1392,7 +1392,7 @@
       "esito": "atti",
       "errore": "",
       "fonte": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597",
-      "aggiornato": "2026-12-02T21:39:15+01:00",
+      "aggiornato": "2026-12-03T02:55:11+01:00",
       "atti": [
         {
           "titolo": "METANODOTTO DENOMINATO \"LAVORI DI MANTENIMENTO DELLA BRETELLA S.G.I. NUCLEO INDUSTRIALE FROSINONE NEI COMUNI DI CECCANO (FR) E FROSINONE\" TRATTO BRETELLA FAITO - KLOPMAN DN 200 (8\"), DP 24 BAR - COMUNICAZIONE DI DEPOSITO INDENNITÀ DI ASSERVIMENTO E DI OCCUPAZIONE TEMPORANEA. ORDINANZA DI DEPOSITO EMESSA DALLA PROVINCIA DI FROSINONE PROT. 15076/2025 DEL 28/04/2025. DEPOSITO INDENNITÀ ID05 CECCANO (FR).",
@@ -1611,7 +1611,7 @@
       "esito": "atti",
       "errore": "",
       "fonte": "https://comune.lenola.lt.it/albo-pretorio",
-      "aggiornato": "2026-12-02T19:13:16+01:00",
+      "aggiornato": "2026-12-03T02:52:16+01:00",
       "atti": [
         {
           "titolo": "Ordinanza n 49 del 30.11.2026- Modifica della circolazione stradale in via Chiavino per l'esecuzione di lavori edili in data 03 Dicembre 2026",
@@ -1830,77 +1830,77 @@
       "esito": "atti",
       "errore": "",
       "fonte": "https://www.comune.montesanbiagio.lt.it/EG0/EGHOMEPAGE.HBL?ss=1&F=MC09&en=eg255&freeze=1",
-      "aggiornato": "2026-12-02T19:02:47+01:00",
+      "aggiornato": "2026-12-03T02:50:03+01:00",
       "atti": [
         {
           "titolo": "AVVISO DI DEPOSITO ATTI",
           "data": "2026-12-02",
           "tipo": "AVVISO DI DEPOSITO ATTI",
           "numero": "26751/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN144432.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN151659.pdf"
         },
         {
           "titolo": "SERVIZIO DI NOLEGGIO, INSTALLAZIONE, MANUTENZIONE E SMONTAGGIO DELLE LUMINARIE NATALIZIE 2026/2027. AUTORIZZAZIONE AL SUBAPPALTO AI SENSI DELL'ART. 119 DEL D.LGS. 31 MARZO 2023, N. 36, IN FAVORE DELL'OPERATORE ECONOMICO LIGHTS CONCEPT SRLS",
           "data": "2026-12-01",
           "tipo": "DETERMINE",
           "numero": "200/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN144457.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN151684.pdf"
         },
         {
           "titolo": "SERVIZIO DI CUSTODIA, SORVEGLIANZA, MANUTENZIONE DEL VERDE ED ESECUZIONE OPERAZIONI CIMITERIALI ORDINARIE LIQUIDAZIONE DI MASSIMA A FAVORE DELLA MONTICELLI SERVIZI SRLS",
           "data": "2026-12-01",
           "tipo": "DETERMINE",
           "numero": "199/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN144482.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN151709.pdf"
         },
         {
           "titolo": "FORNITURA LIBRI DI TESTO SCUOLA PRIMARIA ANNO SCOLASTICO 2026/2027 - LIQUIDAZIONE FATTURE",
           "data": "2026-12-01",
           "tipo": "DETERMINE",
           "numero": "197/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN144532.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN151759.pdf"
         },
         {
           "titolo": "CONFERIMENTO DELL'INCARICO DI ELEVATA QUALIFICAZIONE (EQ) E ATTRIBUZIONE DELLA RESPONSABILITÀ DELL'AREA V - POLIZIA LOCALE, NONCHÉ DELLE FUNZIONI DI COMANDANTE DEL SERVIZIO DI POLIZIA LOCALE.",
           "data": "2026-12-01",
           "tipo": "DECRETI",
           "numero": "10/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN144557.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN151784.pdf"
         },
         {
           "titolo": "\"PROGETTI UTILI ALLA COLLETTIVITÀ\" (PUC). LIQUIDAZIONE FATTURA AL MEDICO COMPETENTE PER ANALISI E VISITE MEDICHE A FAVORE DEI PERCETTORI DELL'ASSEGNO DI INCLUSIONE.",
           "data": "2026-12-01",
           "tipo": "DETERMINE",
           "numero": "198/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN144507.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN151734.pdf"
         },
         {
           "titolo": "TRASFORMAZIONE DEI RAPPORTI DI LAVORO DEL PERSONALE DIPENDENTE A TEMPO INDETERMINATO DA REGIME DI LAVORO A TEMPO PARZIALE (PART-TIME) A TEMPO PIENO (FULL-TIME) IN ATTUAZIONE DEL P.I.A.O. 2026-2028 - DECORRENZA EFFETTIVA DAL 31/12/2026.",
           "data": "2026-11-30",
           "tipo": "DETERMINE",
           "numero": "70/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN144648.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN151859.pdf"
         },
         {
           "titolo": "PROCEDURA COMPARATIVA PER LA PROGRESSIONE DI CATEGORIA GIURIDICA RISERVATA AL PERSONALE CON RAPPORTO DI LAVORO A TEMPO INDETERMINATO DEL COMUNE DI MONTE SAN BIAGIO PER N. 1 POSTO APPARTENENTE ALL'AREA DEGLI ISTRUTTORI (CATEGORIA C DEL PRECEDENTE CCNL FUNZIONI LOCALI) - PROFILO DI ISTRUTTORE DI VIGILANZA. INQUADRAMENTO NELLA NUOVA AREA E APPROVAZIONE SCHEMA DI CONTRATTO INDIVIDUALE DI LAVORO.",
           "data": "2026-11-30",
           "tipo": "DETERMINE",
           "numero": "69/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN144673.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN151887.pdf"
         },
         {
           "titolo": "AVVISO PUBBLICO \"L.R. N. 24/2019, PIANO ANNUALE 2025. AVVISO PUBBLICO PER L'ASSEGNAZIONE DI CONTRIBUTI A FAVORE DEI SERVIZI CULTURALI INSERITI NELLE ORGANIZZAZIONI REGIONALI O.B.R., O.M.R. E O.A.R. - SUPPORTO NELLA CURA E REALIZZAZIONE DI EVENTI E INIZIATIVE INSERITE NEL PROGRAMMA PER L'ANNO 2025. LIQUIDAZIONE DI SPESA A FAVORE DELL'ASSOCIAZIONE MONTE SAN BIAGIO NEL CUORE.",
           "data": "2026-11-30",
           "tipo": "DETERMINE",
           "numero": "196/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN144582.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN151809.pdf"
         },
         {
           "titolo": "AVVISO PUBBLICO \"L.R. N. 24/2019, PIANO ANNUALE 2025. AVVISO PUBBLICO PER L'ASSEGNAZIONE DI CONTRIBUTI A FAVORE DEI SERVIZI CULTURALI INSERITI NELLE ORGANIZZAZIONI REGIONALI O.B.R., O.M.R. E O.A.R. - SUPPORTO NELLA CURA E REALIZZAZIONE DI EVENTI E INIZIATIVE INSERITE NEL PROGRAMMA PER L'ANNO 2025. LIQUIDAZIONE DI SPESA A FAVORE DELL'ASSOCIAZIONE MONTE SAN BIAGIO NEL CUORE",
           "data": "2026-11-30",
           "tipo": "DETERMINE",
           "numero": "195/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN144607.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN151834.pdf"
         }
       ]
     }
