@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-02T14:19:25+01:00",
+  "aggiornato": "2026-12-03T18:34:46+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -16,6 +16,26 @@
     }
   ],
   "voci": [
+    {
+      "url": "https://www.movimento5stelle.eu/grazie-a-tutti-alberi-per-il-futuro-e-stata-una-festa-di-comunita",
+      "titolo": "Grazie a tutti: Alberi per il futuro è stata una festa di comunità!",
+      "anteprima": "Si chiude un’edizione straordinaria di Alberi per il futuro, la storica iniziativa del MoVimento 5 Stelle che quest’anno è arrivata all’undicesima edizione. Vogliamo dirvi grazie di cuore per la grandissima partecipazione! Dalla Sicilia al…",
+      "data": "2026-12-03",
+      "fonte": "nazionale",
+      "fonteNome": "Movimento 5 Stelle",
+      "etichetta": "Dal Nazionale",
+      "logo": "img/m5s/movimento5stelle.png"
+    },
+    {
+      "url": "https://www.movimento5stelle.eu/elisoccorso-sicurezza-dei-cittadini-e-tutela-della-spesa-pubblica-la-liguria-torna-a-essere-un-modello-nazionale",
+      "titolo": "Elisoccorso, sicurezza dei cittadini e tutela della spesa pubblica: la Liguria torna a essere un modello nazionale",
+      "anteprima": "Dalla Liguria finalmente una notizia che premia anni di battaglie del MoVimento 5 Stelle a difesa del soccorso pubblico. Si avvia a conclusione il rinnovo della convenzione tra il Corpo Nazionale dei Vigili del Fuoco e il servizio di emergenza…",
+      "data": "2026-12-03",
+      "fonte": "nazionale",
+      "fonteNome": "Movimento 5 Stelle",
+      "etichetta": "Dal Nazionale",
+      "logo": "img/m5s/movimento5stelle.png"
+    },
     {
       "url": "https://www.movimento5stelle.eu/la-guerra-la-paghi-tu-come-ci-tolgono-soldi-per-spenderli-in-armi",
       "titolo": "La guerra la paghi tu – Come ci tolgono i soldi per spenderli in armi",
