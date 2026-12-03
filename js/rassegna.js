@@ -1,31 +1,31 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-02T17:12:27+01:00",
+  "aggiornato": "2026-12-03T19:14:41+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 5
+      "nuove": 2
     },
     {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 5
+      "nuove": 1
     },
     {
       "id": "ilcaffe",
       "nome": "Il Caffè",
       "esito": "ok",
-      "nuove": 0
+      "nuove": 1
     },
     {
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 7
+      "nuove": 5
     },
     {
       "id": "frosinonetoday",
@@ -35,6 +35,66 @@ window.M5S_RASSEGNA = {
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.h24notizie.com/2026/12/03/violazioni-ambientali-in-unazienda-di-cisterna-denunciato-il-legale-rappresentante",
+      "titolo": "Violazioni ambientali in un’azienda di Cisterna, denunciato il legale rappresentante",
+      "anteprima": "Nei giorni scorsi a Cisterna di Latina, nell’ambito di controlli in materia ambientale, i carabinieri del Nucleo Forestale cittadino e personale dell’Arpa Lazio hanno svolto un accertamento presso la sede di uno stabilimento in via Pascarella…",
+      "data": "2026-12-03",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/sport/volley/cisterna-lube-civitanova-o-3-tabellini-2-dicembre-2026.html",
+      "titolo": "Troppa Lube per il Cisterna Volley: arriva la sesta sconfitta in campionato",
+      "anteprima": "La partita si chiude in tre set a favore dei vice campioni d'Italia che hanno dimostrato la propria forza; la squadra di Morato ha combattuto dando tutto fino all'ultimo punto",
+      "data": "2026-12-03",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://ilcaffe.tv/articolo/268362/quanto-erano-grandi-le-navi-romane-a-terracina-una-ricerca-da-27-milioni-di-euro-per-capire-lantico-porto",
+      "titolo": "Quanto erano grandi le navi romane a Terracina? Una ricerca da 2,7 milioni di euro per ‘capire’ l’antico porto",
+      "anteprima": "Per secoli le navi che solcavano il Mediterraneo cercavano riparo e facevano affari negli antichi porti, veri centri vitali per l’economia di un tempo. A Terracina, che nell’antichità era conosciuta come Anxur-Tarracina, una grande ricerca europea…",
+      "data": "2026-12-03",
+      "testata": "ilcaffe",
+      "testataNome": "Il Caffè",
+      "logo": "img/testate/ilcaffe.png",
+      "comuni": [
+        "terracina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/cisterna-irregolarita-ambientali-in-unazienda-metalmeccanica",
+      "titolo": "Cisterna, irregolarità ambientali in un’azienda metalmeccanica",
+      "anteprima": "Denuncia e sanzioni amministrative per oltre 1.800 euro nei confronti di un’azienda metalmeccanica situata in via Pascarella, a Cisterna di Latina. È questo l’esito di un’ispezione congiunta effettuata nei giorni scorsi dai militari del Nucleo…",
+      "data": "2026-12-03",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/deposito-incontrollato-rifiuti-denuncia-sanzioni-azienda-cisterna.html",
+      "titolo": "Azienda senza sistema di raccolta delle acque, scoperto anche un deposito di rifiuti: scatta una denuncia",
+      "anteprima": "L'ispezione dei carabinieri forestali all'interno di un'impresa di Cisterna. Dopo le violazioni accertate, arrivano anche le sanzioni",
+      "data": "2026-12-03",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
     {
       "url": "https://www.latinacorriere.it/porta-napoletana-nove-rinvii-a-giudizio-e-due-proscioglimenti",
       "titolo": "“Porta Napoletana”: nove rinvii a giudizio e due proscioglimenti",
