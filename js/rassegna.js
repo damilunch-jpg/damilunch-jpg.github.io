@@ -1,25 +1,25 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-04T10:44:53+01:00",
+  "aggiornato": "2026-12-04T20:08:45+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 2
+      "nuove": 1
     },
     {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 1
+      "nuove": 2
     },
     {
       "id": "ilcaffe",
       "nome": "Il Caffè",
       "esito": "ok",
-      "nuove": 1
+      "nuove": 0
     },
     {
       "id": "h24notizie",
@@ -31,7 +31,7 @@ window.M5S_RASSEGNA = {
       "id": "frosinonetoday",
       "nome": "Frosinone Today",
       "esito": "ok",
-      "nuove": 0
+      "nuove": 1
     }
   ],
   "notizie": [
@@ -45,6 +45,66 @@ window.M5S_RASSEGNA = {
       "logo": "img/testate/latinacorriere.png",
       "comuni": [
         "fondi"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/sequestro-luci-natale-non-conformi-fondi.html",
+      "titolo": "In vendita articoli non sicuri: sequestrate 60mila luci di Natale in due esercizi",
+      "anteprima": "Gli accertamenti della guardia di finanza di Fondi hanno portato al maxi sequestro di merce che non rispettava la normativa nazionale ed europea",
+      "data": "2026-12-04",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/04/gratta-e-vince-mezzo-milione-deuro-poi-accusa-un-malore-gioia-mozzafiato-a-fondi",
+      "titolo": "Gratta e vince mezzo milione d’euro, poi accusa un malore: gioia mozzafiato a Fondi",
+      "anteprima": "Nell’immagine Guido Accappaticcio, titolare della tabaccheria Porta Roma Una giornata destinata a restare memorabile, in cui grazie a un biglietto da 5 euro un fortunato giocatore ha centrato una vincita da ben 500mila euro. La straordinaria…",
+      "data": "2026-12-04",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/04/frontale-sulla-flacca-tra-ferrari-e-furgone-con-baby-calciatori-9-feriti-a-fondi",
+      "titolo": "Frontale sulla Flacca tra Ferrari e furgone con baby calciatori: 9 feriti a Fondi",
+      "anteprima": "Momenti di grande paura nel tardo pomeriggio di giovedì lungo la Flacca, alla periferia di Fondi, dove un violento incidente stradale ha coinvolto una Ferrari e un furgone che trasportava sei giovani calciatori. Il bilancio complessivo è di nove…",
+      "data": "2026-12-04",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/fondi-sequestrati-60mila-prodotti-luminosi-non-a-norma",
+      "titolo": "Fondi, sequestrati 60mila prodotti luminosi non a norma",
+      "anteprima": "Natale è alle porte e le città iniziano a vestirsi a festa per rendere l’atmosfera ancor più magica, in attesa del 25 dicembre e dell’anno nuovo. Si è tutti più buoni durante il periodo natalizio, ma non per questo si può transigere sulla…",
+      "data": "2026-12-04",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.frosinonetoday.it/eventi/ceccano-premiazione-storia-in-cammino.html",
+      "titolo": "Ceccano, in arrivo la premiazione di \"Storia in Cammino\": la migliore ricerca sulla storia della Città",
+      "anteprima": "Lunedì 7 dicembre sarà annunciato il vincitore del bando indetto dall'Amministrazione Querqui per investire 2mila euro su una pubblicazione storica per tutta la comunità.",
+      "data": "2026-12-04",
+      "testata": "frosinonetoday",
+      "testataNome": "Frosinone Today",
+      "logo": "img/testate/frosinonetoday.png",
+      "comuni": [
+        "ceccano"
       ]
     },
     {
