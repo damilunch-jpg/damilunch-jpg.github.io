@@ -1,13 +1,27 @@
 {
-  "aggiornato": "2026-12-04T04:57:53+01:00",
+  "aggiornato": "2026-12-04T12:55:38+01:00",
   "comuni": {
     "cori": {
       "ok": true,
       "esito": "atti",
       "errore": "",
       "fonte": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1233954",
-      "aggiornato": "2026-12-04T01:20:26+01:00",
+      "aggiornato": "2026-12-04T12:40:29+01:00",
       "atti": [
+        {
+          "titolo": "VARIAZIONE AL BILANCIO DI PREVISIONE 2026/2028 AI SENSI DELL'ART.175 C.4 DEL D.LGS. N. 267/2000 (GIUNTA/2026/76/30-11-2026)",
+          "data": "2026-12-04",
+          "tipo": "Delibere di giunta",
+          "numero": "1393/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1233954&w3cbt=S&StwEvent=91000302&IdMePubblica=8623"
+        },
+        {
+          "titolo": "SANITÀ - OSPEDALE DI COMUNITÀ E CASA DELLA SALUTE DI CORI, AI SENSI DEL DM N.7/2022, SUL MODELLO DI SEZZE E GAETA - DISCUSSIONE (CONSIGLIO/2026/41/05-11-2026)",
+          "data": "2026-12-04",
+          "tipo": "Delibere di consiglio",
+          "numero": "1392/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1233954&w3cbt=S&StwEvent=91000302&IdMePubblica=8622"
+        },
         {
           "titolo": "SUPPORTO TECNICO AMMINISTRATIVO ANAGRAFE E STATO CIVILE FINO AL 31.12.2026 (DETERMINA/2026/1010/03-12-2026)( AREA 1- ECONOMICO - FINANZIARIA - 157)",
           "data": "2026-12-03",
@@ -203,29 +217,15 @@
           "tipo": "Determinazioni",
           "numero": "1368/2026",
           "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1233954&w3cbt=S&StwEvent=91000302&IdMePubblica=8598"
-        },
-        {
-          "titolo": "LIQUIDAZIONE FATTURA - ZAMPINI STEFANO 25-11-2026/20 (2026.01.925) (DETERMINA/2026/991/27-11-2026)(AREA 6 - AREA TECNICA - URBANISTICA - AMBIENTE - 232)",
-          "data": "2026-11-27",
-          "tipo": "Determinazioni",
-          "numero": "1362/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1233954&w3cbt=S&StwEvent=91000302&IdMePubblica=8592"
-        },
-        {
-          "titolo": "LIQUIDAZIONE FATTURA - MULTISERVICE EVENTI CARUCCI 31-10-2026/32/PA (2026.01.926) (DETERMINA/2026/992/27-11-2026)(AREA 6 - AREA TECNICA - URBANISTICA - AMBIENTE - 233)",
-          "data": "2026-11-27",
-          "tipo": "Determinazioni",
-          "numero": "1363/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1233954&w3cbt=S&StwEvent=91000302&IdMePubblica=8593"
         }
       ]
     },
     "bassiano": {
-      "ok": true,
-      "esito": "atti",
-      "errore": "",
+      "ok": false,
+      "esito": "errore",
+      "errore": "Fonte non raggiungibile",
       "fonte": "https://servizionline.comune.bassiano.lt.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200145",
-      "aggiornato": "2026-12-04T01:21:00+01:00",
+      "aggiornato": "2026-12-04T12:42:37+01:00",
       "atti": [
         {
           "titolo": "APPROVAZIONE -AGGIORNAMENTO DEL CODICE DI COMPORTAMENTO (GIUNTA/2026/50/30-11-2026)",
@@ -444,15 +444,15 @@
       "esito": "errore",
       "errore": "Il portale dell'albo segnala una manutenzione in corso",
       "fonte": "https://servizionline.comune.sonnino.latina.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201895",
-      "aggiornato": "2026-12-04T04:57:53+01:00",
+      "aggiornato": "2026-12-04T12:55:38+01:00",
       "atti": []
     },
     "roccagorga": {
-      "ok": true,
-      "esito": "atti",
-      "errore": "",
+      "ok": false,
+      "esito": "errore",
+      "errore": "Fonte non raggiungibile",
       "fonte": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_roccagorga/",
-      "aggiornato": "2026-12-04T01:25:52+01:00",
+      "aggiornato": "2026-12-04T12:47:21+01:00",
       "atti": [
         {
           "titolo": "ORDINANZA AREA VIGILANZA nr. 61 del 30.11.2026 AVENTE AD OGGETTO NUOVA REGOLAMENTAZIONE TEMPORANEA DELLA CIRCOLAZIONE STRADALE IN PIAZZA VI GENNAIO IL 02.12.2026 DALLE ORE 7:00 FINO A FINE LAVORI",
@@ -671,7 +671,7 @@
       "esito": "atti",
       "errore": "",
       "fonte": "https://www.halleyweb.com/c059016/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059016",
-      "aggiornato": "2026-12-04T01:21:35+01:00",
+      "aggiornato": "2026-12-04T12:43:13+01:00",
       "atti": [
         {
           "titolo": "PROCEDURA APERTA PER L'AFFIDAMENTO IN CONCESSIONE DEL SERVIZIO DI ILLUMINAZIONE VOTIVA NEL CIMITERO COMUNALE PER LA DURATA DI NOVE ANNI - PERIODO 01/01/2027 - 31/12/2035 - CUP H74H26000220004 DETERMINAZIONE DI INDIZIONE E APPROVAZIONE ATTI DI GARA - Annul...",
@@ -729,49 +729,56 @@
       "esito": "atti",
       "errore": "",
       "fonte": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059005",
-      "aggiornato": "2026-12-04T01:07:03+01:00",
+      "aggiornato": "2026-12-04T12:25:59+01:00",
       "atti": [
         {
-          "titolo": "Natale Cisternese 2026/2027. Approvazione del programma presentato dal Consorzio Parsifal all'esito del tavolo operativo",
+          "titolo": "Lavori di manutenzione per l'adeguamento dell'impianto di ventilazione e sistemazione del bagno della Farmacia Comunale situata in via Aldo Moro n. 25 - determina a contrarre ai sensi dell'art. 17 del D.lgs n. 36/23, approvazione procedura e aggiudicazione lavori ai sensi del'art. 50 comma 1 lettera a). CIG BE0945A223.",
           "data": "2026-12-03",
           "tipo": "",
           "numero": "",
-          "url": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=49016"
+          "url": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=49023"
         },
         {
-          "titolo": "Approvazione lista di carico avvisi di accertamento esecutivi per omesso versamento TARI anno d'imposta 2021",
+          "titolo": "Impegno di spesa per il pagamento della tassa di proprietà ex tassa di circolazione (bolli auto) per gli automezzi comunali.",
           "data": "2026-12-03",
           "tipo": "",
           "numero": "",
-          "url": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=49011"
+          "url": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=49022"
         },
         {
-          "titolo": "Acquisto del percorso formativo avanzato in materia di riforma contabile ACCRUAL proposto da Delfino & Partners S.p.A. - Affidamento diretto e assunzione impegno di spesa.",
+          "titolo": "EFFICIENTAMENTO E PRESENTAZIONE SCIA VV.F. ED ACQUISIZIONE PARERE ATTIVITA' 65 E 74 DEL D.P.R. 151 CON RIFERIMENTO AL PALAZZETTO DELLO SPORT DEL QUARTIERE S.VALENTINO. DETERMINA A CONTRARRE ED IMPEGNO DELLE SPESE",
           "data": "2026-12-03",
           "tipo": "",
           "numero": "",
-          "url": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=49013"
+          "url": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=49019"
         },
         {
-          "titolo": "Rassegna Natale Cisternese 2026/2027. Approvazione del progetto aggiuntivo della Cooperativa Sociale Astrolabio per il Centro Polivalente San Valentino, concessione del contributo e impegno di spesa .",
+          "titolo": "Affidamento diretto, ai sensi dell'art. 50, comma 1, lett. b), del D.Lgs. n. 36/2023 e ss.mm.ii., alla Società CELNETWORK S.r.l. del servizio di accesso alla banca dati \"Lavori Pubblici\" per il Servizio Lavori Pubblici e Procedure di Gara",
+          "data": "2026-12-03",
+          "tipo": "",
+          "numero": "",
+          "url": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=49018"
+        },
+        {
+          "titolo": "Realizzazione impianto di videosorveglianza presso i campetti sportivi annessi alla scuola Plinio il Vecchio - Determina a contrarre ai sensi dell'art. 17 del D.lgs 36/2023, approvazione offerta e affidamento ai sensi dell'art. 50 comma 1 lett. a) D.lgs n. 36/23.",
           "data": "2026-12-02",
           "tipo": "",
           "numero": "",
-          "url": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=49014"
+          "url": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=49021"
         },
         {
-          "titolo": "Decisione di contrarre e affidamento diretto, ai sensi dell'art. 50, comma 1, lett. b), del D.Lgs. n. 36/2023, per la fornitura di apparecchiature telefoniche IP e relativi accessori. Utilizzo di importi residui derivanti da finanziamento PNRR lump sum. CIG BDF280BF0F",
+          "titolo": "Impegno di spesa per pagamento quote condominiali anno 2026.",
           "data": "2026-12-02",
           "tipo": "",
           "numero": "",
-          "url": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=49015"
+          "url": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=49020"
         },
         {
-          "titolo": "VI^ Commissione consiliare \"Affari Generali - Trasparenza ed Integrità\" e I^ Commissione consiliare \"Finanze, Bilancio, Programmazione, Problemi del lavoro, Personale\" - Convocazione in seduta congiunta Verbale N. 1 del 24/11/2026.",
-          "data": "2026-11-24",
+          "titolo": "Accertamento degli introiti derivanti dalle Sanzioni Amministrative per Violazione al Codice della Strada ex art. 142 C.d.S. dal 01/01/2026 al 10/11/2026 capitolo di entrata 190 art.6.",
+          "data": "2026-01-01",
           "tipo": "",
           "numero": "",
-          "url": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=49010"
+          "url": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=49024"
         }
       ]
     },
@@ -780,7 +787,7 @@
       "esito": "atti",
       "errore": "",
       "fonte": "https://www.halleyweb.com/c059028/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059028",
-      "aggiornato": "2026-12-04T01:06:30+01:00",
+      "aggiornato": "2026-12-04T12:25:20+01:00",
       "atti": [
         {
           "titolo": "Concorso pubblico, per esami, per la copertura di n. 3 posti a tempo pieno e indeterminato nel profilo professionale di Agente di Polizia Locale area degli Istruttori CCNL Funzioni Locali - Scorrimento della graduatoria",
@@ -802,6 +809,27 @@
           "tipo": "",
           "numero": "",
           "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27073"
+        },
+        {
+          "titolo": "Attribuzione specifiche responsabilità Serena Rosella anno 2026 - Atto ricognitivo",
+          "data": "2026-12-03",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27077"
+        },
+        {
+          "titolo": "Attribuzione specifiche responsabilità - Vita M.Grazia - Atto di ricognizione",
+          "data": "2026-12-03",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27079"
+        },
+        {
+          "titolo": "Attribuzione specifiche responsabilità - Coluzzi Maria . Atto ricognitivo",
+          "data": "2026-12-03",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27078"
         },
         {
           "titolo": "Contributo alle spese dei Comuni per assistere i minori allontanati dalla casa familiare con provvedimento dell'Autorità giudiziaria, istituito con la Legge di bilancio 2025 (art. 1, co. 759 e s.s). - Accertamento dell' Entrata per l'anno 2026.",
@@ -860,20 +888,6 @@
           "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27062"
         },
         {
-          "titolo": "Scuola primaria di Melogrosso - Interventi di riparazione, manutenzione e ottimizzazione funzionale della centrale termica. Decisione di contrarre e contestuale affidamento diretto all'impresa ASSITECNICA R.G. DI RANELLUCCI MARCO, ai sensi degli artt. 17, comma 2, e 50, comma 1, lett. b), del D.Lgs. n. 36/2023. Assunzione dell'impegno di spesa. CIG: BE085BD2F7.",
-          "data": "2026-11-28",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27058"
-        },
-        {
-          "titolo": "Cimitero comunale - Accoglimento dell'istanza di rimborso della somma versata per l'assegnazione provvisoria di un loculo cimiteriale, a seguito della regolarizzazione della concessione della tomba di famiglia e della traslazione della salma. Assunzione dell'impegno di spesa.",
-          "data": "2026-11-28",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27057"
-        },
-        {
           "titolo": "POSTA CERTIFICATA: RI RD 1775/33: - CAR WASH PIAVE SRL - TULLIO BERNOLADERIVAZIONE ACQUA DA CORPO IDRICO SOTTERRANEO - RICHIESTA PUBBLICAZIONE ALBO PRETORIO COMUNALE - (Prot.N. GE 2026/0062336)",
           "data": "2026-11-27",
           "tipo": "",
@@ -886,13 +900,6 @@
           "tipo": "",
           "numero": "",
           "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27070"
-        },
-        {
-          "titolo": "Accertamento somme in entrata (pagamento spese legali) - S. M. /Comune di Sezze Sentenza Consiglio di Stato n° 8475/2020",
-          "data": "2026-11-16",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27059"
         },
         {
           "titolo": "Nuova carta di identità elettronica - CIE - Impegno di spesa per riversamento di competenza Statale dal 01/11/2026 al 31/12/2026",
@@ -922,35 +929,35 @@
       "esito": "atti",
       "errore": "",
       "fonte": "https://www.halleyweb.com/c059019/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059019",
-      "aggiornato": "2026-12-04T01:15:17+01:00",
+      "aggiornato": "2026-12-04T12:34:04+01:00",
       "atti": [
         {
-          "titolo": "Indennità di reperibilità personale dello Stato Civile-mese novembre 2026",
-          "data": "2026-12-03",
+          "titolo": "L.R.n. 17/2004 determinazione contributo per il recupero ambientale Anno 2026 (estratto 2025) ditta Barbetti I.C. s.r.l. Cava di calcare ex Petrianni sita Comune di Priverno in Loc. San Giovanni - INTEGRAZIONE CONTRIBUTO AMBIENTALE - presa d'atto.",
+          "data": "2026-12-04",
           "tipo": "",
           "numero": "",
-          "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=31619"
+          "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=31634"
         },
         {
-          "titolo": "Concessione Patrocinio Mostra di Costumi storici - Museo Archeologico",
-          "data": "2026-12-03",
+          "titolo": "DECISIONE A CONTRARRE EX ART. 17, COMMA 1, DEL D.LGS. N. 36/2023 ED INDIZIONE GARA A MEZZO PROCEDURA APERTA AI SENSI DELL'ART. 71 DEL D.LGS. N. 36/2023. APPROVAZIONE DELLA DOCUMENTAZIONE DI PROGETTO, DEL BANDO, DEL DISCIPLINARE DI GARA, DELLO SCHEMA DI CONTRATTO E DELLA MODULISTICA PER L'APPALTO DEL SERVIZIO PER IL CONTROLLO ELETTRONICO DELLA VELOCITÀ E DELLE INFRAZIONI AL C.D.S. E PER LA GESTIONE SUSSIDIARIA DEI PROCEDIMENTI SANZIONATORI PREVISTI DAL CODICE DELLA STRADA COMPRENSIVA DELL'ATTIVIT",
+          "data": "2026-12-04",
           "tipo": "",
           "numero": "",
-          "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=31626"
+          "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=31635"
         },
         {
-          "titolo": "DETERMINAZIONE A CONTRARRE E AFFIDAMENTO DIRETTO, AI SENSI DELL'ART. 50, COMMA 1, LETT. B) DEL D.LGS N.36/2023, DELLA FORNITURA DI UNA TARGA IN TRAVERTINO ROMANO CM3 MISURA 25X40 - DITTA CERIARA MARMI S.R.L.- CIG BE144AF5AA",
-          "data": "2026-12-02",
+          "titolo": "APPROVAZIONE GRADUATORIA E ASSEGNAZIONE DEFINITIVA IN RIFERIMENTO AL NUOVO AVVISO PUBBLICO PER LA CONCESSIONE, MEDIANTE PREVENDITA DI 150 LOCULI PRESSO IL CIMITERO COMUNALE NELLA PARTE DI NUOVA EDIFICAZIONE A RIDOSSO DEL MURO DI CINTA PRESA D'ATTO DEL DECORSO DEL TERMINE DI 30 GIORNI DALLA PUBBLICAZIONE DELLA GRADUATORIA PROVVISORIA",
+          "data": "2026-12-04",
           "tipo": "",
           "numero": "",
-          "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=31624"
+          "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=31636"
         },
         {
-          "titolo": "DECISIONE A CONTRARRE EX ART. 17, COMMA 1, DEL D.LGS. N. 36/2023 ED IMPEGNO DI SPESA PER AFFIDAMENTO AI SENSI DELL'ART. 50, COMMA 1, LETT. B), DEL D. LGS. N.36/2023 DELLA FORNITURA DI n.1 PANCHINA DA COLLOCARE SU SPAZI AGGREGANTI DEL TERRITORIO COMUNALE - CIG: BE1450C26A - DITTA EUROCOMITALIA SRL.",
-          "data": "2026-12-02",
+          "titolo": "AFFIDAMENTO, AI SENSI DELL'ART. 50, COMMA 1, SUB LETT. e), DEL DECRETO LEGISLATIVO N. 36/2023, DEL SERVIZIO DI PRIMO SOCCORSO, PRONTO SOCCORSO, ASSISTENZA SANITARIA, RICOVERO, MANTENIMENTO DEI CANI RANDAGI RINVENUTI NEL COMUNE DI PRIVERNO (LT) NONCHE' SERVIZIO DI STERILIZZAZIONE E DEGENZA DEI GATTI. CIG: BD58CEA8B3. APPROVAZIONE RISULTANZE DI GARA ED AGGIUDICAZIONE DEL SERVIZIO.",
+          "data": "2026-12-04",
           "tipo": "",
           "numero": "",
-          "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=31623"
+          "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=31633"
         },
         {
           "titolo": "Concessione Patrocinio iniziative nell'ambito della rassegna \"dai Monti Lepini al Mare 2026. Arte, Tradizione e Territorio.",
@@ -960,39 +967,39 @@
           "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=31627"
         },
         {
-          "titolo": "TASSA DI CIRCOLAZIONE AUTOMEZZO COMUNALE TARGATO DJ840ZS ANNO 2025 IMPEGNO E LIQUIDAZIONE",
-          "data": "2026-12-01",
+          "titolo": "Servizio contravvenzioni al C.d.S. - ABBONAMENTO anno accesso al sistema informativo C.E.D. Motorizzazione Civile - Liquidazione corrispettivi Transazioni effettuate 3° Trimestre 2026 - EURO 1.285,49.",
+          "data": "2026-11-24",
           "tipo": "",
           "numero": "",
-          "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=31622"
+          "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=31632"
         },
         {
-          "titolo": "Liquidazione fattura n. 680 del 30/11/2026 - R.I.D.A. AMBIENTE S.R.L. Servizio di trattamento dei rifiuti solidi urbani indifferenziati (ANNO 2026) EER (ex CER) 20 03 01 - CIG B4B247A2F7",
-          "data": "2026-11-30",
+          "titolo": "Servizio relativo al controllo delle aree di sosta a pagamento su suolo comunale, senza custodia, mediante parcometri. Affidamento servizio di ritiro moneta metallica a favore della COIN SERVICE S.p.A. con sede in via Volontari della Libertà, n.33 Z.I. Terrafino 50053 Empoli (FI) - Liquidazione fatture - CIG: B4C55AF05C.",
+          "data": "2026-11-17",
           "tipo": "",
           "numero": "",
-          "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=31625"
+          "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=31629"
         },
         {
-          "titolo": "DETERMINAZIONE A CONTRATTARE E AFFIDAMENTO DIRETTO, AI SENSI DELL'ART. 50, COMMA 1, LETT. B) DEL DLGS N.36/2023, PER LAVORI IN FERRO - CIG: BDDB9F5488 DITTA FERRO INFISSI DI CAMPOLI EMILIO.",
-          "data": "2026-11-18",
+          "titolo": "SERVIZIO DI PRIMO SOCCORSO, PRONTO SOCCORSO, ASSISTENZA SANITARIA, RICOVERO, MANTENIMENTO DEI CANI RANDAGI RINVENUTI NEL COMUNE DI PRIVERNO (LT) NONCHE SERVIZIO DI STERILIZZAZIONE E DEGENZA DEI GATTI. Liquidazione fatture mesi di Ottobre 2026. Ditta VETERINARIA PACIFICO S.r.l. - CIG: B1F5B9861B.",
+          "data": "2026-11-17",
           "tipo": "",
           "numero": "",
-          "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=31620"
+          "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=31630"
         },
         {
-          "titolo": "INCARICO DI SUPPORTO SPECIALISTICO PER ATTIVITÀ DI FORMAZIONE PER UFFICIO CONTENZIOSO. AVV. SILVIA CAMPOLI - CIG: B7161C75EC - LIQUIDAZIONE DI SPESA PERIODO 06.11.2026-06.12.2026.",
-          "data": "2026-11-06",
+          "titolo": "Contratto per il servizio di noleggio, installazione, manutenzione ordinaria e straordinaria di dispositivi omologati per il servizio di controllo elettronico della velocità, fornitura del software di gestione del C.d.s., servizi sussidiari e successivi all'accertamento di infrazioni al C.d.s. ivi inclusa l'attività di riscossione coattiva. ICA S.r.l. - Liquidazione fattura - CIG: 8760241B8E.",
+          "data": "2026-10-26",
           "tipo": "",
           "numero": "",
-          "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=31618"
+          "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=31628"
         },
         {
-          "titolo": "LIQUIDAZIONE DELLA FATTURA N. 65 DEL 20.08.2026 EMESSA DALLA DITTA EINN SRL, INSERITA NELL'ACCORDO TRANSATTIVO STIPULATO IN DATA 09.07.2026, TRA IL COMUNE DI PRIVERNO E LA DITTA EINN SRL CIG: B02340C8FD.",
-          "data": "2026-08-20",
+          "titolo": "Contratto per il servizio per il controllo elettronico della velocità, ed infrazioni al C.d.S. e per la gestione sussidiaria dei procedimenti sanzionatori previsti dal C.d.S. comprensiva dell'attività di riscossione coattiva e la gestione del contenzioso, nonché la fornitura mediante noleggio a canone fisso dei dispositivi elettronici per il rilevamento delle violazione ai limiti massimi della velocità in modalità media e puntuale approvati dal Ministero delle Infrastrutture in ossequio alle dis",
+          "data": "2026-01-01",
           "tipo": "",
           "numero": "",
-          "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=31621"
+          "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=31631"
         }
       ]
     },
@@ -1001,7 +1008,7 @@
       "esito": "atti",
       "errore": "",
       "fonte": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00034611",
-      "aggiornato": "2026-12-04T01:19:51+01:00",
+      "aggiornato": "2026-12-04T12:38:49+01:00",
       "atti": [
         {
           "titolo": "VARIAZIONE URGENTE AL BILANCIO DI PREVISIONE 2026 2028 - ESERCIZIO 2026 (GIUNTA/2026/59/30-11-2026)",
@@ -1220,7 +1227,7 @@
       "esito": "atti",
       "errore": "",
       "fonte": "https://www.comunedisermoneta.it/c059027/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-04T01:22:56+01:00",
+      "aggiornato": "2026-12-04T12:44:49+01:00",
       "atti": [
         {
           "titolo": "AUTORIZZAZIONE ALL'USO DELL'AREA ALL'ESTERNO DELLA RECINZIONE DELLA PISTA DI ATLETICA - NEL CENTRO SPORTIVO \"LAMBERTO MILANI\" DI PROPRIETA' COMUNALE FINO AL 31-12-2027",
@@ -1334,7 +1341,7 @@
       "esito": "atti",
       "errore": "",
       "fonte": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-04T01:23:26+01:00",
+      "aggiornato": "2026-12-04T12:45:18+01:00",
       "atti": [
         {
           "titolo": "Costituzione, per quanto di competenza comunale, del POLO PER L'INFANZIA 0-6 ANNI presso il plesso \"Maestra Raffaela Marchetti\" - Località Boschetto, mediante integrazione funzionale del Micronido comunale 0-3 anni e della Scuola dell'Infanzia 3-6 anni. Riorganizzazione funzionale degli spazi, dei servizi comuni e della refezione. ATTO D'INDIRIZZO",
@@ -1392,8 +1399,106 @@
       "esito": "atti",
       "errore": "",
       "fonte": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597",
-      "aggiornato": "2026-12-04T01:26:22+01:00",
+      "aggiornato": "2026-12-04T12:55:30+01:00",
       "atti": [
+        {
+          "titolo": "UTILIZZO GRADUATORIA DI ALTRA AMMINISTRAZIONE EX ART. 3, COMMA 61, DELLA LEGGE N. 350/2003 PER IL RECLUTAMENTO A TEMPO PIENO ED INDETERMINATO DI UNA (1) UNITÀ DI PERSONALE, AREA DEGLI ISTRUTTORI, PROFILO PROFESSIONALE DI ISTRUTTORE TECNICO. APPROVAZIONE SCHEMA DI CONVENZIONE. (GIUNTA/2026/296/03-12-2026)",
+          "data": "2026-12-04",
+          "tipo": "Delibere di Giunta",
+          "numero": "2081/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21555"
+        },
+        {
+          "titolo": "SERVIZIO DELLA RACCOLTA DIFFERENZIATA INTEGRATA DOMICILIARE (PORTA A PORTA) DEI RIFIUTI SOLIDI URBANI, DEI SERVIZI DI IGIENE URBANA, CONNESSI E DI SPAZZAMENTO, NONCHÉ DELLA GESTIONE DEL CENTRO DI RACCOLTA DEL COMUNE DI CECCANO. LIQUIDAZIONE CANONE MENSILITÀ DI OTTOBRE 2026. (DETERMINA/2026/1367/04-12-2026)",
+          "data": "2026-12-04",
+          "tipo": "Determine",
+          "numero": "2088/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21562"
+        },
+        {
+          "titolo": "REGOLAMENTAZIONE TRANSITO E SOSTA VEICOLI PER IL GIORNO 6 DICEMBRE 2026 IN VIA ROMA E PIAZZA XXV LUGLIO IN OCCASIONE DEI FESTEGGIAMENTI IN ONORE DI SAN NICOLA. (ORDINANZE/2026/128/04-12-2026)",
+          "data": "2026-12-04",
+          "tipo": "Ordinanze",
+          "numero": "2084/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21558"
+        },
+        {
+          "titolo": "REGOLAMENTAZIONE TRANSITO E SOSTA VEICOLI IN OCCASIONE DELLA FIERA DEL GIORNO 8 DICEMBRE 2026 FESTA DELL'IMMACOLATA CONCEZIONE. (ORDINANZE/2026/129/04-12-2026)",
+          "data": "2026-12-04",
+          "tipo": "Ordinanze",
+          "numero": "2089/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21563"
+        },
+        {
+          "titolo": "PR FESR LAZIO 2021–2027 – OS 2.1 E OS 2.2. INTERVENTI DI EFFICIENZA ENERGETICA E REALIZZAZIONE DI SISTEMI DI PRODUZIONE DI ENERGIA DA FONTI RINNOVABILI NELLA SCUOLA GAETANO LATINI DEL COMUNE DI CECCANO (FR). LIQUIDAZIONE ACCONTO DEL 30% DELL'INCARICO PER LA REDAZIONE DEL PROGETTO ESECUTIVO A TECNET STUDIO S.R.L. – FATTURA N. FPA 25/26 DEL 27.11.2026. CUP: B84D25000780008 – CIG: B9D2DED4AB. (DETERMINA/2026/1362/04-12-2026)",
+          "data": "2026-12-04",
+          "tipo": "Determine",
+          "numero": "2082/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21556"
+        },
+        {
+          "titolo": "LIQUIDAZIONE FATTURA - FULGORGAS SUD S.R.L. 30-11-2026/127/60-2026 (2026.AA.1895) (DETERMINA/2026/1364/04-12-2026)",
+          "data": "2026-12-04",
+          "tipo": "Determine",
+          "numero": "2085/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21559"
+        },
+        {
+          "titolo": "INSTALLAZIONE PIETRA COMMEMORATIVA IN RICORDO DI SALUTINA ANTONETTI E COMPLETAMENTO DEL \"PERCORSO DEL RICORDO\" IN COLLABORAZIONE CON IL COMUNE DI VALLECORSA. ATTO DI INDIRIZZO. (GIUNTA/2026/293/30-11-2026)",
+          "data": "2026-12-04",
+          "tipo": "Delibere di Giunta",
+          "numero": "2078/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21552"
+        },
+        {
+          "titolo": "CONTRIBUTO UNIFICATO - SPESE DI REGISTRAZIONE SENTENZA CIVILE N. 707/2022. LIQUIDAZIONE DI SPESA. (DETERMINA/2026/1366/04-12-2026)",
+          "data": "2026-12-04",
+          "tipo": "Determine",
+          "numero": "2087/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21561"
+        },
+        {
+          "titolo": "CONCESSIONE PATROCINIO REALIZZAZIONE MOSTRA PITTURA PRESSO LA SALA DEL MOSAICO DI PALAZZO ANTONELLI DA TENERSI DAL 28.12.2026 AL 31.12.2026 A CURA DELL'ASSOCIAZIONE CULTURALE \"CULTORES ARTIUM\". (GIUNTA/2026/294/30-11-2026)",
+          "data": "2026-12-04",
+          "tipo": "Delibere di Giunta",
+          "numero": "2079/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21553"
+        },
+        {
+          "titolo": "CONCESSIONE PATROCINIO COMUNALE IN OCCASIONE DELLA FESTA IN ONORE DI SAN NICOLA DA TENERSI IL 6 DICEMBRE 2026 (GIUNTA/2026/292/30-11-2026)",
+          "data": "2026-12-04",
+          "tipo": "Delibere di Giunta",
+          "numero": "2077/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21551"
+        },
+        {
+          "titolo": "CENTRO SOCIO EDUCATIVO PER MINORI - AFFIDAMENTO PROGETTO \" LA MAGIA DEL NATALE\" (DETERMINA/2026/1363/04-12-2026)",
+          "data": "2026-12-04",
+          "tipo": "Determine",
+          "numero": "2083/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21557"
+        },
+        {
+          "titolo": "ATTO DI INDIRIZZO PER L'ATTUAZIONE PIAO 2026/2028 APPROVATO CON DELIBERAZIONE DI G.C. N. 83 DEL 30.03.2026. (GIUNTA/2026/295/03-12-2026)",
+          "data": "2026-12-04",
+          "tipo": "Delibere di Giunta",
+          "numero": "2080/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21554"
+        },
+        {
+          "titolo": "ATTIVAZIONE DEL SERVIZIO A DOMANDA INDIVIDUALE PER IL RILASCIO DELL'ATTESTAZIONE DI INUTILIZZABILITA' DEI VEICOLI FUORI USO SOTTOPOSTI A FERMO AMMINISTRATIVO AI SENSI DELL'ART. 3 DELLA LEGGE 26 GENNAIO 2026, N. 14 - DETERMINAZIONE DELLE TARIFFE E APPROVAZIONE DELLA PROCEDURA OPERATIVA. (GIUNTA/2026/281/18-11-2026)",
+          "data": "2026-12-04",
+          "tipo": "Delibere di Giunta",
+          "numero": "2076/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21550"
+        },
+        {
+          "titolo": "AFFIDAMENTO SERVIZIO TRASPORTO SCOLASTICO COMUNALE PER LA DURATA TEMPORALE DI 4 (QUATTRO) ANNUALITÀ SCOLASTICHE (A.S. \"2026/2027\" – \"2027/2028\" – \"2028/2029\" E \"2029/2030\") IN FAVORE DEGLI ALUNNI DELLA SCUOLA PRIMARIA E SECONDARIA DI PRIMO GRADO, CON CONNESSO SERVIZIO DI ASSISTENZA, ACCOMPAGNAMENTO E VIGILANZA. CODICE CIG BD5E4A3CCC. APPROVAZIONE VERBALI DI GARA, AGGIUDICAZIONE DELL'APPALTO AI SENSI DELL'ARTICOLO 17, COMMA 5, DEL D. LGS. 36/2023 ED AUTORIZZAZIONE ALL'ESECUZIONE ANTICIPATA IN VIA",
+          "data": "2026-12-04",
+          "tipo": "Determine",
+          "numero": "2086/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21560"
+        },
         {
           "titolo": "TRASMISSIONE DELLA DETERMINAZIONE DIRIGENZIALE N. DET/4209 DEL 01/12/2026, DELL'AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE E DEI RELATIVI ALLEGATI - PROGETTO \"COMETE\" - SOSTENERE PASSIONI, COMPETENZE E DESIDERI\" - SOTTOLINEA 2.1 \"ACCOMPAGNAMENTO SOCIO-EDUCATIVO\" - CUP E81H26000130006.",
           "data": "2026-12-03",
@@ -1493,13 +1598,6 @@
           "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21548"
         },
         {
-          "titolo": "METANODOTTO DENOMINATO \"LAVORI DI MANTENIMENTO DELLA BRETELLA S.G.I. NUCLEO INDUSTRIALE FROSINONE NEI COMUNI DI CECCANO (FR) E FROSINONE\" TRATTO BRETELLA FAITO - KLOPMAN DN 200 (8\"), DP 24 BAR - COMUNICAZIONE DI DEPOSITO INDENNITÀ DI ASSERVIMENTO E DI OCCUPAZIONE TEMPORANEA. ORDINANZA DI DEPOSITO EMESSA DALLA PROVINCIA DI FROSINONE PROT. 15076/2025 DEL 28/04/2025. DEPOSITO INDENNITÀ ID05 CECCANO (FR).",
-          "data": "2026-12-02",
-          "tipo": "Atti Amministrativi Altri Enti",
-          "numero": "2059/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21532"
-        },
-        {
           "titolo": "LIQUIDAZIONE FATTURA - SPEEDILY SOC.COOP. A R.L. 30-11-2026/15/SP (2026.AA.1878) (DETERMINA/2026/1348/02-12-2026)",
           "data": "2026-12-02",
           "tipo": "Determine",
@@ -1512,97 +1610,6 @@
           "tipo": "Determine",
           "numero": "2060/2026",
           "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21533"
-        },
-        {
-          "titolo": "SERVIZIO DELLA RACCOLTA DIFFERENZIATA INTEGRATA DOMICILIARE (PORTA A PORTA) DEI RIFIUTI SOLIDI URBANI, DEI SERVIZI DI IGIENE URBANA, CONNESSI E DI SPAZZAMENTO, NONCHÉ DELLA GESTIONE DEL CENTRO DI RACCOLTA DEL COMUNE DI CECCANO. IMPEGNO DI SPESA CANONE MENSILITÀ \"OTTOBRE 2026\" (DETERMINA/2026/1345/01-12-2026)",
-          "data": "2026-12-01",
-          "tipo": "Determine",
-          "numero": "2057/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21530"
-        },
-        {
-          "titolo": "PROGETTO \"GIOVANI INSIEME\" - COSTITUZIONE DI CENTRI D'AGGREGAZIONE GIOVANILE (C.A.G.), LEGGE REGIONALE 29 NOVEMBRE 2001, N. 29, DELIBERAZIONE DI GIUNTA REGIONALE N. 1084 DEL 13 DICEMBRE 2024, DETERMINAZIONE DIRIGENZIALE REGIONALE N. G15770 DEL 24.11.2025, DETERMINAZIONE DIRIGENZIALE REGIONE LAZIO N. G13865 DEL 12.10.2026 - AFFIDAMENTO DIRETTO AI SENSI DELL'ARTICOLO 50, COMMA 1, LETT. B), DEL D. LGS. 36/2023 PER LA FORNITURA DI UN IMPIANTO DI CONDIZIONAMENTO DA POSIZIONARE AL PIANO PRIMO DELL'IMM",
-          "data": "2026-12-01",
-          "tipo": "Determine",
-          "numero": "2058/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21531"
-        },
-        {
-          "titolo": "PROCEDURA NEGOZIATA SENZA BANDO, AI SENSI DELL'ARTICOLO 187 DEL D. LGS. 31 MARZO 2023, N. 36, PER L'AFFIDAMENTO IN CONCESSIONE DEL SERVIZIO DI DISTRIBUZIONE AUTOMATICA DI BEVANDE (CALDE E FREDDE) E SNACK (DOLCI E SALATI) PRESSO L'ISTITUTO COMPRENSIVO DI SUPINO, MOROLO E PATRICA. DURATA TRIENNALE. APPROVAZIONE VERBALE E DICHIARAZIONE DI GARA DESERTA. CODICE CIG: BC304866C8. (DETERMINA/2026/1343/01-12-2026)",
-          "data": "2026-12-01",
-          "tipo": "Determine",
-          "numero": "2055/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21528"
-        },
-        {
-          "titolo": "PROCEDURA DI GARA PER AFFIDAMENTO SERVIZIO COMUNALE DI REFEZIONE E MENSA SCOLASTICA IN FAVORE DEGLI ALUNNI DELLA SEZIONE PRIMAVERA, SCUOLA DELL'INFANZIA E SCUOLA PRIMARIA PER LA DURATA TEMPORALE DI CINQUE ANNUALITÀ SCOLASTICHE A DECORRERE DALL'ANNO SCOLASTICO \"2025/2026\". CODICE CIG B8D2FE10FF. INCENTIVI FUNZIONI TECNICHE EX ARTICOLO 45 DEL D. LGS. 36/2023. IMPEGNO SPESA. (DETERMINA/2026/1344/01-12-2026)",
-          "data": "2026-12-01",
-          "tipo": "Determine",
-          "numero": "2056/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21529"
-        },
-        {
-          "titolo": "OGGETTO: POR-FESR LAZIO 2014-2020 - ATTUAZIONE DELL'AZIONE 5.1.1. \" INTERVENTI DI MESSA IN SICUREZZA E PER L'AUMENTO DELLA RESILIENZA DEI TERRITORI PIU'ESPOSTI A RISCHIO DI EROSIONE COSTIERA\". INTERVENTO CODICE RENDIS N. 121R498/G1 CODICE MONITORAGGIO REGIONALE A0123E202 - CUP: B88H17000120006; CIG B04B4538A0 \"LAVORI DI SITEMAZIONE IDRAULICA LUNGO FIUME SACCO. LIQUIDAZIONE SAL N° 1 ALLA SOC. EDIL VALLE S.R.L. \" (DETERMINA/2026/1342/01-12-2026)",
-          "data": "2026-12-01",
-          "tipo": "Determine",
-          "numero": "2051/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21524"
-        },
-        {
-          "titolo": "METANODOTTO DENOMINATO \"LAVORI DI MANTENIMENTO DELLA BRETELLA S.G.I. NUCLEO INDUSTRIALE FROSINONE NEI COMUNI DI CECCANO (FR) E FROSINONE\" TRATTO ANTENNA VISCOLUBE DN 100 (4\"), DP 24 BAR - COMUNICAZIONE DI DEPOSITO INDENNITÀ DI ASSERVIMENTO E DI OCCUPAZIONE TEMPORANEA. ORDINANZA DI DEPOSITO INDENNITÀ ID04 CECCANO (FR).",
-          "data": "2026-12-01",
-          "tipo": "Atti Amministrativi Altri Enti",
-          "numero": "2054/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21527"
-        },
-        {
-          "titolo": "LIQUIDAZIONE FATTURE - SPEEDILY SOC.COOP. A R.L. 18-11-2026/14/SP (2026.AA.1790) - SPEEDILY SOC.COOP. A R.L. 18-11-2026/13/SP (2026.AA.1863) (DETERMINA/2026/1339/01-12-2026)",
-          "data": "2026-12-01",
-          "tipo": "Determine",
-          "numero": "2049/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21522"
-        },
-        {
-          "titolo": "IMPEGNO E LIQUIDAZIONE QUOTA ASSOCIATIVA 2026 CONSORZIO INDUSTRIALE DEL LAZIO (DETERMINA/2026/1340/01-12-2026)",
-          "data": "2026-12-01",
-          "tipo": "Determine",
-          "numero": "2050/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21523"
-        },
-        {
-          "titolo": "DETERMINA A CONTRARRE PER L'AFFIDAMENTO DEL SERVIZIO DI CONSULENZA ED ASSISTENZA TECNICA FINALIZZATA ALL'OTTENIMENTO DELL'AUTORIZZAZIONE ALLO SCARICO ACQUE, AI SENSI DELL'ART. 124 DEL D.LGS. 152/2006 E SS.MM.II, DEL CENTRO DI RACCOLTA DEL COMUNE DI CECCANO, AI SENSI DELL'ART.50, COMMA 1 LETTERA B) DEL DECRETO LEGISLATIVO N.36/2023 (DETERMINA/2026/1341/01-12-2026)",
-          "data": "2026-12-01",
-          "tipo": "Determine",
-          "numero": "2052/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21525"
-        },
-        {
-          "titolo": "ADOZIONE PROGRAMMATA TRIENANLE DEI LAVORI PUBBLICI ANNI 2027/2029 ED ELENCO ANNUALE 2027 E PROGRAMMA TRIENNALE DEGLI ACQUISTI DI BENI E SERVIZI 2027/2029. RICHIESTA DI PUBBLICAZIONE AI SENSI DELL'ART. 5, COMMA 5, DELL'ALLEGATO I. 5 AL D.LGS. N. 36/2023",
-          "data": "2026-12-01",
-          "tipo": "Avvisi",
-          "numero": "2053/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21526"
-        },
-        {
-          "titolo": "REALIZZAZIONE DELL'EVENTO SVOLTO PRESSO IL COMUNE DI SERRONE, RIENTRANTE NEL PROGETTO DENOMINATO \"I LUOGHI DEL CUORE\" FACENTE PARTE DELLA PROGETTUALITÀ \"BIBLIOCONNESSIONI – COMUNITA' CHE LEGGONO E CONDIVIDONO NELLA VALLE DEL SACCO\". LIQUIDAZIONE FATTURA ASSOCIAZIONE CULTURALE GRUPPO STORICO \"QUANDO IL PAPA ERA RE\". (DETERMINA/2026/1338/30-11-2026)",
-          "data": "2026-11-30",
-          "tipo": "Determine",
-          "numero": "2048/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21521"
-        },
-        {
-          "titolo": "LIQUIDAZIONE FATTURA - POSTE ITALIANE S.P.A. - POLO LOG. LAZIO SERV. AMM.NE GEST.ANT. E DEP. 24-11-2026/2026022733 (2026.AA.1808) (DETERMINA/2026/1337/28-11-2026)",
-          "data": "2026-11-28",
-          "tipo": "Determine",
-          "numero": "2047/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21520"
-        },
-        {
-          "titolo": "LIQUIDAZIONE FATTURA - GOLEM NET SRL SB 23-11-2026/330 (2026.AA.1807) (DETERMINA/2026/1336/28-11-2026)",
-          "data": "2026-11-28",
-          "tipo": "Determine",
-          "numero": "2046/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21519"
         }
       ]
     },
@@ -1611,8 +1618,64 @@
       "esito": "atti",
       "errore": "",
       "fonte": "https://comune.lenola.lt.it/albo-pretorio",
-      "aggiornato": "2026-12-04T01:21:54+01:00",
+      "aggiornato": "2026-12-04T12:43:36+01:00",
       "atti": [
+        {
+          "titolo": "Richiesta Vincolo Idrogeologico per lavori di Riqualificazione e Ampliamento d Via Passignano",
+          "data": "2026-12-04",
+          "tipo": "Vincolo Idrogeologico",
+          "numero": "2026001304",
+          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/2263610/pubblicazioni/3694500-richiesta-vincolo-idrogeologico-lavori"
+        },
+        {
+          "titolo": "Atto di liquidazione n 250 del 26.11.2026- Sabellico srl",
+          "data": "2026-12-04",
+          "tipo": "Atti di Liquidazione",
+          "numero": "2026001311",
+          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/2373862/pubblicazioni/3694562-atto-liquidazione-n-250-26-11-2026-sabellico-srl"
+        },
+        {
+          "titolo": "Atto di liquidazione n 246 del 24.11.2026- SPS G.I.S Grassi srl",
+          "data": "2026-12-04",
+          "tipo": "Atti di Liquidazione",
+          "numero": "2026001306",
+          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/2373862/pubblicazioni/3694549-atto-liquidazione-n-246-24-11-2026-sps-g-s-grassi"
+        },
+        {
+          "titolo": "Atto di liquidazione n 245 del 24.11.2026- SPS Grassi Giovanni",
+          "data": "2026-12-04",
+          "tipo": "Atti di Liquidazione",
+          "numero": "2026001305",
+          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/2373862/pubblicazioni/3694546-atto-liquidazione-n-245-dl-24-11-2026-sps-grassi"
+        },
+        {
+          "titolo": "Atto di Liquidazione n 249 del 26.11.2026- Ambiente e Risorse srl",
+          "data": "2026-12-04",
+          "tipo": "Atti di Liquidazione",
+          "numero": "2026001310",
+          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/2373862/pubblicazioni/3694560-atto-liquidazione-n-249-26-11-2026-ambiente"
+        },
+        {
+          "titolo": "Atto di Liquidazione n 248 del 24.11.2026- iMartini srl",
+          "data": "2026-12-04",
+          "tipo": "Atti di Liquidazione",
+          "numero": "2026001308",
+          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/2373862/pubblicazioni/3694553-atto-liquidazione-n-248-24-11-2026-imartini-srl"
+        },
+        {
+          "titolo": "Atto di Liquidazione n 247 del 24.11.2026- GIMAR Italia",
+          "data": "2026-12-04",
+          "tipo": "Atti di Liquidazione",
+          "numero": "2026001307",
+          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/2373862/pubblicazioni/3694551-atto-liquidazione-n-247-24-11-2026-gimar-italia"
+        },
+        {
+          "titolo": "Atto di Liquidazione n 244 del 24.11.2026- Fondi Produce srls",
+          "data": "2026-12-04",
+          "tipo": "Atti di Liquidazione",
+          "numero": "2026001309",
+          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/2373862/pubblicazioni/3694556-atto-liquidazione-n-244-24-11-2026-fondi-produce"
+        },
         {
           "titolo": "Deliberazione di G.C. n. 117 del 02.12.2026Bando Provincia di latina per il \"Potenziamento della raccolta differenziata e prevenzione e riutilizzo dei rifiuti urbani D.G.R. n 547/2014. Anticipazione di cassa.",
           "data": "2026-12-03",
@@ -1761,67 +1824,11 @@
           "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/1977859/pubblicazioni/3689238-determinazione-n-174-25-11-2026-servizio"
         },
         {
-          "titolo": "Determinazione n 173 del 25.11.2026-Servizio di trasporto pubblico locale. Liquidazione a favore della ditta EUROPA VIAGGI Ronci srl-IV° Bimestre 2026- luglio agosto 2026. CIG 70932818A6 CUP D99D17001370006.",
-          "data": "2026-11-26",
-          "tipo": "Determinazioni",
-          "numero": "2026001281",
-          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/1977859/pubblicazioni/3689217-determinazione-n-173-25-11-2026-servizio"
-        },
-        {
           "titolo": "Deliberazione G.C. n. 116 del 25.11.2026-Approvazione del progetto esecutivo relativo ai lavori di \"Messa in sicurezza, manutenzione straordinaria e rifacimento di tratti stradali di proprietà comunale\", finalizzato alla partecipazione all'avviso pubblico MIT prot n. 26286 del 03.11.2026 \"Fondo investimenti stradali nei piccoli comuni \" annualità 2026. CUP D37H26010740001.",
           "data": "2026-11-26",
           "tipo": "Deliberazioni",
           "numero": "2026001290",
           "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/1977858/pubblicazioni/3689360-deliberazione-g-c-n-116-25-11-2026-approvazione"
-        },
-        {
-          "titolo": "LIQUIDAZIONE AFFARI GENERALI N. 229 DEL 17.11.2026 - PA DIGITALE_ABILITAZIONE AL CLOUD",
-          "data": "2026-11-25",
-          "tipo": "Atti di Liquidazione",
-          "numero": "2026001280",
-          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/2373862/pubblicazioni/3688737-liquidazione-affari-generali-n-229-17-11-2026-pa"
-        },
-        {
-          "titolo": "Liquidazione n. 27 Del 13/11/2026",
-          "data": "2026-11-24",
-          "tipo": "Atti di Liquidazione",
-          "numero": "2026001273",
-          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/2373862/pubblicazioni/3688139-liquidazione-n-27-13-11-2026"
-        },
-        {
-          "titolo": "Deliberazione C.C. n 114 del 17.11.2026-Definizione del contenzioso riguardante le sanzioni amministrative sorte da verbali o ordinanze, ingiunzioni per infrazioni a Regolamenti o Leggi ai sensi dell'art. 22 della L 689/81. Conferimento incarico avv. Mirko Di Biase",
-          "data": "2026-11-24",
-          "tipo": "Deliberazioni",
-          "numero": "2026001275",
-          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/1977858/pubblicazioni/3688325-deliberazione-c-n-114-17-11-2026-definizione"
-        },
-        {
-          "titolo": "Atto di Liquidazione n 241 del 18.11.2026- Corepla",
-          "data": "2026-11-24",
-          "tipo": "Atti di Liquidazione",
-          "numero": "2026001278",
-          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/2373862/pubblicazioni/3688337-atto-liquidazione-n-241-18-11-2026-corepla"
-        },
-        {
-          "titolo": "Atto di Liquidazione n 240 del 18.11.2026- Fire Antinfortunistica e antincendio",
-          "data": "2026-11-24",
-          "tipo": "Atti di Liquidazione",
-          "numero": "2026001277",
-          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/2373862/pubblicazioni/3688335-atto-liquidazione-n-240-18-11-2026-fire"
-        },
-        {
-          "titolo": "Atto di Liquidazione n 239 del 18.11.2026- Adinolfi srl",
-          "data": "2026-11-24",
-          "tipo": "Atti di Liquidazione",
-          "numero": "2026001276",
-          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/2373862/pubblicazioni/3688334-atto-liquidazione-n-239-18-11-2026-adinolfi-srl"
-        },
-        {
-          "titolo": "Determinazione n 238 del 02.11.2026- Affidamento incarico del servizio di assistenza degli impianti termici e di climatizzazione degli stabili comunali. Annualità 2026-2027 alla ditta Ecosid Impianti di Peppe Simone p.i. 03100520596 CIG BD9D2E0C91",
-          "data": "2026-11-23",
-          "tipo": "Determinazioni",
-          "numero": "2026001272",
-          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/1977859/pubblicazioni/3687777-determinazione-n-238-02-11-2026-affidamento"
         }
       ]
     },
@@ -1830,28 +1837,28 @@
       "esito": "atti",
       "errore": "",
       "fonte": "https://www.comune.montesanbiagio.lt.it/EG0/EGHOMEPAGE.HBL?ss=1&F=MC09&en=eg255&freeze=1",
-      "aggiornato": "2026-12-04T01:19:16+01:00",
+      "aggiornato": "2026-12-04T12:38:17+01:00",
       "atti": [
         {
           "titolo": "Terzo stralcio censuario delle indennità risarcitorie per l'occupazione illegittima di terreni appartenenti al demanio di uso civico del Comune di Monte San Biagio - Approvazione della terza lista di carico provvisoria annualità 2026 e cinque annualità pregresse in accertamento e del modello di avviso di pagamento.",
           "data": "2026-12-03",
           "tipo": "DETERMINE",
           "numero": "71/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN188985.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN204063.pdf"
         },
         {
           "titolo": "SERVIZIO DI PULIZIA DEGLI EDIFICI COMUNALI - MESE DI NOVEMBRE 2026 - LIQUIDAZIONE IN FAVORE DELLA SOCIETA' \"MONTICELLI SERVIZI S.R.L.S.\"",
           "data": "2026-12-03",
           "tipo": "DETERMINE",
           "numero": "72/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN188954.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN204026.pdf"
         },
         {
           "titolo": "RINNOVO POLIZZA AUTO YA253AM IN DOTAZIONE AL COMANDO DI POLIZIA LOCALE. IMPEGNO DI SPESA E LIQUIDAZIONE.",
           "data": "2026-12-03",
           "tipo": "DETERMINE",
           "numero": "121/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN189010.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN204088.pdf"
         },
         {
           "titolo": "DETERMINAZIONE REGIONALE N. G11053 DEL 09-08-2023 - \"LAVORI DI RIQUALIFICAZIONE SOSTENIBILE CON INTERVENTI DI ELIMINAZIONE BARRIERE ARCHITETTONICHE DELLA BIBLIOTECA COMUNALE DARIO LO SORDO\". - APPROVAZIONE STATO FINALE E CERTIFICATO DI REGOLARE ESECUZIONE - CIG B82E7F6393 - CUP G67B23000050001",
@@ -1865,42 +1872,42 @@
           "data": "2026-12-01",
           "tipo": "DETERMINE",
           "numero": "200/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN189035.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN204113.pdf"
         },
         {
           "titolo": "SERVIZIO DI CUSTODIA, SORVEGLIANZA, MANUTENZIONE DEL VERDE ED ESECUZIONE OPERAZIONI CIMITERIALI ORDINARIE LIQUIDAZIONE DI MASSIMA A FAVORE DELLA MONTICELLI SERVIZI SRLS",
           "data": "2026-12-01",
           "tipo": "DETERMINE",
           "numero": "199/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN189060.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN204138.pdf"
         },
         {
           "titolo": "FORNITURA LIBRI DI TESTO SCUOLA PRIMARIA ANNO SCOLASTICO 2026/2027 - LIQUIDAZIONE FATTURE",
           "data": "2026-12-01",
           "tipo": "DETERMINE",
           "numero": "197/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN189113.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN204188.pdf"
         },
         {
           "titolo": "CONFERIMENTO DELL'INCARICO DI ELEVATA QUALIFICAZIONE (EQ) E ATTRIBUZIONE DELLA RESPONSABILITÀ DELL'AREA V - POLIZIA LOCALE, NONCHÉ DELLE FUNZIONI DI COMANDANTE DEL SERVIZIO DI POLIZIA LOCALE.",
           "data": "2026-12-01",
           "tipo": "DECRETI",
           "numero": "10/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN189138.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN204213.pdf"
         },
         {
           "titolo": "\"PROGETTI UTILI ALLA COLLETTIVITÀ\" (PUC). LIQUIDAZIONE FATTURA AL MEDICO COMPETENTE PER ANALISI E VISITE MEDICHE A FAVORE DEI PERCETTORI DELL'ASSEGNO DI INCLUSIONE.",
           "data": "2026-12-01",
           "tipo": "DETERMINE",
           "numero": "198/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN189088.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN204163.pdf"
         },
         {
           "titolo": "AVVISO PUBBLICO \"L.R. N. 24/2019, PIANO ANNUALE 2025. AVVISO PUBBLICO PER L'ASSEGNAZIONE DI CONTRIBUTI A FAVORE DEI SERVIZI CULTURALI INSERITI NELLE ORGANIZZAZIONI REGIONALI O.B.R., O.M.R. E O.A.R. - SUPPORTO NELLA CURA E REALIZZAZIONE DI EVENTI E INIZIATIVE INSERITE NEL PROGRAMMA PER L'ANNO 2025. LIQUIDAZIONE DI SPESA A FAVORE DELL'ASSOCIAZIONE MONTE SAN BIAGIO NEL CUORE.",
           "data": "2026-11-30",
           "tipo": "DETERMINE",
           "numero": "196/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN189166.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN204258.pdf"
         }
       ]
     }
