@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-03T19:14:41+01:00",
+  "aggiornato": "2026-12-04T10:44:53+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -25,7 +25,7 @@ window.M5S_RASSEGNA = {
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 5
+      "nuove": 3
     },
     {
       "id": "frosinonetoday",
@@ -35,6 +35,18 @@ window.M5S_RASSEGNA = {
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinacorriere.it/paura-a-fondi-frontale-tra-una-ferrari-e-il-pulmino-di-una-scuola-calcio",
+      "titolo": "Paura a Fondi, frontale tra una Ferrari e il pulmino di una scuola calcio",
+      "anteprima": "Poteva avere conseguenze ben più gravi il violento incidente avvenuto nella serata di ieri al Salto di Fondi, lungo la via Flacca, dove un’autovettura Ferrari e un minivan con a bordo una squadra giovanile di calcio si sono scontrati frontalmente…",
+      "data": "2026-12-04",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "fondi"
+      ]
+    },
     {
       "url": "https://www.h24notizie.com/2026/12/03/violazioni-ambientali-in-unazienda-di-cisterna-denunciato-il-legale-rappresentante",
       "titolo": "Violazioni ambientali in un’azienda di Cisterna, denunciato il legale rappresentante",
@@ -69,6 +81,18 @@ window.M5S_RASSEGNA = {
       "logo": "img/testate/ilcaffe.png",
       "comuni": [
         "terracina"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/eventi/natale-2026-priverno.html",
+      "titolo": "Natale a Priverno: tra mercatini, concerti, spettacoli e il presepe vivente a Fossanova",
+      "anteprima": "Si accende l’atmosfera del Natale a Priverno con un ricco calendario di appuntamenti promosso…",
+      "data": "2026-12-03",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "priverno"
       ]
     },
     {
