@@ -1,0 +1,231 @@
+﻿Atti degli albi Halley, dal computer di casa
+=============================================
+
+Questo programma scarica i PDF nuovi di sei Comuni (Sezze, Sermoneta,
+Priverno, Norma, Cisterna di Latina, Rocca Massima) e li mette in una
+cartella compressa, uno zip, sul tuo computer.
+
+Dentro lo zip ci sono:
+- una cartella per ogni Comune, con i PDF
+- il file indice.csv (elenco degli atti: Comune, numero, data, oggetto, link)
+- il file PROMPT.txt, da incollare in ChatGPT insieme ai PDF
+
+Il programma non chiede password, non manda email e non pubblica nulla
+su internet. I file restano sul PC.
+
+La prima volta può durare a lungo (anche più di un'ora), perché tra un
+atto e l'altro aspetta apposta: così il sito del Comune non chiude la
+connessione. Non è bloccato. Le volte successive scarica solo gli atti
+che non ha già preso.
+
+
+1. Cosa ti serve
+----------------
+
+- Un PC con Windows 10 o Windows 11, a 64 bit.
+- La connessione di casa (non una rete aziendale e non un server).
+- Google Chrome, se ce l'hai già. Se non c'è, il programma prova a
+  scaricare un browser di riserva. È più semplice installare Chrome prima,
+  da questa pagina: https://www.google.com/chrome/
+
+
+2. Scaricare il programma
+-------------------------
+
+Scarica tutto il progetto, non solo questa cartella. Il programma usa
+anche gli script che stanno accanto a pc-casa.
+
+Apri questo indirizzo nel browser:
+
+https://github.com/damilunch-jpg/damilunch-jpg.github.io/archive/refs/heads/main.zip
+
+Se il browser apre una pagina invece di scaricare il file, vai su
+
+https://github.com/damilunch-jpg/damilunch-jpg.github.io
+
+clicca il pulsante verde "Code" e poi "Download ZIP".
+
+Il file scaricato si chiama più o meno damilunch-jpg.github.io-main.zip.
+Si trova di solito nella cartella Download.
+
+
+3. Sbloccare lo zip, se Windows avvisa
+--------------------------------------
+
+Windows a volte blocca i file scaricati da internet.
+
+- Tasto destro sul file zip.
+- Proprietà.
+- In basso, se compare la scritta "Il file proviene da un altro computer"
+  e una casella "Sblocca" (a volte "Annulla blocco"), selezionala.
+- OK.
+
+Se più tardi, al doppio clic su AVVIA.bat, compare una finestra blu
+"Windows ha protetto il PC":
+
+- clicca "Ulteriori informazioni"
+- poi "Esegui comunque"
+
+AVVIA.bat non installa programmi a tua insaputa e non chiede la password
+di Windows. Alla prima esecuzione scarica Python (il linguaggio che fa
+girare il programma) dentro la cartella del progetto, solo per questo uso.
+
+
+4. Estrarre i file
+------------------
+
+Non avviare il programma da dentro lo zip.
+
+- Tasto destro sul file zip.
+- "Estrai tutto...".
+- Scegli una cartella che ritrovi, per esempio Documenti\AlboCasa.
+- Estrai.
+
+Si crea una cartella dal nome simile a damilunch-jpg.github.io-main.
+Aprila. Dentro deve esserci la cartella pc-casa, e accanto le cartelle
+scripts e data. Non spostare pc-casa da sola.
+
+
+5. Avviare
+----------
+
+- Apri la cartella pc-casa.
+- Doppio clic su AVVIA.bat.
+
+Si apre una finestra nera con scritte bianche. Lasciala aperta.
+
+La prima volta installa i componenti: possono volerci alcuni minuti.
+Poi legge i sei albi e scarica i PDF, uno alla volta. Tra un Comune e
+l'altro aspetta ancora un po'.
+
+Puoi usare il computer, ma non spegnerlo e non chiudere la finestra nera.
+Chrome può aprirsi in modo nascosto: è normale, non compare una finestra
+del browser.
+
+
+6. Dove trovare lo zip
+----------------------
+
+Apri Esplora file e vai in Documenti (a volte il percorso si chiama
+Documents). Apri la cartella AlboPretorio.
+
+Il file si chiama così, con la data di oggi:
+
+    albo-AAAA-MM-GG-halley.zip
+
+Per esempio: albo-2026-12-08-halley.zip
+
+La finestra nera, alla fine, scrive il percorso completo. Lo stesso
+testo resta nel file ultimo-log.txt, nella stessa cartella AlboPretorio.
+
+Se quel giorno lanci il programma più volte e ci sono altri atti, i file
+successivi si chiamano albo-AAAA-MM-GG-halley-2.zip, poi -3, e così via.
+
+Nella stessa cartella c'è anche gia-scaricati.json: è la memoria degli
+atti già conclusi. Non cancellarlo, se non vuoi riscaricare tutto.
+
+
+7. Cosa fare con lo zip
+-----------------------
+
+- Doppio clic sullo zip per aprirlo (non serve un programma a parte:
+  Windows lo apre).
+- Le cartelle hanno il nome del Comune.
+- indice.csv è l'elenco. Se Excel mette tutto in una sola colonna, i dati
+  ci sono lo stesso: sono separati da virgole. Puoi aprirlo con Blocco note.
+- Apri PROMPT.txt, seleziona tutto il testo, copialo e incollalo in
+  ChatGPT. Poi allega i PDF che vuoi far controllare.
+
+Il testo di PROMPT.txt dice a ChatGPT di fare solo un primo filtro, non
+un parere legale.
+
+
+8. Le volte successive
+----------------------
+
+Doppio clic di nuovo su AVVIA.bat. Il programma salta gli atti già
+scaricati e quelli già presenti nello zip notturno del sito. Se non c'è
+niente di nuovo, lo scrive e non crea uno zip vuoto.
+
+Se la corrente salta o chiudi la finestra a metà, rilancia. I PDF già
+presi restano in Documenti\AlboPretorio\parziale e al giro dopo finiscono
+nello zip, senza essere riscaricati. Un atto interrotto a metà viene
+riprovato.
+
+
+9. Problemi
+-----------
+
+La finestra dice che l'installazione non è riuscita.
+    Controlla che la connessione funzioni e rilancia AVVIA.bat.
+    Se succede ancora, cancella la cartella "runtime" dentro pc-casa
+    e rilancia.
+
+"Windows ha protetto il PC".
+    Ulteriori informazioni, poi Esegui comunque. Vedi il punto 3.
+
+Non trovo lo zip.
+    Apri Documenti\AlboPretorio\ultimo-log.txt. In cima c'è il percorso
+    della cartella. Se il testo dice "Nessun atto nuovo", quel giorno
+    non c'era niente da scaricare.
+
+Un Comune non risponde.
+    Gli altri vengono scaricati lo stesso. Quello che manca resta in
+    coda per il prossimo avvio.
+
+La connessione viene chiusa e non arriva nessun PDF.
+    Succede se il sito del Comune blocca il collegamento. Chiudi la
+    finestra, aspetta un po' e rilancia da casa, non da un'altra rete.
+    Se continua, si può provare con Chrome visibile: tasto destro su
+    AVVIA.bat, Modifica. Sotto la prima riga (@echo off) aggiungi una
+    riga nuova, esattamente così:
+        set ALBO_VISIBILE=1
+    Salva, chiudi il Blocco note e fai di nuovo doppio clic su AVVIA.bat.
+    Si aprirà la finestra di Chrome: non cliccare dentro, lasciala lavorare.
+
+C'è già un download avviato.
+    C'è un'altra finestra nera ancora aperta. Se non la vedi, cancella
+    il file in-corso.lock dentro Documenti\AlboPretorio e rilancia.
+
+Il programma non chiede mai una password. Se una finestra chiede la
+password di Windows o di un sito, non viene da questo programma: chiudila.
+
+
+10. Tutti i giorni, con Utilità di pianificazione (facoltativo)
+--------------------------------------------------------------
+
+Fallo solo se vuoi che parta da solo. La prima volta fallo partire
+a mano, con il doppio clic, così vedi se l'installazione va a buon fine.
+
+Il computer deve essere acceso, collegato a internet e con te già
+entrato in Windows. Se il PC è spento o in sospensione, l'attività
+non parte.
+
+- Menu Start. Scrivi: Utilità di pianificazione. Aprilo.
+- A destra, "Crea attività di base...".
+- Nome: Albo Halley. Avanti.
+- Attivazione: Ogni giorno. Avanti.
+- Ora: un orario in cui il PC è acceso, per esempio le 08:00. Avanti.
+- Operazione: Avvia un programma. Avanti.
+- Programma o script: Sfoglia, e scegli il file AVVIA.bat dentro pc-casa.
+- Aggiungi argomenti: scrivi --nopausa
+  (così la finestra non resta in attesa di un tasto).
+- Avanti, Fine.
+
+Poi sistema la cartella di avvio:
+
+- Nell'elenco al centro, tasto destro su "Albo Halley", Proprietà.
+- Scheda Azioni. Seleziona l'azione, Modifica.
+- In "Inizia in" incolla il percorso completo della cartella pc-casa
+  (apri pc-casa in Esplora file e copia il percorso dalla barra in alto).
+  Esempio: C:\Users\Mario\Documents\AlboCasa\damilunch-jpg.github.io-main\pc-casa
+- OK, OK.
+
+Scheda Generale: lascia "Esegui solo se l'utente è connesso".
+Scheda Condizioni: se usi un portatile, togli la spunta da
+"Avvia l'attività solo se il computer è alimentato a corrente"
+se vuoi che parta anche a batteria.
+
+Per una prova: tasto destro sull'attività, Esegui. La finestra nera
+si apre e si chiude da sola alla fine. Lo zip, se c'è qualcosa di
+nuovo, è in Documenti\AlboPretorio.
