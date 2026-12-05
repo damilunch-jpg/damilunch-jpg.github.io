@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-05T11:46:57+01:00",
+  "aggiornato": "2026-12-05T20:17:49+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -13,7 +13,7 @@ window.M5S_RASSEGNA = {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 2
+      "nuove": 5
     },
     {
       "id": "ilcaffe",
@@ -25,16 +25,28 @@ window.M5S_RASSEGNA = {
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 2
+      "nuove": 4
     },
     {
       "id": "frosinonetoday",
       "nome": "Frosinone Today",
       "esito": "ok",
-      "nuove": 0
+      "nuove": 1
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinacorriere.it/terracina-carabinieri-al-montessori-contro-il-cyberbullismo",
+      "titolo": "Terracina, carabinieri al Montessori contro il cyberbullismo",
+      "anteprima": "Una giornata di confronto e riflessione sulla responsabilità personale e il rispetto delle regole. Venerdì scorso, circa 150 studenti della scuola secondaria di primo grado dell’Istituto Comprensivo “Montessori” di Terracina, guidato dalla…",
+      "data": "2026-12-05",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "terracina"
+      ]
+    },
     {
       "url": "https://www.latinacorriere.it/terracina-al-via-i-lavori-per-la-prima-fase-del-dragaggio-del-porto",
       "titolo": "Terracina, al via i lavori per la prima fase del dragaggio del porto",
@@ -48,6 +60,42 @@ window.M5S_RASSEGNA = {
       ]
     },
     {
+      "url": "https://www.latinacorriere.it/sezze-fermato-in-auto-con-droga-e-coltello-arrestato",
+      "titolo": "Sezze, fermato in auto con droga e coltello: arrestato",
+      "anteprima": "A Sezze i carabinieri hanno arrestato in flagranza di reato un uomo del posto di 38 anni per detenzione ai fini di spaccio di sostanze stupefacenti e denunciato anche per porto di armi o oggetti atti ad offendere. L’operazione è nata durante un…",
+      "data": "2026-12-05",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "sezze"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/05/fondi-il-riconoscimento-per-dj-eryx-la-targa-per-lartista-internazionale",
+      "titolo": "Fondi, il riconoscimento per DJ Eryx: la targa per l’artista internazionale",
+      "anteprima": "Un riconoscimento al talento, alla determinazione e alla capacità di portare il nome di Fondi oltre i confini nazionali. Nel pomeriggio di giovedì il sindaco Vincenzo Carnevale ha ricevuto in Comune Erasmo Giuliano, in arte DJ Eryx, consegnandogli…",
+      "data": "2026-12-05",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/05/fondi-domani-il-candle-light-concert-tra-pianoforte-e-moda",
+      "titolo": "Fondi, domani il Candle Light Concert tra pianoforte e moda",
+      "anteprima": "Musica dal vivo, scenografie a lume di candela e moda sartoriale: è la formula di “Candle Light Concert – The Art of Listening”, in programma domani, domenica 6 dicembre, alle 18.30 all’Auditorium di San Domenico di Fondi, in Largo Luigi Fortunato…",
+      "data": "2026-12-05",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
       "url": "https://www.latinacorriere.it/due-agenti-contro-labbandono-rifiuti-a-fondi-il-nucleo-ambientale-della-polizia-locale",
       "titolo": "Due agenti contro l’abbandono rifiuti, a Fondi il nucleo ambientale della Polizia Locale",
       "anteprima": "Stretta contro incivili a Fondi. Entra infatti ufficialmente in azione un nuovo nucleo della Polizia Locale dedicato esclusivamente al contrasto degli illeciti ambientali e alla tutela del decoro urbano. Due agenti saranno impiegati in pianta…",
@@ -57,6 +105,44 @@ window.M5S_RASSEGNA = {
       "logo": "img/testate/latinacorriere.png",
       "comuni": [
         "fondi"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/attualita/disabilita-a-sermoneta-la-firma-del-protocollo-con-etikey.html",
+      "titolo": "Disabilità, a Sermoneta la firma del protocollo con Etikey",
+      "anteprima": "L’intesa prevede la realizzazione di percorsi di orientamento, formazione e accompagnamento al lavoro rivolti alle persone in condizioni di fragilità",
+      "data": "2026-12-05",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "sermoneta"
+      ]
+    },
+    {
+      "url": "https://www.frosinonetoday.it/attualita/ceccano-cialone-tour-gestira-scuolabus-2030.html",
+      "titolo": "Ceccano, Cialone Tour gestirà gli scuolabus fino al 2030: servizio da 1,5 milioni per 260 studenti",
+      "anteprima": "Conclusa la gara per il trasporto scolastico, affidato per quattro anni alla società aggiudicataria",
+      "data": "2026-12-05",
+      "testata": "frosinonetoday",
+      "testataNome": "Frosinone Today",
+      "logo": "img/testate/frosinonetoday.png",
+      "comuni": [
+        "ceccano"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/astral-rimodula-il-trasporto-pubblico-locale-novita-tra-cisterna-priverno-e-rocca-massima",
+      "titolo": "Astral rimodula il trasporto pubblico locale: novità tra Cisterna, Priverno e Rocca Massima",
+      "anteprima": "Novità in arrivo per i pendolari e gli utenti del Trasporto Pubblico Locale nell’area del Litorale Sud. A partire da lunedì 7 dicembre entreranno infatti in vigore le rimodulazioni agli orari e ai percorsi nell’ambito dell’Unità di Rete 10 (UdR…",
+      "data": "2026-12-05",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina",
+        "priverno",
+        "rocca-massima"
       ]
     },
     {
