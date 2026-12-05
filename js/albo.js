@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_albo.py. Elenco degli atti letti dagli albi pretori. */
 window.M5S_ALBO = {
-  "aggiornato": "2026-12-05T05:21:12+01:00",
+  "aggiornato": "2026-12-05T07:29:35+01:00",
   "comuni": {
     "cori": {
       "ok": true,
@@ -445,7 +445,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Il portale dell'albo segnala una manutenzione in corso",
       "fonte": "https://servizionline.comune.sonnino.latina.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201895",
-      "aggiornato": "2026-12-05T05:21:12+01:00",
+      "aggiornato": "2026-12-05T07:29:35+01:00",
       "atti": []
     },
     "roccagorga": {
@@ -651,7 +651,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059016/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059016",
-      "aggiornato": "2026-12-05T05:08:26+01:00",
+      "aggiornato": "2026-12-05T07:29:26+01:00",
       "atti": [
         {
           "titolo": "PROCEDURA APERTA PER L'AFFIDAMENTO IN CONCESSIONE DEL SERVIZIO DI ILLUMINAZIONE VOTIVA NEL CIMITERO COMUNALE PER LA DURATA DI NOVE ANNI - PERIODO 01/01/2027 - 31/12/2035 - CUP H74H26000220004 DETERMINAZIONE DI INDIZIONE E APPROVAZIONE ATTI DI GARA - Annul...",
@@ -709,7 +709,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059005",
-      "aggiornato": "2026-12-05T04:59:52+01:00",
+      "aggiornato": "2026-12-05T07:27:56+01:00",
       "atti": [
         {
           "titolo": "Lavori di manutenzione per l'adeguamento dell'impianto di ventilazione e sistemazione del bagno della Farmacia Comunale situata in via Aldo Moro n. 25 - determina a contrarre ai sensi dell'art. 17 del D.lgs n. 36/23, approvazione procedura e aggiudicazione lavori ai sensi del'art. 50 comma 1 lettera a). CIG BE0945A223.",
@@ -767,7 +767,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059028/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059028",
-      "aggiornato": "2026-12-05T04:59:52+01:00",
+      "aggiornato": "2026-12-05T07:27:56+01:00",
       "atti": [
         {
           "titolo": "Concorso pubblico, per esami, per la copertura di n. 3 posti a tempo pieno e indeterminato nel profilo professionale di Agente di Polizia Locale area degli Istruttori CCNL Funzioni Locali - Scorrimento della graduatoria",
@@ -909,7 +909,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile: il sito non ha risposto in tempo",
       "fonte": "https://www.halleyweb.com/c059019/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059019",
-      "aggiornato": "2026-12-05T05:01:19+01:00",
+      "aggiornato": "2026-12-05T07:29:26+01:00",
       "atti": [
         {
           "titolo": "L.R.n. 17/2004 determinazione contributo per il recupero ambientale Anno 2026 (estratto 2025) ditta Barbetti I.C. s.r.l. Cava di calcare ex Petrianni sita Comune di Priverno in Loc. San Giovanni - INTEGRAZIONE CONTRIBUTO AMBIENTALE - presa d'atto.",
@@ -1207,7 +1207,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.comunedisermoneta.it/c059027/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-05T05:08:47+01:00",
+      "aggiornato": "2026-12-05T07:29:26+01:00",
       "atti": [
         {
           "titolo": "AUTORIZZAZIONE ALL'USO DELL'AREA ALL'ESTERNO DELLA RECINZIONE DELLA PISTA DI ATLETICA - NEL CENTRO SPORTIVO \"LAMBERTO MILANI\" DI PROPRIETA' COMUNALE FINO AL 31-12-2027",
@@ -1321,7 +1321,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-05T05:08:47+01:00",
+      "aggiornato": "2026-12-05T07:29:26+01:00",
       "atti": [
         {
           "titolo": "Costituzione, per quanto di competenza comunale, del POLO PER L'INFANZIA 0-6 ANNI presso il plesso \"Maestra Raffaela Marchetti\" - Località Boschetto, mediante integrazione funzionale del Micronido comunale 0-3 anni e della Scuola dell'Infanzia 3-6 anni. Riorganizzazione funzionale degli spazi, dei servizi comuni e della refezione. ATTO D'INDIRIZZO",
