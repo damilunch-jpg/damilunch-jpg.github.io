@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-04T20:08:45+01:00",
+  "aggiornato": "2026-12-05T11:46:57+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -25,16 +25,40 @@ window.M5S_RASSEGNA = {
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 3
+      "nuove": 2
     },
     {
       "id": "frosinonetoday",
       "nome": "Frosinone Today",
       "esito": "ok",
-      "nuove": 1
+      "nuove": 0
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinacorriere.it/terracina-al-via-i-lavori-per-la-prima-fase-del-dragaggio-del-porto",
+      "titolo": "Terracina, al via i lavori per la prima fase del dragaggio del porto",
+      "anteprima": "Prende ufficialmente il via l’iter operativo per restituire piena funzionalità allo scalo marittimo di Terracina. Sono stati consegnati i lavori relativi alla prima fase del dragaggio del porto, con la ditta incaricata che ha già avviato le prime…",
+      "data": "2026-12-05",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "terracina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/due-agenti-contro-labbandono-rifiuti-a-fondi-il-nucleo-ambientale-della-polizia-locale",
+      "titolo": "Due agenti contro l’abbandono rifiuti, a Fondi il nucleo ambientale della Polizia Locale",
+      "anteprima": "Stretta contro incivili a Fondi. Entra infatti ufficialmente in azione un nuovo nucleo della Polizia Locale dedicato esclusivamente al contrasto degli illeciti ambientali e alla tutela del decoro urbano. Due agenti saranno impiegati in pianta…",
+      "data": "2026-12-05",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "fondi"
+      ]
+    },
     {
       "url": "https://www.latinacorriere.it/paura-a-fondi-frontale-tra-una-ferrari-e-il-pulmino-di-una-scuola-calcio",
       "titolo": "Paura a Fondi, frontale tra una Ferrari e il pulmino di una scuola calcio",
