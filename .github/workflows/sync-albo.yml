@@ -15,6 +15,9 @@ on:
     - cron: "0 3 * * *"    # 04:00 ora solare
     - cron: "0 11 * * *"   # 13:00 ora legale, solo email di riserva
     - cron: "0 12 * * *"   # 13:00 ora solare, solo email di riserva
+  push:
+    paths:
+      - .github/albo-invio-oggi
   workflow_dispatch:
     inputs:
       solo_zip:
@@ -125,7 +128,7 @@ jobs:
           MAIL_TO: ${{ secrets.MAIL_TO }}
           EMAIL_PROVA: "0"
           GH_TOKEN: ${{ github.token }}
-          GIRO: ${{ github.event.inputs.solo_invio == 'true' && 'fallback' || needs.leggi.outputs.giro }}
+          GIRO: ${{ github.event_name == 'push' && 'successivo' || (github.event.inputs.solo_invio == 'true' && 'fallback' || needs.leggi.outputs.giro) }}
           RELEASE_URL: ${{ steps.release.outputs.release_url }}
           ZIP_URL: ${{ steps.release.outputs.zip_url }}
         run: python3 scripts/invia_albo.py
