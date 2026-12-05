@@ -45,6 +45,26 @@ Per ogni criticità scrivi il comune, il numero e la data dell'atto, il punto ch
 """
 
 
+HALLEY_COMUNI = (
+    "Sezze",
+    "Sermoneta",
+    "Priverno",
+    "Norma",
+    "Cisterna di Latina",
+    "Rocca Massima",
+)
+
+
+def comuni_halley_senza_pdf(per_comune: dict) -> list[str]:
+    """Comuni Halley nello zip di cui non è stato scaricato nessun PDF."""
+    mancanti = []
+    for nome in HALLEY_COMUNI:
+        stato = per_comune.get(nome) or {}
+        if int(stato.get("atti") or 0) > 0 and int(stato.get("documenti") or 0) == 0:
+            mancanti.append(nome)
+    return mancanti
+
+
 def chiave(slug: str, item: dict) -> str:
     numero = re.sub(r"\s+", "", item.get("numero") or "").lower()
     data = item.get("data") or ""
@@ -335,17 +355,9 @@ def main() -> int:
         json.dumps({"giorno": oggi, "chiavi": sorted(chiavi)}, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
-    interessati = {
-        "Sezze",
-        "Cisterna di Latina",
-        "Priverno",
-        "Norma",
-        "Sermoneta",
-        "Rocca Massima",
-    }
-    attesi = sum(stato["atti"] for nome, stato in per_comune.items() if nome in interessati)
-    scaricati_halley = sum(stato["con_file"] for nome, stato in per_comune.items() if nome in interessati)
-    pubblica = not (attesi and scaricati_halley == 0)
+    mancanti = comuni_halley_senza_pdf(per_comune)
+    # Un atto o un documento bastano: Halley può non consegnare nulla e lo zip si pubblica lo stesso.
+    pubblica = len(righe) > 0 or documenti > 0
     riepilogo.write_text(json.dumps({
         "zip": str(zip_path.relative_to(ROOT)),
         "tag": f"albo-{oggi}",
@@ -355,10 +367,13 @@ def main() -> int:
         "senza_file": senza_file,
         "in_coda": len(da_riprovare),
         "comuni": per_comune,
+        "halley_mancanti": mancanti,
         "pubblica": pubblica,
     }, indent=2) + "\n", encoding="utf-8")
+    if mancanti:
+        print("PDF Halley non scaricati: " + ", ".join(mancanti), flush=True)
     if not pubblica:
-        print("Zip locale pronto ma non da pubblicare: Halley non ha consegnato nessun documento", flush=True)
+        print("Nessun atto nuovo da pubblicare", flush=True)
     print(f"ZIP {zip_name} | atti={len(righe)} | documenti={documenti} | byte={zip_path.stat().st_size}", flush=True)
     for nome, stato in per_comune.items():
         print(

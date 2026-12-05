@@ -115,7 +115,9 @@ def main() -> int:
                 info = json.loads(riepilogo_path.read_text(encoding="utf-8"))
             except json.JSONDecodeError:
                 info = {}
-        ha_zip_nuovo = bool(info.get("zip")) and info.get("pubblica") is not False
+        ha_zip_nuovo = bool(info.get("zip")) and (
+            int(info.get("atti") or 0) > 0 or int(info.get("documenti") or 0) > 0
+        )
         tag = (info.get("tag") if ha_zip_nuovo else "") or tag_di_oggi()
         note = corpo_release(tag)
         scelta = decidi_invio(giro, ha_zip_nuovo, note)
@@ -143,6 +145,9 @@ def main() -> int:
                 f"Documenti scaricati: {info.get('documenti', 0)}\n"
                 f"Atti senza file (documento non pubblico senza login): {info.get('senza_file', 0)}\n"
             )
+            mancanti = [nome for nome in (info.get("halley_mancanti") or []) if isinstance(nome, str) and nome.strip()]
+            if mancanti:
+                testo += "PDF non scaricati perché Halley non ha risposto: " + ", ".join(mancanti) + ".\n"
         else:
             pulite = (note or "").replace(MARCATORE, "").strip()
             testo = (

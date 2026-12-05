@@ -12,6 +12,36 @@ from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 ROME = ZoneInfo("Europe/Rome")
+MARCATORE = "<!-- albo-email-inviata -->"
+
+
+def riga_mancanti(info: dict) -> str:
+    nomi = [nome.strip() for nome in (info.get("halley_mancanti") or []) if isinstance(nome, str) and nome.strip()]
+    if not nomi:
+        return ""
+    return " PDF non scaricati perché Halley non ha risposto: " + ", ".join(nomi) + "."
+
+
+def testo_release(info: dict, precedenti: str = "") -> str:
+    notes = (
+        f"Atti nuovi: {info.get('atti', 0)}. "
+        f"Documenti scaricati: {info.get('documenti', 0)}. "
+        f"Atti senza file perché il documento non è pubblico senza login: {info.get('senza_file', 0)}."
+        + riga_mancanti(info)
+    )
+    if MARCATORE in (precedenti or ""):
+        notes = notes.rstrip() + "\n\n" + MARCATORE + "\n"
+    return notes
+
+
+def corpo_esistente(tag: str) -> str:
+    visto = gh("release", "view", tag, "--json", "body", check=False)
+    if visto.returncode != 0:
+        return ""
+    try:
+        return json.loads(visto.stdout or "{}").get("body") or ""
+    except json.JSONDecodeError:
+        return ""
 
 
 def output(name: str, value: str) -> None:
@@ -39,7 +69,9 @@ def main() -> int:
         print("Nessun riepilogo")
         return 0
     info = json.loads(riepilogo_path.read_text(encoding="utf-8"))
-    if not info.get("zip") or info.get("pubblica") is False:
+    atti = int(info.get("atti") or 0)
+    documenti = int(info.get("documenti") or 0)
+    if not info.get("zip") or (atti <= 0 and documenti <= 0):
         output("release_url", "")
         output("zip_url", "")
         print("Nessuno zip da pubblicare")
@@ -47,19 +79,19 @@ def main() -> int:
     tag = info["tag"]
     zip_path = ROOT / info["zip"]
     repo = os.environ.get("GITHUB_REPOSITORY") or ""
-    notes = (
-        f"Atti nuovi: {info.get('atti', 0)}. "
-        f"Documenti scaricati: {info.get('documenti', 0)}. "
-        f"Atti senza file perché il documento non è pubblico senza login: {info.get('senza_file', 0)}."
-    )
     titolo = f"Albo pretorio {tag.removeprefix('albo-')}"
     esiste = gh("release", "view", tag, check=False)
+    notes = testo_release(info, corpo_esistente(tag) if esiste.returncode == 0 else "")
     if esiste.returncode == 0:
         creato = gh("release", "upload", tag, str(zip_path), "--clobber", check=False)
         if creato.returncode != 0:
             print((creato.stderr or creato.stdout).strip())
             gh("release", "delete", tag, "--yes", "--cleanup-tag", check=False)
             creato = gh("release", "create", tag, str(zip_path), "--title", titolo, "--notes", notes, check=False)
+        else:
+            aggiornate = gh("release", "edit", tag, "--notes", notes, check=False)
+            if aggiornate.returncode != 0:
+                print((aggiornate.stderr or aggiornate.stdout).strip())
     else:
         creato = gh("release", "create", tag, str(zip_path), "--title", titolo, "--notes", notes, check=False)
     if creato.returncode != 0:
