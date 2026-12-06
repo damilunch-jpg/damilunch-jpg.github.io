@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-06T02:43:44+01:00",
+  "aggiornato": "2026-12-06T11:27:27+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -13,7 +13,7 @@ window.M5S_RASSEGNA = {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 5
+      "nuove": 3
     },
     {
       "id": "ilcaffe",
@@ -31,10 +31,34 @@ window.M5S_RASSEGNA = {
       "id": "frosinonetoday",
       "nome": "Frosinone Today",
       "esito": "ok",
-      "nuove": 1
+      "nuove": 2
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinacorriere.it/latina-la-benacquista-cerca-il-terzo-successo-consecutivo",
+      "titolo": "Latina, la Benacquista cerca il terzo successo consecutivo",
+      "anteprima": "La Benacquista Assicurazioni Latina Basket torna in campo davanti al proprio pubblico per affrontare la Sendero Mens Sana Siena. Appuntamento oggi, alle ore 18, al Palasport di Cisterna di Latina, per la dodicesima giornata del campionato di Serie…",
+      "data": "2026-12-06",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.frosinonetoday.it/cronaca/incidente-stradale/incidente-mortale-ferrari-alfa-romeo-frosinone-mare-muore-alessandro-colasanti.html",
+      "titolo": "Incidente mortale tra Ferrari e Alfa Romeo sulla Frosinone-Mare: la vittima è il frusinate Alessandro Colasanti",
+      "anteprima": "La vittima era originaria di Frosinone e viaggiava su una Ferrari 348 scontratasi frontalmente con un'Alfa Romeo Spider. Il passeggero, un 38enne residente a Terracina, è stato trasferito in eliambulanza a Roma in gravi condizioni",
+      "data": "2026-12-06",
+      "testata": "frosinonetoday",
+      "testataNome": "Frosinone Today",
+      "logo": "img/testate/frosinonetoday.png",
+      "comuni": [
+        "terracina"
+      ]
+    },
     {
       "url": "https://www.latinacorriere.it/terracina-carabinieri-al-montessori-contro-il-cyberbullismo",
       "titolo": "Terracina, carabinieri al Montessori contro il cyberbullismo",
