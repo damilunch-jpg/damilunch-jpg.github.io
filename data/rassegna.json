@@ -1,12 +1,12 @@
 {
-  "aggiornato": "2026-12-05T20:17:49+01:00",
+  "aggiornato": "2026-12-06T02:43:44+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 1
+      "nuove": 2
     },
     {
       "id": "latinacorriere",
@@ -68,6 +68,18 @@
       "logo": "img/testate/latinacorriere.png",
       "comuni": [
         "sezze"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/incidente-stradale/frosinone-mare-morto-ferrari.html",
+      "titolo": "Incidente sulla Frosinone Mare, morto un uomo alla guida di una Ferrari",
+      "anteprima": "Scontro tra due auto nel territorio di Sonnino: c'è una vittima",
+      "data": "2026-12-05",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "sonnino"
       ]
     },
     {
