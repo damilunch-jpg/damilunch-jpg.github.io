@@ -1,18 +1,18 @@
 {
-  "aggiornato": "2026-12-06T11:27:27+01:00",
+  "aggiornato": "2026-12-06T20:18:47+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 2
+      "nuove": 5
     },
     {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 3
+      "nuove": 2
     },
     {
       "id": "ilcaffe",
@@ -30,10 +30,35 @@
       "id": "frosinonetoday",
       "nome": "Frosinone Today",
       "esito": "ok",
-      "nuove": 2
+      "nuove": 3
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinatoday.it/attualita/nuovi-orari-tpl-priverno-cisterna.html",
+      "titolo": "Tpl, nuovi orari e percorsi modificati a Priverno e Cisterna",
+      "anteprima": "A comunicarlo è Astral Spa, che ha annunciato gli aggiornamenti con l’obiettivo di migliorare l’organizzazione dei collegamenti e rispondere in maniera più efficace alle esigenze di mobilità dei cittadini",
+      "data": "2026-12-06",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina",
+        "priverno"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/eventi/natale-2026-cisterna.html",
+      "titolo": "Natale Cisternese: un mese di eventi tra concerti, spettacoli, arte e tradizioni",
+      "anteprima": "Anche Cisterna si prepara a vivere le festività con un ricco calendario di appuntamenti che dall�…",
+      "data": "2026-12-06",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
     {
       "url": "https://www.latinacorriere.it/latina-la-benacquista-cerca-il-terzo-successo-consecutivo",
       "titolo": "Latina, la Benacquista cerca il terzo successo consecutivo",
@@ -56,6 +81,42 @@
       "logo": "img/testate/frosinonetoday.png",
       "comuni": [
         "terracina"
+      ]
+    },
+    {
+      "url": "https://www.frosinonetoday.it/cronaca/incidente-stradale/incidente-mortale-frosinone-mare-citta-piange-alessandro-colasanti-prega-amico.html",
+      "titolo": "Incidente mortale sulla Frosinone-Mare, il capoluogo ciociaro piange Alessandro Colasanti e prega per l’amico",
+      "anteprima": "Il 35enne Alessandro Colasanti, residente a Frosinone, ha perso la vita nello scontro tra una Ferrari e un’Alfa Romeo Spider avvenuto a Sonnino. L’amico di 38 anni è ricoverato in prognosi riservata al San Camillo di Roma",
+      "data": "2026-12-06",
+      "testata": "frosinonetoday",
+      "testataNome": "Frosinone Today",
+      "logo": "img/testate/frosinonetoday.png",
+      "comuni": [
+        "sonnino"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/fondi-nasce-il-nucleo-della-polizia-locale-contro-i-reati-ambientali",
+      "titolo": "Fondi, nasce il nucleo della Polizia locale contro i reati ambientali",
+      "anteprima": "Due agenti della Polizia locale di Fondi saranno impiegati stabilmente nel contrasto ai reati ambientali. È questo il nuovo assetto operativo deciso dall’Amministrazione comunale per rafforzare i controlli sul territorio e intervenire contro…",
+      "data": "2026-12-06",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/eventi/favole-di-natale-2026-sermoneta.html",
+      "titolo": "Favole di Natale: a Sermoneta la magia delle feste tra presepi, arte e tradizioni",
+      "anteprima": "Il suggestivo borgo medievale di Sermoneta si veste a festa e si prepara a vivere il Natale con…",
+      "data": "2026-12-06",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "sermoneta"
       ]
     },
     {
