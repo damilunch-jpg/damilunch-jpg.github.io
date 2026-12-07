@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-07T02:53:40+01:00",
+  "aggiornato": "2026-12-07T12:37:42+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -13,13 +13,13 @@ window.M5S_RASSEGNA = {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 2
+      "nuove": 3
     },
     {
       "id": "ilcaffe",
       "nome": "Il Caffè",
       "esito": "ok",
-      "nuove": 0
+      "nuove": 1
     },
     {
       "id": "h24notizie",
@@ -35,6 +35,66 @@ window.M5S_RASSEGNA = {
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinacorriere.it/terracina-raccolti-80-sacchi-di-rifiuti-lungo-il-fiume-ufente",
+      "titolo": "Terracina, raccolti 80 sacchi di rifiuti lungo il fiume Ufente",
+      "anteprima": "Una giornata ecologica lungo le sponde del fiume Ufente, nel territorio di Terracina, ha permesso di rimuovere dall’ambiente circa 80 sacchi di rifiuti, per un totale di svariati quintali di materiale abbandonato. Protagoniste dell’intervento…",
+      "data": "2026-12-07",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "terracina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/terracina-evasione-da-12-milioni-scoperte-4-aziende-fantasma",
+      "titolo": "Terracina, evasione da 1,2 milioni: scoperte 4 aziende “fantasma”",
+      "anteprima": "I militari della compagnia della guardia di finanza di Terracina, coordinati dal comando provinciale di Latina, hanno scoperto quattro società totalmente sconosciute al Fisco, operanti nei settori dell’edilizia e del commercio di arredamenti e…",
+      "data": "2026-12-07",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "terracina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/sezze-svela-il-suo-pomarancio-disegni-inediti-allauditorium",
+      "titolo": "Sezze svela il suo Pomarancio: disegni inediti all’Auditorium",
+      "anteprima": "Un importante appuntamento dedicato alla riscoperta del patrimonio storico, artistico e culturale della città. Sabato 12 dicembre, alle ore 17:00, l’Auditorium di San Michele Arcangelo ospiterà un incontro promosso dal Comune di Sezze per…",
+      "data": "2026-12-07",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "sezze"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/alessandro-colasanti-morto-sonnino-cordoglio.html",
+      "titolo": "Cordoglio per la morte di Alessandro Colasanti, grave l'amico che era alla guida della Ferrari",
+      "anteprima": "Chi era la vittima dell'incidente avvenuto sabato sera sulla Frosinone- Mare. All'altezza di Sonnino lo schianto con un'altra auto",
+      "data": "2026-12-07",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "sonnino"
+      ]
+    },
+    {
+      "url": "https://ilcaffe.tv/articolo/268622/4-societa-di-edilizia-e-arredamenti-fatturavano-12-milioni-di-euro-ma-erano-evasori-totali",
+      "titolo": "4 società di edilizia e arredamenti fatturavano 1,2 milioni di euro ma erano evasori totali",
+      "anteprima": "Quattro società di Terracina, riconducibili a una coppia di imprenditori e attive nei settori dell’edilizia e della vendita di arredamenti e articoli per la casa, avrebbero nascosto al Fisco ricavi per oltre 1 milione e 200mila euro nel periodo…",
+      "data": "2026-12-07",
+      "testata": "ilcaffe",
+      "testataNome": "Il Caffè",
+      "logo": "img/testate/ilcaffe.png",
+      "comuni": [
+        "terracina"
+      ]
+    },
     {
       "url": "https://www.latinatoday.it/attualita/nuovi-orari-tpl-priverno-cisterna.html",
       "titolo": "Tpl, nuovi orari e percorsi modificati a Priverno e Cisterna",
