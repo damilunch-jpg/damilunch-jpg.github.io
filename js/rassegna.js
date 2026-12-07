@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-06T20:18:47+01:00",
+  "aggiornato": "2026-12-07T02:53:40+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -64,6 +64,18 @@ window.M5S_RASSEGNA = {
       "url": "https://www.latinacorriere.it/latina-la-benacquista-cerca-il-terzo-successo-consecutivo",
       "titolo": "Latina, la Benacquista cerca il terzo successo consecutivo",
       "anteprima": "La Benacquista Assicurazioni Latina Basket torna in campo davanti al proprio pubblico per affrontare la Sendero Mens Sana Siena. Appuntamento oggi, alle ore 18, al Palasport di Cisterna di Latina, per la dodicesima giornata del campionato di Serie…",
+      "data": "2026-12-06",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/latina-basket-altra-prova-corale-siena-battuta-98-81",
+      "titolo": "Latina Basket, altra prova corale: Siena battuta 98-81",
+      "anteprima": "Quattro uomini in doppia cifra, parziali in crescita e controllo del match. La Benacquista Assicurazioni Latina Basket batte la Sendero Mens Sana Siena 98-81 davanti al proprio pubblico e continua la sua marcia in Serie B Nazionale. Al Palasport di…",
       "data": "2026-12-06",
       "testata": "latinacorriere",
       "testataNome": "Latina Corriere",
