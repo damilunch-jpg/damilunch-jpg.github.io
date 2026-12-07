@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_albo.py. Elenco degli atti letti dagli albi pretori. */
 window.M5S_ALBO = {
-  "aggiornato": "2026-12-07T11:09:13+01:00",
+  "aggiornato": "2026-12-07T14:00:38+01:00",
   "comuni": {
     "cori": {
       "ok": true,
@@ -445,7 +445,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Il portale dell'albo segnala una manutenzione in corso",
       "fonte": "https://servizionline.comune.sonnino.latina.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201895",
-      "aggiornato": "2026-12-07T11:09:13+01:00",
+      "aggiornato": "2026-12-07T14:00:38+01:00",
       "atti": []
     },
     "roccagorga": {
@@ -640,11 +640,11 @@ window.M5S_ALBO = {
       ]
     },
     "norma": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://www.halleyweb.com/c059016/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059016",
-      "aggiornato": "2026-12-07T11:09:00+01:00",
+      "aggiornato": "2026-12-07T13:59:00+01:00",
       "atti": [
         {
           "titolo": "PROCEDURA APERTA PER L'AFFIDAMENTO IN CONCESSIONE DEL SERVIZIO DI ILLUMINAZIONE VOTIVA NEL CIMITERO COMUNALE PER LA DURATA DI NOVE ANNI - PERIODO 01/01/2027 - 31/12/2035 - CUP H74H26000220004 DETERMINAZIONE DI INDIZIONE E APPROVAZIONE ATTI DI GARA - Annul...",
@@ -675,18 +675,18 @@ window.M5S_ALBO = {
           "url": "https://www.halleyweb.com/c059016/mc/mc_p_dettaglio.php?id_pubbl=4868"
         },
         {
-          "titolo": "PROROGA AFFIDAMENTO INCARICO PROFESSIONALE QUALE ATTIVITÀ DI SUPPORTO TECNICO AL RUP ai sensi dell'art. 50, comma 1, lett. b), del Codice dei contratti pubblici di cui al Decreto Legislativo n. 36/2023; codice CIG BDF90127AA",
-          "data": "2026-11-27",
+          "titolo": "Fornitura materiale vario - Impegno di spesa e contestuale liquidazione fattura numero documento 2/3 del 01/12/2023 alla ditta FERRAMENTA ONORATI GIANLUCA - codice creditore 2595 - Importo complessivo euro 3.865,79 C.I.G. : BE0B5EE7C6",
+          "data": "2023-12-01",
           "tipo": "",
           "numero": "",
-          "url": "https://www.halleyweb.com/c059016/mc/mc_p_dettaglio.php?id_pubbl=4865"
+          "url": "https://www.halleyweb.com/c059016/mc/mc_p_dettaglio.php?id_pubbl=4874"
         },
         {
-          "titolo": "Servizio di igiene urbana - di liquidare la fattura Ditta Fatone srl - mese di Ottobre anno 2026, fattura n° 758, per un totale complessivo di euro 143,88. CIG: Z773D88FD7.",
-          "data": "2026-11-20",
+          "titolo": "Fornitura box doccia angolare regolabile - Impegno di spesa e contestuale liquidazione fattura numero documento 2/4 del 01/12/2023 alla ditta FERRAMENTA ONORATI GIANLUCA - codice creditore 2595 - Importo complessivo euro 2.818,20 - C.I.G. : BE0B4BECE6",
+          "data": "2023-12-01",
           "tipo": "",
           "numero": "",
-          "url": "https://www.halleyweb.com/c059016/mc/mc_p_dettaglio.php?id_pubbl=4866"
+          "url": "https://www.halleyweb.com/c059016/mc/mc_p_dettaglio.php?id_pubbl=4875"
         },
         {
           "titolo": "Trasmissione Nulla Osta Fasc. 13044 per la relativa pubblicazione",
@@ -698,11 +698,11 @@ window.M5S_ALBO = {
       ]
     },
     "cisterna-di-latina": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059005",
-      "aggiornato": "2026-12-07T11:07:33+01:00",
+      "aggiornato": "2026-12-07T13:50:14+01:00",
       "atti": [
         {
           "titolo": "REGOLAMENTAZIONE PROVVISORIA DELLA CIRCOLAZIONE VEICOLARE IN CORSO DELLA REPUBBLICA, TRA IL CIVICO 202 ED IL CIVICO 206 PER IL 10 DICEMBRE 2026 DALLE ORE 07:00 ALLE ORE 19:00.",
@@ -717,6 +717,13 @@ window.M5S_ALBO = {
           "tipo": "",
           "numero": "",
           "url": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=49025"
+        },
+        {
+          "titolo": "Programma Regionale FESR Lazio 2021-2027 - Obiettivi specifici 2.1. e 2.2. - Azioni 2.1.1 e 2.2.1. Intervento A0850B0020. Efficientamento energetico scuola di \"Borgo Flora\" - CUP C54D25008080002. Autorizzazione al subappalto ai sensi dell'art. 119 del d.lghs n. 36/23.",
+          "data": "2026-12-04",
+          "tipo": "",
+          "numero": "",
+          "url": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=49031"
         },
         {
           "titolo": "PALESTRE SCOLASTICHE COMUNALI - DETERMINAZIONE DELLA TARIFFA D'UTILIZZO 2027.",
@@ -745,23 +752,23 @@ window.M5S_ALBO = {
           "tipo": "",
           "numero": "",
           "url": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=49026"
-        },
-        {
-          "titolo": "Accertamento degli introiti derivanti dalle Sanzioni Amministrative per Violazione al Codice della Strada ex art. 142 C.d.S. dal 01/01/2026 al 10/11/2026 capitolo di entrata 190 art.6.",
-          "data": "2026-01-01",
-          "tipo": "",
-          "numero": "",
-          "url": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=49024"
         }
       ]
     },
     "sezze": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://www.halleyweb.com/c059028/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059028",
-      "aggiornato": "2026-12-07T11:07:33+01:00",
+      "aggiornato": "2026-12-07T13:49:43+01:00",
       "atti": [
+        {
+          "titolo": "Servizi di accertamento liquidazione e riscossione delle entrate tributarie. Atti di accertamento e solleciti di pagamento. Sostituzione firma autografa con la firma e stampa del Funzionario Responsabile.",
+          "data": "2026-12-07",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27083"
+        },
         {
           "titolo": "S.P. n. 17 \"Ninfina I\" - Tratto interno al centro abitato del Comune di Sezze. Ordinanza contingibile e urgente per la tutela della pubblica incolumità, la messa in sicurezza idraulica degli accessi privati, l'eliminazione delle cause di sversamento di fango, detriti e materiale terroso e lapideo sulla sede stradale e il ripristino delle condizioni di sicurezza della circolazione.",
           "data": "2026-12-04",
@@ -868,13 +875,6 @@ window.M5S_ALBO = {
           "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27071"
         },
         {
-          "titolo": "POSTA CERTIFICATA: RI RD 1775/33: - CAR WASH PIAVE SRL - TULLIO BERNOLADERIVAZIONE ACQUA DA CORPO IDRICO SOTTERRANEO - RICHIESTA PUBBLICAZIONE ALBO PRETORIO COMUNALE - (Prot.N. GE 2026/0062336)",
-          "data": "2026-11-27",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27063"
-        },
-        {
           "titolo": "Decreto ingiuntivo GDP di Latina n. 1994/2026 - RG n. 877/2026 (riconoscimento del debito fuori bilancio delibera di C.C. n. 38 del 19/11/2026) - impegno di spesa",
           "data": "2026-11-19",
           "tipo": "",
@@ -898,12 +898,26 @@ window.M5S_ALBO = {
       ]
     },
     "priverno": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile: il sito non ha risposto in tempo",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://www.halleyweb.com/c059019/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059019",
-      "aggiornato": "2026-12-07T11:09:00+01:00",
+      "aggiornato": "2026-12-07T13:58:25+01:00",
       "atti": [
+        {
+          "titolo": "Regolamentazione provvisoria della circolazione veicolare in Via Consolare, nel tratto compreso dall'intersezione con Via Zaccaleoni e l'intersezione con Via Gaetano Ferraioli, dal 9 al 27 Dicembre 2026.",
+          "data": "2026-12-07",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=31640"
+        },
+        {
+          "titolo": "SERVIZIO DI RACCOLTA, TRASPORTO E CONFERIMENTO DEI RIFIUTI URBANI E ASSIMILATI, DIFFERENZIATA \"PORTA A PORTA\", SERVIZIO DI SPAZZAMENTO STRADALE E ALTRI SERVIZI ACCESSORI NEL COMUNE DI PRIVERNO. IMPEGNO DI SPESA ART. 45 D.Lgs 36/2026",
+          "data": "2026-12-04",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=31638"
+        },
         {
           "titolo": "L.R.n. 17/2004 determinazione contributo per il recupero ambientale Anno 2026 (estratto 2025) ditta Barbetti I.C. s.r.l. Cava di calcare ex Petrianni sita Comune di Priverno in Loc. San Giovanni - INTEGRAZIONE CONTRIBUTO AMBIENTALE - presa d'atto.",
           "data": "2026-12-04",
@@ -917,6 +931,13 @@ window.M5S_ALBO = {
           "tipo": "",
           "numero": "",
           "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=31637"
+        },
+        {
+          "titolo": "GESTIONE DEI SERVIZI CIMITERIALI NEL COMUNE DI PRIVERNO CIG: B11CD458C1 incentivi",
+          "data": "2026-12-04",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=31639"
         },
         {
           "titolo": "DECISIONE A CONTRARRE EX ART. 17, COMMA 1, DEL D.LGS. N. 36/2023 ED INDIZIONE GARA A MEZZO PROCEDURA APERTA AI SENSI DELL'ART. 71 DEL D.LGS. N. 36/2023. APPROVAZIONE DELLA DOCUMENTAZIONE DI PROGETTO, DEL BANDO, DEL DISCIPLINARE DI GARA, DELLO SCHEMA DI CONTRATTO E DELLA MODULISTICA PER L'APPALTO DEL SERVIZIO PER IL CONTROLLO ELETTRONICO DELLA VELOCITÀ E DELLE INFRAZIONI AL C.D.S. E PER LA GESTIONE SUSSIDIARIA DEI PROCEDIMENTI SANZIONATORI PREVISTI DAL CODICE DELLA STRADA COMPRENSIVA DELL'ATTIVIT",
@@ -945,27 +966,6 @@ window.M5S_ALBO = {
           "tipo": "",
           "numero": "",
           "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=31632"
-        },
-        {
-          "titolo": "Servizio relativo al controllo delle aree di sosta a pagamento su suolo comunale, senza custodia, mediante parcometri. Affidamento servizio di ritiro moneta metallica a favore della COIN SERVICE S.p.A. con sede in via Volontari della Libertà, n.33 Z.I. Terrafino 50053 Empoli (FI) - Liquidazione fatture - CIG: B4C55AF05C.",
-          "data": "2026-11-17",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=31629"
-        },
-        {
-          "titolo": "SERVIZIO DI PRIMO SOCCORSO, PRONTO SOCCORSO, ASSISTENZA SANITARIA, RICOVERO, MANTENIMENTO DEI CANI RANDAGI RINVENUTI NEL COMUNE DI PRIVERNO (LT) NONCHE SERVIZIO DI STERILIZZAZIONE E DEGENZA DEI GATTI. Liquidazione fatture mesi di Ottobre 2026. Ditta VETERINARIA PACIFICO S.r.l. - CIG: B1F5B9861B.",
-          "data": "2026-11-17",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=31630"
-        },
-        {
-          "titolo": "Contratto per il servizio di noleggio, installazione, manutenzione ordinaria e straordinaria di dispositivi omologati per il servizio di controllo elettronico della velocità, fornitura del software di gestione del C.d.s., servizi sussidiari e successivi all'accertamento di infrazioni al C.d.s. ivi inclusa l'attività di riscossione coattiva. ICA S.r.l. - Liquidazione fattura - CIG: 8760241B8E.",
-          "data": "2026-10-26",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=31628"
         },
         {
           "titolo": "Contratto per il servizio per il controllo elettronico della velocità, ed infrazioni al C.d.S. e per la gestione sussidiaria dei procedimenti sanzionatori previsti dal C.d.S. comprensiva dell'attività di riscossione coattiva e la gestione del contenzioso, nonché la fornitura mediante noleggio a canone fisso dei dispositivi elettronici per il rilevamento delle violazione ai limiti massimi della velocità in modalità media e puntuale approvati dal Ministero delle Infrastrutture in ossequio alle dis",
@@ -1196,11 +1196,11 @@ window.M5S_ALBO = {
       ]
     },
     "sermoneta": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://www.comunedisermoneta.it/c059027/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-07T11:09:00+01:00",
+      "aggiornato": "2026-12-07T14:00:00+01:00",
       "atti": [
         {
           "titolo": "Indagine di mercato preliminare finalizzata all'affidamento diretto ai sensi dell'art. 50 c. 1 lett. b) del D. Lg n. 36/2023 per il \"Servizio di monitoraggio, razionalizzazione e contabilizzazione dei costi e dei consumi relativi alle forniture di energia elettrica, acqua e gas del Comune di Sermoneta per il triennio 2027-2029. Approvazione dell'avviso pubblico e istanza di partecipazione",
@@ -1310,11 +1310,11 @@ window.M5S_ALBO = {
       ]
     },
     "rocca-massima": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-07T11:09:00+01:00",
+      "aggiornato": "2026-12-07T14:00:30+01:00",
       "atti": [
         {
           "titolo": "Lavori di realizzazione di micronido comunale al piano terra di immobile già destinato a scuola dell'infanzia - \"Scuola statale dell'infanzia Maestra Raffaela Marchetti - Boschetto - Linea d'intervento B\" - CUP C42B25000050002 - CIG BB0F9DB4C4. Approvazione della contabilità relativa al SAL n. 2 e determinazioni conseguenti in ordine al Certificato di pagamento n. 2.",
