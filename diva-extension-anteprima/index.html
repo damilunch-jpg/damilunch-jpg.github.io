@@ -268,7 +268,7 @@ function initSlideshow(root,opts){
     // precarica la slide successiva
     const next=slides[(index+1)%slides.length];
     const nv=next.querySelector('video');if(nv&&!nv.poster&&nv.dataset.poster)nv.poster=nv.dataset.poster;
-    next.querySelectorAll('img[loading="lazy"]').forEach(im=>{im.loading='eager'});
+    setSlidePoster(slides[index]);setSlidePoster(next);
     syncVideos();
   }
   function stop(){if(timer){clearTimeout(timer);timer=null}}
