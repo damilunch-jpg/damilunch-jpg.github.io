@@ -1,0 +1,132 @@
+/* ==========================================================================
+   NEGOZIO — Diva Extension (blocco separato: pagina negozio.html, anteprima in
+   homepage e pop-up). Non tocca galleria né fascia slideshow.
+   Palette: ardesia #425058, oro #CF923B, crema #FAEAC2
+   ========================================================================== */
+:root{--dv-slate:#425058;--dv-slate-dark:#2f3a40;--dv-gold:#CF923B;--dv-cream:#FAEAC2;--dv-paper:#faf8f5}
+
+/* --- Menu: link Negozio (visibile anche su telefono) --- */
+.nav a.nav-shop[aria-current="page"]{color:var(--dv-gold);text-decoration:underline;text-underline-offset:6px}
+@media(max-width:750px){
+  .nav{gap:18px}
+  .nav a.nav-shop{display:inline-block;font-weight:500}
+}
+
+/* --- Scheda prodotto (condivisa) --- */
+.dv-prod{background:var(--dv-paper);display:flex;flex-direction:column;border:1px solid #e6ddd4;transition:box-shadow .3s,transform .3s}
+.dv-prod:hover{box-shadow:0 18px 40px rgba(47,58,64,.12);transform:translateY(-3px)}
+.dv-prod-media{position:relative;aspect-ratio:4/5;background:#f6f4f1;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.dv-prod-media img{display:block;width:100%;height:100%;object-fit:cover}
+.dv-prod-media img.is-placeholder{object-fit:contain;padding:0}
+.dv-prod-badge{position:absolute;top:12px;left:12px;background:rgba(66,80,88,.88);color:var(--dv-cream);font-size:10px;letter-spacing:.14em;text-transform:uppercase;padding:6px 9px}
+.dv-prod-badge.is-featured{background:var(--dv-gold);color:#26383f}
+.dv-prod-body{padding:24px 24px 26px;display:flex;flex-direction:column;flex:1}
+.dv-prod-cat{font-size:10px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:#96716c}
+.dv-prod-name{font-family:'Playfair Display',serif;font-weight:400;font-size:25px;line-height:1.15;margin:10px 0 8px;color:var(--ink)}
+.dv-prod-desc{font-size:13px;line-height:1.7;color:#786f69;margin:0 0 18px}
+.dv-prod-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:18px}
+.dv-prod-price{font-family:'Playfair Display',serif;font-size:22px;color:var(--dv-slate);letter-spacing:.02em;white-space:nowrap}
+.dv-prod-btn{background:var(--dv-slate);color:var(--dv-cream);padding:13px 18px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;transition:background .25s}
+.dv-prod-btn:hover{background:var(--dv-slate-dark)}
+.dv-prod-btn svg{width:15px;height:15px;fill:currentColor;flex:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--dv-gold);outline-offset:3px}
+
+/* ======================= PAGINA NEGOZIO ======================= */
+.shop-hero{background:#faf8f4;padding:95px 9% 70px;display:grid;grid-template-columns:1.25fr .75fr;gap:8%;align-items:end;border-bottom:1px solid var(--line)}
+.shop-hero h1{font-family:'Playfair Display',serif;font-weight:400;line-height:1.08;font-size:clamp(44px,5.2vw,76px);margin:22px 0 24px}
+.shop-hero h1 em{font-style:italic;color:#a47b74}
+.shop-hero p{line-height:1.85;color:#726963;font-size:15px;max-width:520px;margin:0}
+.shop-hero-note{border-left:1px solid #ba9790;padding:6px 0 6px 28px;font-size:14px;line-height:1.8;color:#726963}
+.shop-hero-note strong{display:block;font-family:'Playfair Display',serif;font-weight:400;font-style:italic;font-size:22px;color:#92706b;margin-bottom:6px}
+.shop-hero-note a{text-decoration:underline;text-underline-offset:4px}
+
+.shop{padding:60px 9% 110px}
+.shop-toolbar{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.shop-filters{display:flex;flex-wrap:wrap;gap:10px}
+.shop-chip{font-family:inherit;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:12px 18px;border:1px solid #cfc4ba;background:transparent;color:var(--dv-slate);cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.shop-chip:hover{border-color:var(--dv-slate)}
+.shop-chip[aria-pressed="true"]{background:var(--dv-slate);border-color:var(--dv-slate);color:var(--dv-cream)}
+.shop-count{font-size:12px;letter-spacing:.08em;color:#8a7f78;text-transform:uppercase}
+.shop-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.shop-empty{grid-column:1/-1;padding:50px 24px;border:1px dashed #cfc4ba;text-align:center;color:#726963;font-size:14px}
+.shop-status{font-size:13px;color:#8a7f78;margin:0 0 20px}
+
+.shop-info{background:#efe8e2;padding:80px 9%;display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.shop-info article{background:#faf8f5;padding:34px 32px}
+.shop-info h3{font-family:'Playfair Display',serif;font-weight:400;font-size:25px;margin:16px 0 10px}
+.shop-info p{font-size:13px;line-height:1.75;color:#786f69;margin:0}
+.shop-info .number{color:var(--dv-gold)}
+
+@media(max-width:1100px){.shop-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:860px){.shop-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.shop-hero{grid-template-columns:1fr;gap:34px}}
+@media(max-width:750px){
+  .shop-hero{padding:64px 7% 50px}
+  .shop{padding:40px 7% 75px}
+  .shop-info{grid-template-columns:1fr;padding:60px 7%}
+  .shop-toolbar{align-items:flex-start}
+}
+@media(max-width:520px){
+  .shop-grid{grid-template-columns:1fr;gap:22px}
+  .dv-prod-body{padding:22px 22px 24px}
+}
+
+/* ======================= ANTEPRIMA NEGOZIO (homepage) ======================= */
+.shop-teaser{background:#faf8f4}
+.shop-teaser-head{display:flex;justify-content:space-between;align-items:end;gap:30px}
+.shop-teaser-head h2{font-size:clamp(38px,4vw,58px);margin:18px 0 0}
+.shop-teaser-head h2 em{font-style:italic;color:#a47b74}
+.shop-teaser-head p{max-width:360px;color:#776f69;font-size:14px;line-height:1.7;margin:0}
+.shop-teaser-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:44px}
+.shop-teaser-cta{display:flex;justify-content:center;margin-top:46px}
+.shop-teaser .dv-prod-media{aspect-ratio:1/1}
+@media(max-width:860px){.shop-teaser-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:750px){.shop-teaser-head{display:block}.shop-teaser-head p{margin-top:18px}}
+@media(max-width:560px){.shop-teaser-grid{grid-template-columns:1fr}}
+
+/* ======================= POP-UP NEGOZIO (homepage) ======================= */
+.dv-popup{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:24px}
+.dv-popup[hidden]{display:none}
+.dv-popup-backdrop{position:absolute;inset:0;background:rgba(31,40,45,.62);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);opacity:0;transition:opacity .35s ease}
+.dv-popup-card{position:relative;width:min(860px,100%);max-height:calc(100vh - 48px);max-height:calc(100dvh - 48px);overflow:auto;background:#faf8f4;color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.4);outline:1px solid rgba(207,146,59,.6);outline-offset:-10px;padding:54px 52px 46px;opacity:0;transform:translateY(18px) scale(.985);transition:opacity .4s ease,transform .45s cubic-bezier(.2,.7,.2,1)}
+.dv-popup.is-visible .dv-popup-backdrop{opacity:1}
+.dv-popup.is-visible .dv-popup-card{opacity:1;transform:none}
+.dv-popup-close{position:absolute;top:18px;right:18px;width:42px;height:42px;border-radius:50%;border:1px solid #d9cfc6;background:#faf8f4;color:var(--dv-slate);cursor:pointer;display:grid;place-items:center;z-index:2;transition:background .25s,color .25s}
+.dv-popup-close:hover{background:var(--dv-slate);color:var(--dv-cream)}
+.dv-popup-close svg{width:16px;height:16px;stroke:currentColor;stroke-width:1.6;fill:none}
+.dv-popup-head{text-align:center;max-width:560px;margin:0 auto 30px}
+.dv-popup-head .eyebrow{color:var(--dv-gold)}
+.dv-popup-title{font-family:'Playfair Display',serif;font-weight:400;font-size:clamp(30px,3.6vw,46px);line-height:1.1;margin:14px 0 12px}
+.dv-popup-title em{font-style:italic;color:#a47b74}
+.dv-popup-text{font-size:14px;line-height:1.75;color:#726963;margin:0}
+.dv-popup-products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.dv-popup-products[data-count="1"]{grid-template-columns:minmax(0,300px);justify-content:center}
+.dv-popup-products[data-count="2"]{grid-template-columns:repeat(2,minmax(0,250px));justify-content:center}
+.dv-popup .dv-prod-media{aspect-ratio:1/1}
+.dv-popup .dv-prod-body{padding:16px 16px 18px}
+.dv-popup .dv-prod-name{font-size:20px;margin:6px 0 4px}
+.dv-popup .dv-prod-desc{display:none}
+.dv-popup .dv-prod-foot{padding-top:12px;gap:8px}
+.dv-popup .dv-prod-price{font-size:18px}
+.dv-popup .dv-prod-btn{padding:10px 12px;font-size:10px}
+.dv-popup-actions{display:flex;justify-content:center;align-items:center;gap:26px;margin-top:32px;flex-wrap:wrap}
+.dv-popup-actions .btn{background:var(--dv-slate);color:var(--dv-cream)}
+.dv-popup-later{background:none;border:0;border-bottom:1px solid #a47b74;padding:8px 0;font:inherit;font-size:12px;color:var(--ink);cursor:pointer}
+body.dv-popup-open{overflow:hidden}
+@media(max-width:640px){
+  .dv-popup{padding:14px;align-items:center}
+  .dv-popup-card{padding:46px 20px 28px;outline-offset:-7px}
+  .dv-popup-close{top:12px;right:12px;width:38px;height:38px}
+  .dv-popup-head{margin-bottom:20px}
+  .dv-popup-products{grid-template-columns:1fr;gap:12px}
+  .dv-popup-products[data-count="1"],.dv-popup-products[data-count="2"]{grid-template-columns:1fr}
+  .dv-popup .dv-prod{flex-direction:row;align-items:stretch}
+  .dv-popup .dv-prod-media{width:108px;flex:none;aspect-ratio:auto}
+  .dv-popup .dv-prod-body{padding:14px 16px}
+  .dv-popup .dv-prod-foot{border-top:0;padding-top:8px;justify-content:flex-start;gap:14px}
+  .dv-popup-actions{margin-top:24px;gap:18px}
+}
+@media(prefers-reduced-motion:reduce){
+  .dv-popup-backdrop,.dv-popup-card,.dv-prod{transition:none}
+  .dv-popup-card{transform:none}
+  .dv-prod:hover{transform:none}
+}

@@ -1,0 +1,94 @@
+{
+  "_leggimi": "Elenco prodotti del negozio Diva Extension. Usato da negozio.html, dall'anteprima e dal pop-up della homepage. Guida: README-negozio.md",
+  "categorie": ["Extension", "Cura dei capelli", "Accessori", "Gift card"],
+  "prodotti": [
+    {
+      "id": "ext-001",
+      "nome": "Prodotto in arrivo",
+      "categoria": "Extension",
+      "prezzo": null,
+      "descrizione": "Descrizione del prodotto in arrivo: qui troverai i dettagli di questa extension.",
+      "immagine": "",
+      "immagineAlt": "",
+      "disponibile": true,
+      "inEvidenza": true
+    },
+    {
+      "id": "ext-002",
+      "nome": "Prodotto in arrivo",
+      "categoria": "Extension",
+      "prezzo": null,
+      "descrizione": "Descrizione del prodotto in arrivo: qui troverai i dettagli di questa extension.",
+      "immagine": "",
+      "immagineAlt": "",
+      "disponibile": true,
+      "inEvidenza": false
+    },
+    {
+      "id": "cura-001",
+      "nome": "Prodotto in arrivo",
+      "categoria": "Cura dei capelli",
+      "prezzo": null,
+      "descrizione": "Descrizione del prodotto in arrivo: qui troverai i dettagli di questo prodotto per la cura dei capelli.",
+      "immagine": "",
+      "immagineAlt": "",
+      "disponibile": true,
+      "inEvidenza": true
+    },
+    {
+      "id": "cura-002",
+      "nome": "Prodotto in arrivo",
+      "categoria": "Cura dei capelli",
+      "prezzo": null,
+      "descrizione": "Descrizione del prodotto in arrivo: qui troverai i dettagli di questo prodotto per la cura dei capelli.",
+      "immagine": "",
+      "immagineAlt": "",
+      "disponibile": true,
+      "inEvidenza": false
+    },
+    {
+      "id": "acc-001",
+      "nome": "Prodotto in arrivo",
+      "categoria": "Accessori",
+      "prezzo": null,
+      "descrizione": "Descrizione del prodotto in arrivo: qui troverai i dettagli di questo accessorio.",
+      "immagine": "",
+      "immagineAlt": "",
+      "disponibile": true,
+      "inEvidenza": true
+    },
+    {
+      "id": "acc-002",
+      "nome": "Prodotto in arrivo",
+      "categoria": "Accessori",
+      "prezzo": null,
+      "descrizione": "Descrizione del prodotto in arrivo: qui troverai i dettagli di questo accessorio.",
+      "immagine": "",
+      "immagineAlt": "",
+      "disponibile": false,
+      "inEvidenza": false
+    },
+    {
+      "id": "gift-001",
+      "nome": "Prodotto in arrivo",
+      "categoria": "Gift card",
+      "prezzo": null,
+      "descrizione": "Descrizione del prodotto in arrivo: qui troverai i dettagli di questa gift card.",
+      "immagine": "",
+      "immagineAlt": "",
+      "disponibile": true,
+      "inEvidenza": false
+    },
+    {
+      "id": "ext-003",
+      "nome": "Prodotto in arrivo",
+      "categoria": "Extension",
+      "prezzo": null,
+      "descrizione": "Descrizione del prodotto in arrivo: qui troverai i dettagli di questa extension.",
+      "immagine": "",
+      "immagineAlt": "",
+      "disponibile": true,
+      "inEvidenza": false
+    }
+  ]
+}

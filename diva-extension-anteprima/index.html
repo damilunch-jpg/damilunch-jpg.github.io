@@ -1,0 +1,317 @@
+<!doctype html><html lang="it"><head><meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Diva Extension, salone di parrucchieri a Terracina."><link rel="icon" href="images/favicon.png" type="image/png"><title>Diva Extension | Terracina</title><link href="fonts/google-fonts.css" rel="stylesheet"><style>
+:root{--ink:#282321;--rose:#a97b77;--cream:#f7f4ef;--line:#dcd3cc}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif}a{color:inherit;text-decoration:none}header{height:86px;display:flex;align-items:center;justify-content:space-between;padding:0 7%;background:#faf8f4} .logo{font-family:'Playfair Display',serif;font-size:25px;letter-spacing:.03em}.logo small{display:block;font-family:'DM Sans';font-size:8px;letter-spacing:.32em;text-align:center}.nav{display:flex;align-items:center;gap:32px;font-size:12px;letter-spacing:.06em}.nav a:hover{text-decoration:underline}.nav .book,.btn{background:#302925;color:white;padding:16px 22px;text-decoration:none!important;font-size:11px;letter-spacing:.12em;text-transform:uppercase;display:inline-block}.hero{display:grid;grid-template-columns:53% 47%;min-height:650px}.hero-copy{padding:105px 9% 90px 13%;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}.eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:10px;font-weight:700;color:#96716c}.hero h1,h2{font-family:'Playfair Display',serif;font-weight:400;line-height:1.08}.hero h1{font-size:clamp(50px,5.7vw,84px);margin:24px 0}.hero h1 em{font-weight:400;color:#a47b74}.hero p{line-height:1.8;color:#716963;max-width:400px;font-size:15px}.actions{display:flex;gap:23px;align-items:center;margin-top:25px}.textlink{border-bottom:1px solid #a47b74;padding:10px 0;font-size:12px}.hero-image{position:relative;background:linear-gradient(90deg,rgba(49,38,35,.08),transparent),url('assets/unsplash-photo-1562322140.jpg') center/cover}.image-note{position:absolute;bottom:18px;right:20px;font-size:10px;color:white;text-shadow:0 1px 5px #000}.strip{background:#302925;color:#f8f3ed;display:flex;justify-content:space-between;padding:25px 7%;font-size:10px;letter-spacing:.17em;text-transform:uppercase}.section{padding:110px 9%}.intro{display:grid;grid-template-columns:1fr 1fr;gap:12%;align-items:center}.intro h2,.services h2,.visit h2{font-size:clamp(38px,4vw,58px);margin:18px 0 26px}.intro p,.visit p{line-height:1.85;color:#726963;font-size:15px}.quote{border-left:1px solid #ba9790;padding:15px 0 15px 30px;font-family:'Playfair Display';font-style:italic;font-size:26px;line-height:1.4;color:#92706b}.services{background:#efe8e2}.services-head{display:flex;justify-content:space-between;align-items:end;gap:30px}.services-head p{max-width:340px;color:#776f69;font-size:14px;line-height:1.7}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}.card{background:#faf8f5;padding:36px;min-height:235px;display:flex;flex-direction:column}.number{font-size:10px;color:#ae8881;letter-spacing:.16em}.card h3{font-family:'Playfair Display';font-size:28px;font-weight:400;margin:35px 0 12px}.card p{font-size:13px;color:#786f69;line-height:1.7;margin:0}.visit{display:grid;grid-template-columns:1fr 1fr;gap:12%;background:#faf8f4}.detail{border-top:1px solid var(--line);padding:20px 0;display:grid;grid-template-columns:110px 1fr;font-size:14px;line-height:1.7}.detail span{color:#95756f;font-size:10px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}.detail a{text-decoration:underline;text-underline-offset:4px}.notice{font-size:12px!important}.banner{background:#b8958e;color:white;text-align:center;padding:85px 20px}.banner h2{font-size:clamp(38px,4vw,58px);margin:12px 0 25px}.banner p{font-size:14px}.banner .btn{background:white;color:#302925;margin-top:15px}footer{background:#302925;color:#f7f1eb;padding:44px 7%;display:flex;justify-content:space-between;align-items:center;font-size:11px;line-height:1.8}footer .logo{font-size:22px}footer p{color:#d0c5c0}@media(max-width:750px){header{height:75px;padding:0 6%}.nav a:not(.book){display:none}.nav .book{padding:13px}.hero{grid-template-columns:1fr}.hero-copy{padding:70px 7%}.hero-image{min-height:440px}.strip{gap:15px;flex-wrap:wrap;font-size:9px}.section{padding:75px 7%}.intro,.visit{grid-template-columns:1fr;gap:30px}.cards{grid-template-columns:1fr}.card{min-height:190px}.services-head{display:block}footer{display:block}footer p{margin-top:20px}}
+
+/* Colori delle barre e dei pulsanti */
+.nav .book,.btn{background:#425058;color:#FAEAC2}.strip,footer{background:#425058;color:#FAEAC2}.banner{background:#CF923B;color:#26383f}.banner .eyebrow{color:#26383f!important}.banner .btn{background:#425058;color:#FAEAC2}footer p{color:#FAE2AE}
+
+/* Galleria: il riquadro ritaglia la seconda foto senza alterare l'originale. */
+.hero-image{background:#e7ddd2;display:flex;align-items:stretch;justify-content:center;overflow:hidden}.hero-crop{position:relative;overflow:hidden;aspect-ratio:608/739;width:100%;max-width:100%;background:#e7ddd2}.hero-crop img{position:absolute;max-width:none;width:184.54%;height:auto;left:-4.28%;top:-3.52%}.gallery{background:#faf8f4}.gallery-heading{display:flex;justify-content:space-between;align-items:end;gap:24px}.gallery-heading h2{font-size:clamp(38px,4vw,58px);margin:18px 0 0}.gallery-heading p{font-size:14px;line-height:1.7;color:#726963;max-width:320px}.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:40px}.gallery-item{margin:0}.gallery-item img,.gallery-item video{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;background:#eee6df}.gallery-item figcaption{padding:14px 0;color:#726963;font-size:13px}.gallery-note{padding:22px 24px;border:1px solid #dcd3cc;align-self:end;color:#726963;font-size:13px;line-height:1.7}.gallery-note strong{display:block;color:#282321;font-family:'Playfair Display',serif;font-size:23px;font-weight:400;margin-bottom:8px}@media(max-width:750px){.hero-crop{max-height:560px}.gallery-heading{display:block}.gallery-grid{grid-template-columns:1fr 1fr}.gallery-note{align-self:stretch}.gallery-item img,.gallery-item video{aspect-ratio:4/5}}@media(max-width:420px){.gallery-grid{grid-template-columns:1fr}}
+
+.brand{display:inline-flex;align-items:center;flex:none}.brand img{display:block;width:76px;height:76px;object-fit:contain}header .brand img{width:76px;height:76px}footer .brand{background:#faf8f4;border-radius:3px}footer .brand img{width:100px;height:100px}.studio-figure{margin:0}.studio-figure img{display:block;width:100%;height:auto;object-fit:cover}.studio-figure figcaption{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:#96716c;margin-top:14px}@media(max-width:750px){header .brand img{width:64px;height:64px}}
+
+/* Slideshow a dissolvenza (fascia "look") */
+.slideshow{position:absolute;inset:0;overflow:hidden;touch-action:pan-y;-webkit-user-select:none;user-select:none}
+.slides,.slide{position:absolute;inset:0}
+.slide{opacity:0;visibility:hidden;transition:opacity 1.2s ease,visibility 0s linear 1.2s}
+.slide.is-active{opacity:1;visibility:visible;transition:opacity 1.2s ease,visibility 0s;z-index:1}
+.slide>picture,.slide>video{display:block;width:100%;height:100%}
+.slide>picture img,.slide>video{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.slideshow-dots{position:absolute;z-index:3;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:4px}
+.slideshow-dots button{width:28px;height:28px;border:0;padding:0;background:transparent;cursor:pointer;display:grid;place-items:center}
+.slideshow-dots button::before{content:"";width:9px;height:9px;border-radius:50%;border:1.5px solid #FAEAC2;background:rgba(66,80,88,.45);box-shadow:0 1px 4px rgba(0,0,0,.35);transition:background .3s,transform .3s}
+.slideshow-dots button[aria-current="true"]::before{background:#CF923B;border-color:#FAEAC2;transform:scale(1.25)}
+.slideshow-dots button:focus-visible{outline:2px solid #CF923B;outline-offset:-2px;border-radius:50%}
+@media(prefers-reduced-motion:reduce){.slide,.slide.is-active{transition:none}}
+
+/* Fascia "look": riquadro verticale 9:16 su fondo ardesia, tra la striscia e "Il salone" */
+.looks{background:#425058;padding:72px 7%;display:flex;justify-content:center}
+.looks-stage{position:relative;width:min(400px,86vw);aspect-ratio:9/16;background:#2f3a40;box-shadow:0 24px 60px rgba(0,0,0,.35);outline:1px solid rgba(207,146,59,.55);outline-offset:10px}
+@media(max-width:750px){.looks{padding:52px 7% 60px}.looks-stage{width:min(340px,84vw);outline-offset:7px}}
+
+/* Galleria: video con poster e pulsante play */
+.gallery-media{position:relative;background:#eee6df}
+.gallery-media picture{display:block}
+.gallery-media img,.gallery-media video{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:#eee6df}
+.gallery-play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;border:1.5px solid #FAEAC2;background:rgba(66,80,88,.78);cursor:pointer;display:grid;place-items:center;transition:background .25s,transform .25s}
+.gallery-play::before{content:"";border-style:solid;border-width:11px 0 11px 18px;border-color:transparent transparent transparent #FAEAC2;margin-left:4px}
+.gallery-play:hover{background:#425058;transform:scale(1.06)}
+.gallery-badge{position:absolute;top:12px;left:12px;background:rgba(66,80,88,.82);color:#FAEAC2;font-size:10px;letter-spacing:.14em;text-transform:uppercase;padding:6px 9px;pointer-events:none}
+.brand picture,.studio-figure picture{display:block}.hero-crop picture{display:contents}
+
+/* v3 — Hero: slideshow a dissolvenza con foto e brevi clip dei reel */
+.hero-crop .slideshow{z-index:1}
+.hero-crop .slide>picture{display:block}
+.hero-crop .slide img,.hero-crop .slide video{position:absolute;inset:0;left:0;top:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center top}
+.slideshow-dots button[aria-current="true"][data-video="true"]::before{border-radius:2px}
+
+/* v3 — Fascia "look": mosaico di tre riquadri 9:16 (laterali solo da tablet in su) */
+.looks-mosaic{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px;width:min(1240px,100%);align-items:center}
+.looks-mosaic .looks-stage{width:100%}
+.looks-mosaic .looks-side{transform:translateY(0)}
+.looks-mosaic .looks-stage:first-child,.looks-mosaic .looks-stage:last-child{width:88%;justify-self:center}
+@media(max-width:1000px){.looks-mosaic{gap:30px}}
+@media(max-width:750px){.looks-mosaic{grid-template-columns:1fr;justify-items:center}.looks-mosaic .looks-stage:first-child,.looks-mosaic .looks-stage:last-child{display:none}.looks-mosaic .looks-stage{width:min(340px,84vw)}}
+
+/* v3 — Galleria: miniature cliccabili, reel in movimento, lightbox */
+.gallery-open{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;position:relative;text-align:left}
+.gallery-open:focus-visible{outline:3px solid #CF923B;outline-offset:3px}
+.gallery-media.is-live .gallery-play{opacity:0;pointer-events:none}
+.gallery-badge.is-live::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#CF923B;margin-right:6px;vertical-align:1px;animation:dvPulse 1.6s ease-in-out infinite}
+@keyframes dvPulse{0%,100%{opacity:.45}50%{opacity:1}}
+.dv-lightbox{position:fixed;inset:0;z-index:1000;background:rgba(28,34,38,.94);display:flex;align-items:center;justify-content:center;padding:56px 72px 64px;opacity:0;transition:opacity .25s ease}
+.dv-lightbox[hidden]{display:none}
+.dv-lightbox.is-open{opacity:1}
+.dv-lightbox-stage{position:relative;display:flex;align-items:center;justify-content:center;max-width:100%;max-height:100%;touch-action:pan-y}
+.dv-lightbox-stage picture{display:contents}
+.dv-lightbox-stage img,.dv-lightbox-stage video{display:block;max-width:100%;max-height:calc(100vh - 130px);max-height:calc(100dvh - 130px);width:auto;height:auto;object-fit:contain;box-shadow:0 20px 60px rgba(0,0,0,.5);background:#2f3a40}
+.dv-lightbox-close,.dv-lightbox-nav{position:absolute;z-index:2;border:1.5px solid rgba(250,234,194,.7);background:rgba(66,80,88,.85);color:#FAEAC2;cursor:pointer;border-radius:50%;display:grid;place-items:center;padding:0}
+.dv-lightbox-close{top:14px;right:16px;width:44px;height:44px;font-size:26px;line-height:1}
+.dv-lightbox-nav{top:50%;width:48px;height:48px;margin-top:-24px;font-size:30px;line-height:1}
+.dv-lightbox-prev{left:14px}.dv-lightbox-next{right:14px}
+.dv-lightbox-close:hover,.dv-lightbox-nav:hover{background:#CF923B;color:#26383f}
+.dv-lightbox-close:focus-visible,.dv-lightbox-nav:focus-visible{outline:3px solid #CF923B;outline-offset:2px}
+.dv-lightbox-caption{position:absolute;left:0;right:0;bottom:18px;text-align:center;color:#FAEAC2;font-size:14px;letter-spacing:.04em;padding:0 70px}
+.dv-lightbox-count{display:block;font-size:11px;opacity:.75;margin-top:4px;letter-spacing:.14em}
+body.dv-lb-open{overflow:hidden}
+@media(max-width:750px){.dv-lightbox{padding:60px 10px 70px}.dv-lightbox-nav{top:auto;bottom:14px;margin-top:0;width:44px;height:44px}.dv-lightbox-prev{left:calc(50% - 56px)}.dv-lightbox-next{right:calc(50% - 56px)}.dv-lightbox-caption{bottom:70px}}
+@media(prefers-reduced-motion:reduce){.dv-lightbox{transition:none}.gallery-badge.is-live::before{animation:none}}
+</style>
+<!-- ===== NEGOZIO-START: foglio di stile del negozio ===== -->
+<link rel="stylesheet" href="css/negozio.css">
+<!-- ===== NEGOZIO-END ===== -->
+</head><body><header><a href="#inizio" class="brand" aria-label="Diva Extension, torna all’inizio"><picture><source srcset="images/logo.webp" type="image/webp"><img src="images/logo.png" alt="Diva Extension di Daniela Altobelli"></picture></a><nav class="nav" aria-label="Navigazione"><a href="#salone">Il salone</a><a href="#servizi">La vetrina</a><a href="#galleria">Galleria</a><!-- ===== NEGOZIO-START: voce di menu ===== --><a class="nav-shop" href="negozio.html">Negozio</a><!-- ===== NEGOZIO-END ===== --><a href="#contatti">Contatti</a><a class="book" href="tel:+393520092831">Chiama il salone ↗</a></nav></header><main id="inizio"><section class="hero"><div class="hero-copy"><span class="eyebrow">Parrucchieri · Terracina</span><h1>Scegli di<br><em>brillare.</em></h1><p>Un momento da dedicare a te, ai tuoi capelli e a tutto ciò che ti fa sentire bene.</p><div class="actions"><a class="btn" href="tel:+393520092831">Richiedi un appuntamento ↗</a><a class="textlink" href="#salone">Scopri il salone ↓</a></div></div><div class="hero-image"><div class="hero-crop"><div class="slideshow" id="hero-slideshow" role="region" aria-roledescription="carosello" aria-label="Foto e video dei lavori di Diva Extension"><div class="slides"><div class="slide is-active"><picture><source srcset="media/hero-salone.webp" type="image/webp"><img src="media/hero-salone.jpg" alt="Due professioniste nel salone Diva Extension" width="608" height="739" fetchpriority="high" decoding="async"></picture></div><div class="slide"><picture><source srcset="media/hero-06.webp" type="image/webp"><img src="media/hero-06.jpg" alt="Lunghe onde rosa antico con extension, viste di schiena" width="900" height="1094" loading="lazy" decoding="async"></picture></div><div class="slide slide-video"><video muted playsinline preload="none" data-poster="media/hero-clip-03-poster.jpg" data-src="media/hero-clip-03.mp4" aria-label="Video: onde color caramello con extension"></video></div><div class="slide"><picture><source srcset="media/hero-34.webp" type="image/webp"><img src="media/hero-34.jpg" alt="Lunghe onde biondo miele con extension" width="900" height="1094" loading="lazy" decoding="async"></picture></div><div class="slide slide-video"><video muted playsinline preload="none" data-poster="media/hero-clip-01-poster.jpg" data-src="media/hero-clip-01.mp4" aria-label="Video: onde morbide castano scuro con extension"></video></div><div class="slide"><picture><source srcset="media/hero-68.webp" type="image/webp"><img src="media/hero-68.jpg" alt="Onde biondo argento con extension" width="900" height="1093" loading="lazy" decoding="async"></picture></div></div><div class="slideshow-dots" role="group" aria-label="Scegli una foto o un video"></div></div></div></div></section><div class="strip"><span>01 / Il tuo stile</span><span>02 / Un momento per te</span><span>03 / Nel cuore di Terracina</span></div><section class="looks" id="look" aria-label="I lavori di Diva Extension"><div class="looks-mosaic"><div class="looks-stage"><div class="slideshow" id="looks-left" role="region" aria-roledescription="carosello" aria-label="Foto e video dei lavori di Diva Extension"><div class="slides"><div class="slide"><picture><source srcset="media/look-24.webp" type="image/webp"><img src="media/look-24.jpg" alt="Onde biondo cenere con extension, di profilo" width="720" height="1280" loading="lazy" decoding="async"></picture></div><div class="slide slide-video"><video muted playsinline preload="none" data-poster="media/look-clip-10-poster.jpg" data-src="media/look-clip-10.mp4" aria-label="Video: capelli lunghi e lisci con extension"></video></div><div class="slide"><picture><source srcset="media/look-44.webp" type="image/webp"><img src="media/look-44.jpg" alt="Onde bionde con extension" width="720" height="1280" loading="lazy" decoding="async"></picture></div></div><div class="slideshow-dots" role="group" aria-label="Scegli una foto o un video"></div></div></div><div class="looks-stage"><div class="slideshow" id="looks-slideshow" role="region" aria-roledescription="carosello" aria-label="Foto e video dei lavori di Diva Extension"><div class="slides"><div class="slide slide-video is-active"><video muted playsinline preload="none" data-poster="media/look-clip-09-poster.jpg" data-src="media/look-clip-09.mp4" aria-label="Video: extension ricce"></video></div><div class="slide"><picture><source srcset="media/look-01.webp" type="image/webp"><img src="media/look-01.jpg" alt="Onde castane con riflessi e extension, viste di schiena" width="720" height="1280" loading="lazy" decoding="async"></picture></div><div class="slide"><picture><source srcset="media/look-28.webp" type="image/webp"><img src="media/look-28.jpg" alt="Onde biondo argento con extension" width="720" height="1280" loading="lazy" decoding="async"></picture></div></div><div class="slideshow-dots" role="group" aria-label="Scegli una foto o un video"></div></div></div><div class="looks-stage"><div class="slideshow" id="looks-right" role="region" aria-roledescription="carosello" aria-label="Foto e video dei lavori di Diva Extension"><div class="slides"><div class="slide"><picture><source srcset="media/look-32.webp" type="image/webp"><img src="media/look-32.jpg" alt="Onde castano ramato con extension" width="720" height="1280" loading="lazy" decoding="async"></picture></div><div class="slide slide-video"><video muted playsinline preload="none" data-poster="media/look-clip-07-poster.jpg" data-src="media/look-clip-07.mp4" aria-label="Video: extension microcheratina, onde scure"></video></div><div class="slide"><picture><source srcset="media/look-55.webp" type="image/webp"><img src="media/look-55.jpg" alt="Onde castane con riflessi e extension, di lato" width="720" height="1280" loading="lazy" decoding="async"></picture></div></div><div class="slideshow-dots" role="group" aria-label="Scegli una foto o un video"></div></div></div></div></section><section class="section intro" id="salone"><div><span class="eyebrow">Benvenuta da Diva Extension</span><h2>Ogni dettaglio<br>parla di te.</h2><p>A Terracina, Diva Extension è uno spazio dedicato alla cura dei capelli. Un invito a ritagliarti del tempo e a trovare il look che senti davvero tuo.</p><a class="textlink" href="#contatti">Vieni a trovarci ↗</a></div><figure class="studio-figure"><picture><source srcset="images/studio.webp" type="image/webp"><img src="images/studio.png" alt="Interno dello studio Diva Extension a Terracina" loading="lazy"></picture><figcaption>Il nostro studio a Terracina</figcaption></figure></section><section class="section services" id="servizi"><div class="services-head"><div><span class="eyebrow">La nostra vetrina</span><h2>Un'idea di bellezza,<br>la tua.</h2></div><p>Per scoprire i trattamenti disponibili e scegliere insieme il tuo appuntamento, contatta direttamente il salone.</p></div><div class="cards"><article class="card"><span class="number">01 — STILE</span><h3>Il tuo look</h3><p>Un nuovo stile o un piccolo cambiamento, da immaginare insieme.</p></article><article class="card"><span class="number">02 — CAPELLI</span><h3>La tua cura</h3><p>Uno spazio da dedicare alla bellezza e alla cura dei tuoi capelli.</p></article><article class="card"><span class="number">03 — ISPIRAZIONE</span><h3>Le tue idee</h3><p>Raccontaci cosa desideri: il primo passo è conoscersi.</p></article></div></section><section class="section gallery" id="galleria"><div class="gallery-heading"><div><span class="eyebrow">Il nostro mondo</span><h2>Galleria</h2></div><p>Acconciature, dettagli e momenti da Diva Extension.</p></div><div class="gallery-grid" id="gallery-grid"></div></section><!-- ===== NEGOZIO-START: anteprima negozio (prodotti in evidenza da data/prodotti.json) ===== -->
+<section class="section shop-teaser" id="negozio-anteprima" aria-labelledby="shop-teaser-title"><div class="shop-teaser-head"><div><span class="eyebrow">Il negozio</span><h2 id="shop-teaser-title">Porta Diva Extension<br><em>a casa tua.</em></h2></div><p>Extension, prodotti per la cura dei capelli, accessori e gift card: scopri la nostra selezione e chiedici informazioni su WhatsApp.</p></div><div class="shop-teaser-grid" id="shop-teaser-grid"></div><div class="shop-teaser-cta"><a class="btn" href="negozio.html">Vai al negozio ↗</a></div></section>
+<!-- ===== NEGOZIO-END ===== -->
+<section class="section visit" id="contatti"><div><span class="eyebrow">Dove siamo</span><h2>Passa a trovarci<br>a Terracina.</h2><p>Per informazioni e appuntamenti, chiamaci: saremo felici di aiutarti a organizzare la tua visita.</p><a class="btn" href="tel:+393520092831">Chiama 352 009 2831 ↗</a></div><div><div class="detail"><span>Indirizzo</span><div>Via Sicilia 41<br>04019 Terracina (LT)<br><a href="https://www.google.com/maps/search/?api=1&query=Via+Sicilia+41+Terracina" target="_blank" rel="noopener">Apri la mappa ↗</a></div></div><div class="detail"><span>Telefono</span><div><a href="tel:+393520092831">352 009 2831</a></div></div><div class="detail"><span>Instagram</span><div><a href="https://www.instagram.com/diva.extenscion/" target="_blank" rel="noopener">@diva.extenscion ↗</a></div></div><div class="detail"><span>Facebook</span><div><a href="https://www.facebook.com/divaextensiondidanielaaltobelli" target="_blank" rel="noopener">Diva Extension ↗</a></div></div><div class="detail"><span>Appuntamenti</span><div>Contattaci per conoscere disponibilità e servizi.</div></div></div></section><section class="banner"><span class="eyebrow" style="color:#fff">Il tuo prossimo momento</span><h2>Ci vediamo presto.</h2><p>Chiamaci per richiedere il tuo appuntamento.</p><a class="btn" href="tel:+393520092831">Contatta Diva Extension ↗</a></section></main><footer><a href="#inizio" class="brand" aria-label="Diva Extension, torna all’inizio"><picture><source srcset="images/logo.webp" type="image/webp"><img src="images/logo.png" alt="Diva Extension di Daniela Altobelli"></picture></a><p>Via Sicilia 41 · Terracina (LT)</p></footer><script>
+// Galleria: foto originali della pagina Facebook di Diva Extension e video dei reel. type: 'image' | 'video'. live:true = reel che parte da solo (muto, in loop) quando è visibile.
+const galleryMedia = [
+  {type:'image',src:'media/acconciatura-thumb.jpg',webp:'media/acconciatura-thumb.webp',full:'media/acconciatura.jpg',alt:'Acconciatura raccolta realizzata da Diva Extension',caption:'Il dettaglio di un’acconciatura'},
+  {type:'image',src:'media/foto-01-thumb.jpg',webp:'media/foto-01-thumb.webp',full:'media/foto-01.jpg',fullWebp:'media/foto-01.webp',alt:'Onde castane con riflessi e extension, viste di schiena',caption:'Onde castane con riflessi'},
+  {type:'image',src:'media/foto-03-thumb.jpg',webp:'media/foto-03-thumb.webp',full:'media/foto-03.jpg',fullWebp:'media/foto-03.webp',alt:'Onde castane con extension, viste di lato',caption:'Onde castane di lato'},
+  {type:'video',src:'media/reel03.mp4',poster:'media/reel03-thumb.jpg',posterWebp:'media/reel03-thumb.webp',alt:'Video: onde color caramello con extension',caption:'Onde color caramello',live:true},
+  {type:'image',src:'media/foto-06-thumb.jpg',webp:'media/foto-06-thumb.webp',full:'media/foto-06.jpg',fullWebp:'media/foto-06.webp',alt:'Lunghe onde rosa antico con extension',caption:'Onde rosa antico'},
+  {type:'image',src:'media/foto-08-thumb.jpg',webp:'media/foto-08-thumb.webp',full:'media/foto-08.jpg',fullWebp:'media/foto-08.webp',alt:'Onde rosa antico con extension, viste di lato',caption:'Rosa antico di lato'},
+  {type:'image',src:'media/foto-09-thumb.jpg',webp:'media/foto-09-thumb.webp',full:'media/foto-09.jpg',fullWebp:'media/foto-09.webp',alt:'Ricci lunghi castani con extension',caption:'Ricci castani'},
+  {type:'video',src:'media/reel01.mp4',poster:'media/reel01-thumb.jpg',posterWebp:'media/reel01-thumb.webp',alt:'Video: onde morbide castane con extension',caption:'Onde castane in movimento'},
+  {type:'image',src:'media/foto-13-thumb.jpg',webp:'media/foto-13-thumb.webp',full:'media/foto-13.jpg',fullWebp:'media/foto-13.webp',alt:'Onde scure con extension davanti agli specchi del salone',caption:'Onde scure in salone'},
+  {type:'image',src:'media/foto-14-thumb.jpg',webp:'media/foto-14-thumb.webp',full:'media/foto-14.jpg',fullWebp:'media/foto-14.webp',alt:'Ricci lunghi con riflessi chiari e extension',caption:'Ricci lunghi e luminosi'},
+  {type:'image',src:'media/foto-16-thumb.jpg',webp:'media/foto-16-thumb.webp',full:'media/foto-16.jpg',fullWebp:'media/foto-16.webp',alt:'Capelli lunghi e lisci biondo miele con extension',caption:'Liscio biondo miele'},
+  {type:'video',src:'media/reel02.mp4',poster:'media/reel02-thumb.jpg',posterWebp:'media/reel02-thumb.webp',alt:'Video: da capelli lisci a onde con extension',caption:'Da liscio a onde'},
+  {type:'image',src:'media/foto-19-thumb.jpg',webp:'media/foto-19-thumb.webp',full:'media/foto-19.jpg',fullWebp:'media/foto-19.webp',alt:'Onde bionde con extension, viste di schiena',caption:'Onde bionde'},
+  {type:'image',src:'media/foto-22-thumb.jpg',webp:'media/foto-22-thumb.webp',full:'media/foto-22.jpg',fullWebp:'media/foto-22.webp',alt:'Onde mosse con schiariture e extension',caption:'Onde mosse con schiariture'},
+  {type:'image',src:'media/foto-24-thumb.jpg',webp:'media/foto-24-thumb.webp',full:'media/foto-24.jpg',fullWebp:'media/foto-24.webp',alt:'Onde biondo cenere con extension, di profilo',caption:'Biondo cenere di profilo'},
+  {type:'video',src:'media/reel05.mp4',poster:'media/reel05-thumb.jpg',posterWebp:'media/reel05-thumb.webp',alt:'Video: trasformazione da corto a lungo con extension bionde',caption:'Da corto a lungo'},
+  {type:'image',src:'media/foto-28-thumb.jpg',webp:'media/foto-28-thumb.webp',full:'media/foto-28.jpg',fullWebp:'media/foto-28.webp',alt:'Onde biondo argento con extension',caption:'Onde biondo argento'},
+  {type:'image',src:'media/foto-31-thumb.jpg',webp:'media/foto-31-thumb.webp',full:'media/foto-31.jpg',fullWebp:'media/foto-31.webp',alt:'Capelli lunghi e lisci biondo chiarissimo con extension',caption:'Liscio biondo chiarissimo'},
+  {type:'image',src:'media/foto-32-thumb.jpg',webp:'media/foto-32-thumb.webp',full:'media/foto-32.jpg',fullWebp:'media/foto-32.webp',alt:'Onde castano ramato con extension',caption:'Onde castano ramato'},
+  {type:'video',src:'media/reel06.mp4',poster:'media/reel06-thumb.jpg',posterWebp:'media/reel06-thumb.webp',alt:'Video: extension biadesive rosso ramato',caption:'Extension rosso ramato'},
+  {type:'image',src:'media/foto-33-thumb.jpg',webp:'media/foto-33-thumb.webp',full:'media/foto-33.jpg',fullWebp:'media/foto-33.webp',alt:'Onde color miele con extension',caption:'Onde miele'},
+  {type:'image',src:'media/foto-34-thumb.jpg',webp:'media/foto-34-thumb.webp',full:'media/foto-34.jpg',fullWebp:'media/foto-34.webp',alt:'Lunghe onde biondo miele con extension',caption:'Onde biondo miele'},
+  {type:'image',src:'media/foto-37-thumb.jpg',webp:'media/foto-37-thumb.webp',full:'media/foto-37.jpg',fullWebp:'media/foto-37.webp',alt:'Onde castane con extension, di profilo',caption:'Onde castane di profilo'},
+  {type:'video',src:'media/reel07.mp4',poster:'media/reel07-thumb.jpg',posterWebp:'media/reel07-thumb.webp',alt:'Video: extension microcheratina, onde scure',caption:'Microcheratina',live:true},
+  {type:'image',src:'media/foto-39-thumb.jpg',webp:'media/foto-39-thumb.webp',full:'media/foto-39.jpg',fullWebp:'media/foto-39.webp',alt:'Capelli lunghi e lisci castano scuro con extension',caption:'Castano scuro liscio'},
+  {type:'image',src:'media/foto-42-thumb.jpg',webp:'media/foto-42-thumb.webp',full:'media/foto-42.jpg',fullWebp:'media/foto-42.webp',alt:'Acconciatura raccolta con onde rosse e extension',caption:'Raccolto con onde rosse'},
+  {type:'image',src:'media/foto-44-thumb.jpg',webp:'media/foto-44-thumb.webp',full:'media/foto-44.jpg',fullWebp:'media/foto-44.webp',alt:'Onde bionde luminose con extension',caption:'Onde bionde luminose'},
+  {type:'video',src:'media/reel09.mp4',poster:'media/reel09-thumb.jpg',posterWebp:'media/reel09-thumb.webp',alt:'Video: hair extension ricce',caption:'Extension ricce',live:true},
+  {type:'image',src:'media/foto-46-thumb.jpg',webp:'media/foto-46-thumb.webp',full:'media/foto-46.jpg',fullWebp:'media/foto-46.webp',alt:'Capelli lunghi e lisci platino con extension',caption:'Platino liscio'},
+  {type:'image',src:'media/foto-48-thumb.jpg',webp:'media/foto-48-thumb.webp',full:'media/foto-48.jpg',fullWebp:'media/foto-48.webp',alt:'Onde castane con extension',caption:'Onde castane'},
+  {type:'image',src:'media/foto-55-thumb.jpg',webp:'media/foto-55-thumb.webp',full:'media/foto-55.jpg',fullWebp:'media/foto-55.webp',alt:'Onde castane con riflessi e extension',caption:'Onde castane con riflessi'},
+  {type:'video',src:'media/reel10.mp4',poster:'media/reel10-thumb.jpg',posterWebp:'media/reel10-thumb.webp',alt:'Video: capelli lunghi e lisci con extension',caption:'Lunghezze da sogno',live:true},
+  {type:'image',src:'media/foto-57-thumb.jpg',webp:'media/foto-57-thumb.webp',full:'media/foto-57.jpg',fullWebp:'media/foto-57.webp',alt:'Onde bionde con extension in poltrona',caption:'Onde bionde in poltrona'},
+  {type:'image',src:'media/foto-59-thumb.jpg',webp:'media/foto-59-thumb.webp',full:'media/foto-59.jpg',fullWebp:'media/foto-59.webp',alt:'Onde scure con extension davanti allo specchio',caption:'Onde scure allo specchio'},
+  {type:'image',src:'media/foto-60-thumb.jpg',webp:'media/foto-60-thumb.webp',full:'media/foto-60.jpg',fullWebp:'media/foto-60.webp',alt:'Acconciatura con treccia morbida e onde bionde',caption:'Treccia morbida bionda'},
+  {type:'video',src:'media/reel08.mp4',poster:'media/reel08-thumb.jpg',posterWebp:'media/reel08-thumb.webp',alt:'Video: la stylist al lavoro in salone',caption:'Al lavoro in salone'},
+  {type:'image',src:'media/foto-66-thumb.jpg',webp:'media/foto-66-thumb.webp',full:'media/foto-66.jpg',fullWebp:'media/foto-66.webp',alt:'Ricci lunghi neri con extension',caption:'Ricci neri'},
+  {type:'image',src:'media/foto-68-thumb.jpg',webp:'media/foto-68-thumb.webp',full:'media/foto-68.jpg',fullWebp:'media/foto-68.webp',alt:'Onde biondo argento con extension, viste di schiena',caption:'Onde argento'},
+  {type:'video',src:'media/reel04.mp4',poster:'media/reel04-thumb.jpg',posterWebp:'media/reel04-thumb.webp',alt:'Video: ciocca di extension Diva Extension',caption:'Le nostre extension'},
+];
+const gallery=document.getElementById('gallery-grid');
+const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
+const posterQueue=[];   // poster dei video da caricare quando si avvicinano allo schermo
+const liveTiles=[];     // reel "in movimento": play quando visibili, pausa quando escono
+const galleryEntries=[];
+function pictureFor(jpg,webp,alt,lazy){
+  const img=document.createElement('img');img.src=jpg;img.alt=alt;img.decoding='async';if(lazy)img.loading='lazy';
+  if(!webp)return img;
+  const pic=document.createElement('picture');const src=document.createElement('source');src.srcset=webp;src.type='image/webp';pic.append(src,img);return pic;
+}
+galleryMedia.forEach((item,idx)=>{
+  const figure=document.createElement('figure');figure.className='gallery-item';
+  const box=document.createElement('div');box.className='gallery-media';
+  const open=document.createElement('button');open.type='button';open.className='gallery-open';
+  const label=(item.type==='video'?'Apri il video a schermo intero: ':'Ingrandisci la foto: ')+item.alt.replace(/^Video:\s*/,'');
+  open.setAttribute('aria-label',label);
+  if(item.type==='video'){
+    const video=document.createElement('video');
+    video.dataset.poster=item.poster;if(item.posterWebp)video.dataset.posterWebp=item.posterWebp;
+    video.preload='none';video.muted=true;video.defaultMuted=true;video.playsInline=true;video.setAttribute('playsinline','');
+    video.setAttribute('aria-hidden','true');video.tabIndex=-1;
+    posterQueue.push(video);
+    const badge=document.createElement('span');badge.className='gallery-badge';badge.textContent='Video';badge.setAttribute('aria-hidden','true');
+    const play=document.createElement('span');play.className='gallery-play';play.setAttribute('aria-hidden','true');
+    open.append(video,play,badge);
+    if(item.live){
+      video.loop=true;video.dataset.liveSrc=item.src;liveTiles.push({video,box,badge});
+    }
+  }else{
+    open.appendChild(pictureFor(item.src,item.webp,item.alt,true));
+  }
+  open.addEventListener('click',()=>openLightbox(idx,open));
+  box.appendChild(open);
+  figure.appendChild(box);
+  if(item.caption){const caption=document.createElement('figcaption');caption.textContent=item.caption;figure.appendChild(caption)}
+  gallery.appendChild(figure);
+  galleryEntries.push(item);
+});
+function setPoster(v){
+  if(v.poster)return;
+  const webpOk=v.dataset.posterWebp&&document.createElement('canvas').toDataURL('image/webp').indexOf('data:image/webp')===0;
+  v.poster=(webpOk?v.dataset.posterWebp:v.dataset.poster)||'';
+}
+if('IntersectionObserver' in window){
+  const posterIO=new IntersectionObserver((entries,obs)=>{entries.forEach(e=>{if(e.isIntersecting){setPoster(e.target);obs.unobserve(e.target)}})},{rootMargin:'300px 0px'});
+  posterQueue.forEach(v=>posterIO.observe(v));
+  // Reel in movimento: si caricano e partono solo quando sono ben visibili, si fermano quando escono dallo schermo.
+  const liveIO=new IntersectionObserver(entries=>{entries.forEach(e=>{
+    const t=liveTiles.find(x=>x.video===e.target);if(!t)return;
+    if(e.isIntersecting&&!reduceMotion.matches&&!document.hidden){
+      setPoster(t.video);
+      if(!t.video.src){t.video.src=t.video.dataset.liveSrc}
+      t.video.muted=true;const p=t.video.play();if(p)p.then(()=>{t.box.classList.add('is-live');t.badge.classList.add('is-live')}).catch(()=>{});
+    }else{t.video.pause();t.box.classList.remove('is-live');t.badge.classList.remove('is-live')}
+  })},{threshold:.55});
+  liveTiles.forEach(t=>liveIO.observe(t.video));
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)liveTiles.forEach(t=>t.video.pause())});
+}else{posterQueue.forEach(setPoster)}
+
+// Lightbox leggero per foto e video della galleria (frecce, Esc, swipe).
+let lb=null,lbIndex=0,lbOpener=null;
+function buildLightbox(){
+  lb=document.createElement('div');lb.className='dv-lightbox';lb.hidden=true;
+  lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');lb.setAttribute('aria-label','Galleria a schermo intero');
+  lb.innerHTML='<button type="button" class="dv-lightbox-close" aria-label="Chiudi">×</button><button type="button" class="dv-lightbox-nav dv-lightbox-prev" aria-label="Precedente">‹</button><button type="button" class="dv-lightbox-nav dv-lightbox-next" aria-label="Successiva">›</button><div class="dv-lightbox-stage"></div><div class="dv-lightbox-caption" aria-live="polite"><span class="dv-lightbox-text"></span><span class="dv-lightbox-count"></span></div>';
+  document.body.appendChild(lb);
+  lb.querySelector('.dv-lightbox-close').addEventListener('click',closeLightbox);
+  lb.querySelector('.dv-lightbox-prev').addEventListener('click',()=>showLightbox(lbIndex-1));
+  lb.querySelector('.dv-lightbox-next').addEventListener('click',()=>showLightbox(lbIndex+1));
+  lb.addEventListener('click',e=>{if(e.target===lb||e.target.classList.contains('dv-lightbox-stage'))closeLightbox()});
+  let sx=null,sy=null;
+  lb.addEventListener('pointerdown',e=>{sx=e.clientX;sy=e.clientY},{passive:true});
+  lb.addEventListener('pointerup',e=>{if(sx===null)return;const dx=e.clientX-sx,dy=e.clientY-sy;sx=null;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.2)showLightbox(lbIndex+(dx<0?1:-1))},{passive:true});
+  document.addEventListener('keydown',e=>{
+    if(!lb||lb.hidden)return;
+    if(e.key==='Escape'){closeLightbox()}
+    else if(e.key==='ArrowLeft'){showLightbox(lbIndex-1)}
+    else if(e.key==='ArrowRight'){showLightbox(lbIndex+1)}
+    else if(e.key==='Tab'){ // mantiene il focus dentro la lightbox
+      const f=[...lb.querySelectorAll('button,video[controls]')];const i=f.indexOf(document.activeElement);
+      if(e.shiftKey&&i<=0){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&i===f.length-1){e.preventDefault();f[0].focus()}
+    }
+  });
+}
+function showLightbox(i){
+  const n=galleryEntries.length;lbIndex=(i+n)%n;const item=galleryEntries[lbIndex];
+  const stage=lb.querySelector('.dv-lightbox-stage');
+  const old=stage.querySelector('video');if(old)old.pause();
+  stage.innerHTML='';
+  if(item.type==='video'){
+    const v=document.createElement('video');v.src=item.src;v.poster=item.poster;v.controls=true;v.playsInline=true;v.setAttribute('playsinline','');v.preload='metadata';v.setAttribute('aria-label',item.alt);
+    stage.appendChild(v);v.play().catch(()=>{});
+  }else{
+    stage.appendChild(pictureFor(item.full||item.src,item.fullWebp,item.alt,false));
+  }
+  lb.querySelector('.dv-lightbox-text').textContent=item.caption||'';
+  lb.querySelector('.dv-lightbox-count').textContent=(lbIndex+1)+' / '+n;
+  // precarica le foto vicine
+  [lbIndex+1,lbIndex-1].forEach(k=>{const it=galleryEntries[(k+n)%n];if(it.type==='image'){const im=new Image();im.src=it.fullWebp||it.full||it.src}});
+}
+function openLightbox(i,opener){
+  if(!lb)buildLightbox();
+  lbOpener=opener||null;
+  showLightbox(i);
+  lb.hidden=false;document.body.classList.add('dv-lb-open');
+  requestAnimationFrame(()=>lb.classList.add('is-open'));
+  lb.querySelector('.dv-lightbox-close').focus();
+}
+function closeLightbox(){
+  if(!lb||lb.hidden)return;
+  const v=lb.querySelector('video');if(v)v.pause();
+  lb.classList.remove('is-open');lb.hidden=true;document.body.classList.remove('dv-lb-open');
+  if(lbOpener)lbOpener.focus();
+}
+
+// Slideshow a dissolvenza (hero e fascia "look"): foto e brevi clip dei reel si alternano.
+// Le foto restano ~5 s; una clip avanza quando finisce (o dopo 6,5 s). Pausa al passaggio del mouse, swipe, rispetta prefers-reduced-motion.
+function initSlideshow(root,opts){
+  opts=opts||{};
+  const slides=[...root.querySelectorAll('.slide')];if(!slides.length)return;
+  const dotsBox=root.querySelector('.slideshow-dots');
+  const reduce=reduceMotion;
+  const PHOTO_DELAY=opts.photoDelay||5000,VIDEO_MAX=6500;
+  let index=0,timer=null,hover=false,visible=false;
+  const dots=slides.map((s,i)=>{const b=document.createElement('button');b.type='button';const isVideo=!!s.querySelector('video');if(isVideo)b.dataset.video='true';b.setAttribute('aria-label','Mostra '+(isVideo?'il video ':'la foto ')+(i+1)+' di '+slides.length);b.addEventListener('click',()=>{show(i);schedule()});dotsBox.appendChild(b);return b});
+  function loadVideo(slide){const v=slide.querySelector('video[data-src]');if(!v)return;if(!v.poster&&v.dataset.poster)v.poster=v.dataset.poster;if(!v.src){v.src=v.dataset.src;v.load()}}
+  slides.forEach(s=>{const v=s.querySelector('video');if(v)v.addEventListener('ended',()=>{if(slides[index]===s&&!hover){show(index+1);schedule()}})});
+  function syncVideos(){
+    slides.forEach((s,i)=>{const v=s.querySelector('video');if(!v)return;
+      if(i===index&&visible&&!reduce.matches){loadVideo(s);v.muted=true;try{v.currentTime=0}catch(e){}const p=v.play();if(p)p.catch(()=>{})}else{v.pause()}});
+  }
+  function show(i){
+    index=(i+slides.length)%slides.length;
+    slides.forEach((s,k)=>{s.classList.toggle('is-active',k===index);s.setAttribute('aria-hidden',k===index?'false':'true')});
+    dots.forEach((d,k)=>d.setAttribute('aria-current',k===index?'true':'false'));
+    // precarica la slide successiva
+    const next=slides[(index+1)%slides.length];
+    const nv=next.querySelector('video');if(nv&&!nv.poster&&nv.dataset.poster)nv.poster=nv.dataset.poster;
+    next.querySelectorAll('img[loading="lazy"]').forEach(im=>{im.loading='eager'});
+    syncVideos();
+  }
+  function stop(){if(timer){clearTimeout(timer);timer=null}}
+  function schedule(){
+    stop();
+    if(reduce.matches||hover||!visible||document.hidden)return;
+    const v=slides[index].querySelector('video');
+    let delay=PHOTO_DELAY;
+    if(v){delay=(isFinite(v.duration)&&v.duration>0)?Math.min(v.duration*1000+250,VIDEO_MAX):VIDEO_MAX}
+    timer=setTimeout(()=>{show(index+1);schedule()},delay+(opts.offset||0));
+    if(opts.offset)opts.offset=0;
+  }
+  root.addEventListener('mouseenter',()=>{hover=true;stop()});
+  root.addEventListener('mouseleave',()=>{hover=false;schedule()});
+  root.addEventListener('focusin',e=>{if(e.target.matches(':focus-visible')){hover=true;stop()}});
+  root.addEventListener('focusout',()=>{hover=false;schedule()});
+  document.addEventListener('visibilitychange',schedule);
+  reduce.addEventListener&&reduce.addEventListener('change',()=>{syncVideos();schedule()});
+  let sx=null,sy=null;
+  root.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&e.button!==0)return;sx=e.clientX;sy=e.clientY},{passive:true});
+  root.addEventListener('pointerup',e=>{if(sx===null)return;const dx=e.clientX-sx,dy=e.clientY-sy;sx=null;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)*1.2){show(index+(dx<0?1:-1));schedule()}},{passive:true});
+  root.addEventListener('pointercancel',()=>{sx=null});
+  if('IntersectionObserver' in window){new IntersectionObserver(es=>{const was=visible;visible=es[0].isIntersecting;if(was!==visible)syncVideos();schedule()},{threshold:.2}).observe(root)}
+  else{visible=true}
+  show(0);schedule();
+}
+initSlideshow(document.getElementById('hero-slideshow'),{photoDelay:5000});
+initSlideshow(document.getElementById('looks-left'),{photoDelay:5500,offset:1500});
+initSlideshow(document.getElementById('looks-slideshow'),{photoDelay:5000});
+initSlideshow(document.getElementById('looks-right'),{photoDelay:6000,offset:3000});
+</script>
+<!-- ===== NEGOZIO-START: pop-up negozio (homepage) — ?popup=1 lo forza per le prove ===== -->
+<div class="dv-popup" id="dv-shop-popup" hidden>
+  <div class="dv-popup-backdrop" data-popup-close></div>
+  <div class="dv-popup-card" role="dialog" aria-modal="true" aria-labelledby="dv-popup-title" aria-describedby="dv-popup-text" tabindex="-1">
+    <button type="button" class="dv-popup-close" data-popup-close aria-label="Chiudi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+    <div class="dv-popup-head">
+      <span class="eyebrow">Novità · Il negozio Diva Extension</span>
+      <h2 class="dv-popup-title" id="dv-popup-title">Scopri i nostri <em>prodotti</em></h2>
+      <p class="dv-popup-text" id="dv-popup-text">Una selezione pensata da Daniela per prenderti cura dei tuoi capelli anche a casa. Chiedici informazioni su WhatsApp.</p>
+    </div>
+    <div class="dv-popup-products"></div>
+    <div class="dv-popup-actions">
+      <a class="btn" href="negozio.html">Scopri il negozio ↗</a>
+      <button type="button" class="dv-popup-later" data-popup-close>No, grazie</button>
+    </div>
+  </div>
+</div>
+<script src="js/negozio.js" defer></script>
+<!-- ===== NEGOZIO-END ===== -->
+</body></html>
