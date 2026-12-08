@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-07T12:37:42+01:00",
+  "aggiornato": "2026-12-08T03:05:53+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -13,25 +13,25 @@ window.M5S_RASSEGNA = {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 3
+      "nuove": 4
     },
     {
       "id": "ilcaffe",
       "nome": "Il Caffè",
       "esito": "ok",
-      "nuove": 1
+      "nuove": 0
     },
     {
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 4
+      "nuove": 2
     },
     {
       "id": "frosinonetoday",
       "nome": "Frosinone Today",
-      "esito": "ok",
-      "nuove": 3
+      "esito": "errore",
+      "nuove": 0
     }
   ],
   "notizie": [
@@ -72,6 +72,66 @@ window.M5S_RASSEGNA = {
       ]
     },
     {
+      "url": "https://www.latinatoday.it/attualita/abbandono-rifiuti-fiume-ufente-terracina.html",
+      "titolo": "Rifiuti abbandonati sulle sponde del fiume Ufente: raccolti 80 sacchi di immondizia",
+      "anteprima": "Diversi quintali quelli rimossi dalle guardie Vigiles Fipsas a Terracina. Particolarmente allarmante è stata la massiccia presenza di plastica abbandonata a ridosso dell’argine",
+      "data": "2026-12-07",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "terracina"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/maltratta-compagna-palpeggia-figlia-fondi.html",
+      "titolo": "L’incubo in casa: maltratta la compagna e palpeggia la figlia minorenne",
+      "anteprima": "E’ stata la donna a denunciare tutto ai carabinieri; per l’uomo disposto il divieto di avvicinamento alle vittime, con il braccialetto elettronico. I fatti a Fondi",
+      "data": "2026-12-07",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/fondi-bambini-del-mondo-sport-e-tradizioni-per-promuovere-linclusione",
+      "titolo": "Fondi, “Bambini del Mondo”: sport per l’inclusione",
+      "anteprima": "Si è conclusa ieri 6 dicembre, presso l’Aula Consiliare del Comune di Fondi, la terza edizione di “Bambini del Mondo – Natura, Sport e Sapori di Fondi”, il progetto promosso dall’ASD Olimpia Club con il contributo della Regione Lazio, nell’ambito…",
+      "data": "2026-12-07",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/07/fondi-maltrattamenti-in-famiglia-allontanamento-e-braccialetto-elettronico-per-un-34enne",
+      "titolo": "Fondi, maltrattamenti in famiglia: allontanamento e braccialetto elettronico per un 34enne",
+      "anteprima": "A Fondi, i carabinieri della Tenenza locale hanno dato esecuzione alla misura del divieto di avvicinamento alle parti offese, con apposizione del braccialetto elettronico, a carico di un 34enne incensurato. L’evento da cui è scaturita la misura…",
+      "data": "2026-12-07",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/fondi-aggredisce-la-compagna-e-palpeggia-la-figlia",
+      "titolo": "Fondi, aggredisce la compagna e palpeggia la figlia",
+      "anteprima": "I Carabinieri del comando di Fondi hanno eseguito una misura di divieto di avvicinamento, con apposizione del braccialetto elettronico, nei confronti di un 34enne incensurato. L’evento che ha fatto scattare la misura cautelare, ha avuto origine da…",
+      "data": "2026-12-07",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
       "url": "https://www.latinatoday.it/cronaca/alessandro-colasanti-morto-sonnino-cordoglio.html",
       "titolo": "Cordoglio per la morte di Alessandro Colasanti, grave l'amico che era alla guida della Ferrari",
       "anteprima": "Chi era la vittima dell'incidente avvenuto sabato sera sulla Frosinone- Mare. All'altezza di Sonnino lo schianto con un'altra auto",
@@ -81,6 +141,30 @@ window.M5S_RASSEGNA = {
       "logo": "img/testate/latinatoday.png",
       "comuni": [
         "sonnino"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/cisterna-volley-domani-la-trasferta-a-monza-in-palio-punti-pesanti",
+      "titolo": "Cisterna Volley, domani la trasferta a Monza: in palio punti pesanti",
+      "anteprima": "Due scontri diretti in pochi giorni per il Cisterna Volley, atteso domani, alle ore 18, sul campo della Vero Volley Monza, all’Opiquad Arena. La partita, valida per la nona giornata di andata della Superlega, sarà trasmessa in diretta su Rai Sport…",
+      "data": "2026-12-07",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/al-via-la-stagione-del-teatro-gigi-proietti-di-priverno-sei-spettacoli-tra-classici-e-contemporaneo",
+      "titolo": "Al via la stagione del Teatro Gigi Proietti di Priverno, sei spettacoli tra classici e contemporaneo",
+      "anteprima": "Sei spettacoli per attraversare epoche e linguaggi diversi, unendo i grandi classici della tradizione alla drammaturgia contemporanea, alla commedia e alla riflessione civile. È stata presentata la nuova stagione teatrale 2026-2027 del Teatro…",
+      "data": "2026-12-07",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "priverno"
       ]
     },
     {
