@@ -112,11 +112,11 @@ const galleryMedia = [
   {type:'image',src:'media/foto-39-thumb.jpg',webp:'media/foto-39-thumb.webp',full:'media/foto-39.jpg',fullWebp:'media/foto-39.webp',alt:'Capelli lunghi e lisci castano scuro con extension',caption:'Castano scuro liscio'},
   {type:'image',src:'media/foto-42-thumb.jpg',webp:'media/foto-42-thumb.webp',full:'media/foto-42.jpg',fullWebp:'media/foto-42.webp',alt:'Acconciatura raccolta con onde rosse e extension',caption:'Raccolto con onde rosse'},
   {type:'image',src:'media/foto-44-thumb.jpg',webp:'media/foto-44-thumb.webp',full:'media/foto-44.jpg',fullWebp:'media/foto-44.webp',alt:'Onde bionde luminose con extension',caption:'Onde bionde luminose'},
-  {type:'video',src:'media/reel09.mp4',poster:'media/reel09-thumb.jpg',posterWebp:'media/reel09-thumb.webp',alt:'Video: hair extension ricce',caption:'Extension ricce',live:true},
+  {type:'video',src:'media/reel09.mp4',liveSrc:'media/live-09.mp4',poster:'media/reel09-thumb.jpg',posterWebp:'media/reel09-thumb.webp',alt:'Video: hair extension ricce',caption:'Extension ricce',live:true},
   {type:'image',src:'media/foto-46-thumb.jpg',webp:'media/foto-46-thumb.webp',full:'media/foto-46.jpg',fullWebp:'media/foto-46.webp',alt:'Capelli lunghi e lisci platino con extension',caption:'Platino liscio'},
   {type:'image',src:'media/foto-48-thumb.jpg',webp:'media/foto-48-thumb.webp',full:'media/foto-48.jpg',fullWebp:'media/foto-48.webp',alt:'Onde castane con extension',caption:'Onde castane'},
   {type:'image',src:'media/foto-55-thumb.jpg',webp:'media/foto-55-thumb.webp',full:'media/foto-55.jpg',fullWebp:'media/foto-55.webp',alt:'Onde castane con riflessi e extension',caption:'Onde castane con riflessi'},
-  {type:'video',src:'media/reel10.mp4',poster:'media/reel10-thumb.jpg',posterWebp:'media/reel10-thumb.webp',alt:'Video: capelli lunghi e lisci con extension',caption:'Lunghezze da sogno',live:true},
+  {type:'video',src:'media/reel10.mp4',liveSrc:'media/live-10.mp4',poster:'media/reel10-thumb.jpg',posterWebp:'media/reel10-thumb.webp',alt:'Video: capelli lunghi e lisci con extension',caption:'Lunghezze da sogno',live:true},
   {type:'image',src:'media/foto-57-thumb.jpg',webp:'media/foto-57-thumb.webp',full:'media/foto-57.jpg',fullWebp:'media/foto-57.webp',alt:'Onde bionde con extension in poltrona',caption:'Onde bionde in poltrona'},
   {type:'image',src:'media/foto-59-thumb.jpg',webp:'media/foto-59-thumb.webp',full:'media/foto-59.jpg',fullWebp:'media/foto-59.webp',alt:'Onde scure con extension davanti allo specchio',caption:'Onde scure allo specchio'},
   {type:'image',src:'media/foto-60-thumb.jpg',webp:'media/foto-60-thumb.webp',full:'media/foto-60.jpg',fullWebp:'media/foto-60.webp',alt:'Acconciatura con treccia morbida e onde bionde',caption:'Treccia morbida bionda'},
@@ -151,7 +151,7 @@ galleryMedia.forEach((item,idx)=>{
     const play=document.createElement('span');play.className='gallery-play';play.setAttribute('aria-hidden','true');
     open.append(video,play,badge);
     if(item.live){
-      video.loop=true;video.dataset.liveSrc=item.src;liveTiles.push({video,box,badge});
+      video.loop=true;video.dataset.liveSrc=item.liveSrc||item.src;liveTiles.push({video,box,badge});
     }
   }else{
     open.appendChild(pictureFor(item.src,item.webp,item.alt,true));
