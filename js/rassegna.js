@@ -1,19 +1,19 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-08T03:05:53+01:00",
+  "aggiornato": "2026-12-08T14:17:47+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 5
+      "nuove": 4
     },
     {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 4
+      "nuove": 3
     },
     {
       "id": "ilcaffe",
@@ -30,11 +30,73 @@ window.M5S_RASSEGNA = {
     {
       "id": "frosinonetoday",
       "nome": "Frosinone Today",
-      "esito": "errore",
-      "nuove": 0
+      "esito": "ok",
+      "nuove": 2
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.h24notizie.com/2026/12/08/terracina-scontro-sui-beni-confiscati-norcia-attacca-lamministrazione-giannetti-per-il-mancato-accesso-ai-fondi-regionali",
+      "titolo": "Terracina, scontro sui beni confiscati: Norcia attacca l’amministrazione Giannetti per il mancato accesso ai fondi regionali",
+      "anteprima": "Il riutilizzo sociale dei beni confiscati alla criminalità torna al centro del confronto politico a Terracina. A sollevare la questione è Sara Norcia, già assessora ai Servizi sociali e consigliera comunale, che punta il dito contro la scelta…",
+      "data": "2026-12-08",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "terracina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/terracina-e-fondi-maxi-controlli-dei-carabinieri-sul-territorio",
+      "titolo": "Terracina e Fondi: maxi controlli dei carabinieri sul territorio",
+      "anteprima": "I carabinieri della compagnia di Terracina hanno effettuato una serie di controlli straordinari proseguiti fino a tarda notte. L’operazione si è concentrata in particolare nel centro storico di Fondi e nelle aree periferiche di Terracina, con…",
+      "data": "2026-12-08",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "fondi",
+        "terracina"
+      ]
+    },
+    {
+      "url": "https://www.frosinonetoday.it/cronaca/frosinone-mercoledi-funerali-alessandro-colasanti-35enne-morto-frosinone-mare.html",
+      "titolo": "Frosinone, mercoledì i funerali di Alessandro Colasanti: il dolore della città per il 35enne morto sulla Frosinone-Mare",
+      "anteprima": "L’ultimo saluto alle 15.30 nella chiesa della Sacra Famiglia. Il giovane ha perso la vita nell’incidente avvenuto sabato sera, nel territorio di Sonnino",
+      "data": "2026-12-08",
+      "testata": "frosinonetoday",
+      "testataNome": "Frosinone Today",
+      "logo": "img/testate/frosinonetoday.png",
+      "comuni": [
+        "sonnino"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/fondi-festeggia-santa-lucia-la-magia-della-musica-al-duomo",
+      "titolo": "Fondi festeggia Santa Lucia: la magia della musica al Duomo",
+      "anteprima": "La comunità di Fondi si prepara a vivere un’intensa giornata di fede, musica e tradizione in vista del Santo Natale. Sabato 12 dicembre 2026, il Duomo di San Pietro Apostolo farà da cornice all’evento “Un canto nella notte mi ritorna nel cuore”…",
+      "data": "2026-12-08",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/emergenza-freddo-visita-istituzionale-al-dormitorio-invernale",
+      "titolo": "Emergenza freddo, visita istituzionale al dormitorio invernale",
+      "anteprima": "È ufficialmente operativo il dormitorio invernale nell’area R6 di Latina, situato alle spalle del comando della polizia locale. La struttura, destinata ad affrontare l’emergenza freddo per i comuni del distretto socio-sanitario Lt2 (Latina…",
+      "data": "2026-12-08",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "norma",
+        "sermoneta"
+      ]
+    },
     {
       "url": "https://www.latinacorriere.it/terracina-raccolti-80-sacchi-di-rifiuti-lungo-il-fiume-ufente",
       "titolo": "Terracina, raccolti 80 sacchi di rifiuti lungo il fiume Ufente",
@@ -81,6 +143,18 @@ window.M5S_RASSEGNA = {
       "logo": "img/testate/latinatoday.png",
       "comuni": [
         "terracina"
+      ]
+    },
+    {
+      "url": "https://www.frosinonetoday.it/eventi/natale-a-ceccano-2026.html",
+      "titolo": "Natale a Ceccano 2026",
+      "anteprima": "L’Amministrazione Querqui lancia il programma “Natale a Ceccano”, la serie di eventi…",
+      "data": "2026-12-07",
+      "testata": "frosinonetoday",
+      "testataNome": "Frosinone Today",
+      "logo": "img/testate/frosinonetoday.png",
+      "comuni": [
+        "ceccano"
       ]
     },
     {
