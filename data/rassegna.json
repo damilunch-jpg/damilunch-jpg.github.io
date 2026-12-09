@@ -1,18 +1,18 @@
 {
-  "aggiornato": "2026-12-09T01:45:09+01:00",
+  "aggiornato": "2026-12-09T13:50:18+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 4
+      "nuove": 5
     },
     {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 4
+      "nuove": 1
     },
     {
       "id": "ilcaffe",
@@ -30,10 +30,34 @@
       "id": "frosinonetoday",
       "nome": "Frosinone Today",
       "esito": "ok",
-      "nuove": 2
+      "nuove": 0
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinatoday.it/sport/volley/monza-cisterna-1-3-tabellini-8-dicembre-2026.html",
+      "titolo": "Cisterna Volley, tre punti che pesano nella trasferta di Monza",
+      "anteprima": "Sotto nel primo parziale, i pontini sono riusciti poi a vincere in quattro set. Domenica c’è lo scontro diretto con Cuneo",
+      "data": "2026-12-09",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/alessandro-colasanti-funerale-frosinone-incidente-sonnino.html",
+      "titolo": "Alessandro Colasanti, oggi i funerali dopo il drammatico incidente sulla Frosinone- Mare",
+      "anteprima": "L'ultimo saluto nella chiesa della Sacra Famiglia a Frosinone. Aveva 35 anni, ha perso la vita nell'incidente avvenuto sabato a Sonnino",
+      "data": "2026-12-09",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "sonnino"
+      ]
+    },
     {
       "url": "https://www.h24notizie.com/2026/12/08/terracina-scontro-sui-beni-confiscati-norcia-attacca-lamministrazione-giannetti-per-il-mancato-accesso-ai-fondi-regionali",
       "titolo": "Terracina, scontro sui beni confiscati: Norcia attacca l’amministrazione Giannetti per il mancato accesso ai fondi regionali",
