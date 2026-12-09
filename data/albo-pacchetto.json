@@ -1,5 +1,5 @@
 {
-  "giorno": "2026-12-08",
+  "giorno": "2026-12-09",
   "chiavi": [
     "bassiano|466/2026|2026-11-09",
     "bassiano|467/2026|2026-11-09",
@@ -221,6 +221,7 @@
     "ceccano|2111/2026|2026-12-07",
     "ceccano|2112/2026|2026-12-07",
     "ceccano|2113/2026|2026-12-07",
+    "ceccano|2114/2026|2026-12-09",
     "cisterna-di-latina|url|https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=48955",
     "cisterna-di-latina|url|https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=48956",
     "cisterna-di-latina|url|https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=48957",
@@ -399,6 +400,8 @@
     "cori|1418/2026|2026-12-07",
     "cori|1419/2026|2026-12-07",
     "cori|1420/2026|2026-12-07",
+    "cori|1421/2026|2026-12-09",
+    "cori|1422/2026|2026-12-09",
     "lenola|2026001244|2026-11-13",
     "lenola|2026001245|2026-11-13",
     "lenola|2026001246|2026-11-13",
@@ -743,6 +746,9 @@
     "roccasecca-dei-volsci|539/2026|2026-12-07",
     "roccasecca-dei-volsci|540/2026|2026-12-07",
     "roccasecca-dei-volsci|541/2026|2026-12-07",
+    "roccasecca-dei-volsci|542/2026|2026-12-08",
+    "roccasecca-dei-volsci|543/2026|2026-12-08",
+    "roccasecca-dei-volsci|544/2026|2026-12-08",
     "sermoneta|url|https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29589",
     "sermoneta|url|https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29590",
     "sermoneta|url|https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29591",
