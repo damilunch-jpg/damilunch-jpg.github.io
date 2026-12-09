@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-08T14:17:47+01:00",
+  "aggiornato": "2026-12-09T01:45:09+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -12,7 +12,7 @@
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 3
+      "nuove": 4
     },
     {
       "id": "ilcaffe",
@@ -24,7 +24,7 @@
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 2
+      "nuove": 3
     },
     {
       "id": "frosinonetoday",
@@ -47,6 +47,18 @@
       ]
     },
     {
+      "url": "https://www.h24notizie.com/2026/12/08/terracina-il-panettone-al-moscato-di-nazareno-fontana-valorizza-le-eccellenze-locali",
+      "titolo": "Terracina, il panettone al Moscato di Nazareno Fontana valorizza le eccellenze locali",
+      "anteprima": "Il panettone artigianale diventa uno strumento per promuovere le produzioni e le tradizioni enogastronomiche del territorio. È la filosofia alla base del lavoro dello chef Nazareno Fontana, che anche per il Natale 2026 propone al Ristorante Il…",
+      "data": "2026-12-08",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "terracina"
+      ]
+    },
+    {
       "url": "https://www.latinacorriere.it/terracina-e-fondi-maxi-controlli-dei-carabinieri-sul-territorio",
       "titolo": "Terracina e Fondi: maxi controlli dei carabinieri sul territorio",
       "anteprima": "I carabinieri della compagnia di Terracina hanno effettuato una serie di controlli straordinari proseguiti fino a tarda notte. L’operazione si è concentrata in particolare nel centro storico di Fondi e nelle aree periferiche di Terracina, con…",
@@ -56,6 +68,30 @@
       "logo": "img/testate/latinacorriere.png",
       "comuni": [
         "fondi",
+        "terracina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/sezze-scalo-vandali-distruggono-il-presepe-di-quartiere",
+      "titolo": "Sezze Scalo, vandali distruggono il presepe di quartiere",
+      "anteprima": "Un risveglio amaro, proprio nel giorno dell’Immacolata, ha colpito i residenti di Sezze Scalo. Questa mattina gli abitanti della zona di Migliara 45 hanno trovato completamente distrutto il tradizionale presepe di quartiere, realizzato come ogni…",
+      "data": "2026-12-08",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "sezze"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/relazione-dia-latina-2025-clan-attentati.html",
+      "titolo": "La provincia di Latina nella morsa della criminalità: la Dia fotografa clan, bombe e infiltrazioni mafiose",
+      "anteprima": "Dall'arresto del latitante fondano Massimiliano Del Vecchio alla stagione delle bombe di Latina, fino all'inchiesta di Terracina \"Porta napoletana\". L'analisi semestrale della Direzione investigativa antimafia",
+      "data": "2026-12-08",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
         "terracina"
       ]
     },
@@ -94,6 +130,30 @@
       "comuni": [
         "norma",
         "sermoneta"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/controlli-carabinieri-notte-fondi-terracina.html",
+      "titolo": "Controlli notturni tra Fondi e Terracina: attenzione puntata su strade, locali e sale gioco",
+      "anteprima": "Il bilancio delle attività dei carabinieri disposte dal Comitato per l'ordine e la sicurezza",
+      "data": "2026-12-08",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "terracina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/colpo-esterno-del-cisterna-volley-battuta-monza-in-rimonta",
+      "titolo": "Colpo esterno del Cisterna Volley, battuta Monza in rimonta",
+      "anteprima": "Colpo esterno del Cisterna Volley nel posticipo della nona giornata del girone d’andata di Superlega. Sul campo dell’Opiquad Arena, la formazione guidata da coach Morato supera in rimonta la Vero Volley Monza con il punteggio di 3-1 (25-21, 23-25…",
+      "data": "2026-12-08",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina"
       ]
     },
     {
