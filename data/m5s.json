@@ -1,12 +1,12 @@
 {
-  "aggiornato": "2026-12-03T18:34:46+01:00",
+  "aggiornato": "2026-12-10T00:14:43+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "nazionale",
       "nome": "Movimento 5 Stelle",
       "esito": "ok",
-      "nuove": 2
+      "nuove": 1
     },
     {
       "id": "regionale",
@@ -16,6 +16,16 @@
     }
   ],
   "voci": [
+    {
+      "url": "https://www.movimento5stelle.eu/unite-lab-dare-spazio-alle-idee-forza-alle-ambizioni",
+      "titolo": "UNITE Lab. Dare spazio alle idee, forza alle ambizioni",
+      "anteprima": "Ci sono idee che restano a lungo inespresse, capacità che aspettano di essere riconosciute, ambizioni che faticano a trovare spazio. Ci sono donne che hanno molto da dire, molto da dare, e che desiderano contribuire a cambiare la realtà in cui…",
+      "data": "2026-12-09",
+      "fonte": "nazionale",
+      "fonteNome": "Movimento 5 Stelle",
+      "etichetta": "Dal Nazionale",
+      "logo": "img/m5s/movimento5stelle.png"
+    },
     {
       "url": "https://www.movimento5stelle.eu/grazie-a-tutti-alberi-per-il-futuro-e-stata-una-festa-di-comunita",
       "titolo": "Grazie a tutti: Alberi per il futuro è stata una festa di comunità!",
