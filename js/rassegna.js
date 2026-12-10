@@ -1,19 +1,19 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-09T13:50:18+01:00",
+  "aggiornato": "2026-12-10T05:12:24+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 5
+      "nuove": 4
     },
     {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 1
+      "nuove": 2
     },
     {
       "id": "ilcaffe",
@@ -31,10 +31,71 @@ window.M5S_RASSEGNA = {
       "id": "frosinonetoday",
       "nome": "Frosinone Today",
       "esito": "ok",
-      "nuove": 0
+      "nuove": 1
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinatoday.it/cronaca/aggressione-comandante-carabinieri-cori-arresto.html",
+      "titolo": "Una furia in caserma, aggredisce il comandante dei carabinieri",
+      "anteprima": "Arrestato a Cori un uomo di 38 anni; era stato portato negli uffici del Comando Stazione dopo una lite in famiglia. Il comandante afferrato per il collo ha riportato lievi lesioni",
+      "data": "2026-12-09",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cori"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/eventi/mercatini-di-natale-tra-sapori-e-tradizioni-2026-fondi.html",
+      "titolo": "Natale tra sapori e tradizioni: a Fondi arrivano i mercatini",
+      "anteprima": "Proseguono gli eventi e le iniziative della manifestazione Winter Vibes che animerà Fondi per…",
+      "data": "2026-12-09",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/lite-in-famiglia-a-cori-poi-laggressione-in-caserma-al-comandante-dei-carabinieri",
+      "titolo": "Lite in famiglia a Cori, poi l’aggressione in caserma al Comandante dei carabinieri",
+      "anteprima": "Una lite in ambito familiare degenerata in un’aggressione ai danni del Comandante della Stazione Carabinieri di Cori. I militari hanno tratto in arresto in flagranza di reato un uomo di 38 anni del posto, già noto alle forze di polizia, con le…",
+      "data": "2026-12-09",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cori"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/fondi-torna-natale-tra-sapori-e-tradizioni",
+      "titolo": "Fondi, torna “Natale tra sapori e tradizioni”",
+      "anteprima": "Il centro storico di Fondi si prepara a vivere la magia del Natale con “Natale tra sapori e tradizioni”, in programma il 12, 13, 19 e 20 dicembre tra Piazza Duomo, Largo Sant’Antonio e Piazza della Repubblica. Protagonisti saranno i mercatini…",
+      "data": "2026-12-09",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/09/controlli-dei-carabinieri-tra-terracina-e-fondi-il-report",
+      "titolo": "Controlli dei carabinieri tra Terracina e Fondi, il report",
+      "anteprima": "Seguendo le linee strategiche dettate dal prefetto di Latina Vittoria Ciaramella, condivise nell’ambito del Comitato provinciale per l’ordine e la sicurezza pubblica, prosegue senza sosta l’attività di controllo del territorio da parte dei…",
+      "data": "2026-12-09",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "fondi",
+        "terracina"
+      ]
+    },
     {
       "url": "https://www.latinatoday.it/sport/volley/monza-cisterna-1-3-tabellini-8-dicembre-2026.html",
       "titolo": "Cisterna Volley, tre punti che pesano nella trasferta di Monza",
@@ -45,6 +106,18 @@ window.M5S_RASSEGNA = {
       "logo": "img/testate/latinatoday.png",
       "comuni": [
         "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.frosinonetoday.it/sanita/ceccano-inaugurate-rems-ospedale-comunita-60-posti-letto-9-milioni-investimenti.html",
+      "titolo": "Ceccano, inaugurate Rems e Ospedale di Comunità: 60 posti letto e 8,9 milioni di investimenti",
+      "anteprima": "Doppia inaugurazione per la sanità in Ciociaria: il presidente della Regione Lazio Francesco Rocca ha aperto la nuova residenza “Augusto Tamburini” e la struttura territoriale di Borgo Santa Lucia. La prima avrà 40 posti letto, di cui 20 già…",
+      "data": "2026-12-09",
+      "testata": "frosinonetoday",
+      "testataNome": "Frosinone Today",
+      "logo": "img/testate/frosinonetoday.png",
+      "comuni": [
+        "ceccano"
       ]
     },
     {
