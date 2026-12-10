@@ -56,7 +56,7 @@
         (p.descrizione ? '<p class="dv-prod-desc">' + esc(p.descrizione) + '</p>' : '') +
         '<div class="dv-prod-foot">' +
           '<span class="dv-prod-price">' + esc(formatPrice(p.prezzo)) + '</span>' +
-          '<a class="dv-prod-btn" href="' + esc(whatsappHref(p)) + '" target="_blank" rel="noopener" aria-label="Richiedi info su ' + esc(p.nome) + ' su WhatsApp">' + WA_ICON + 'Richiedi info</a>' +
+          '<a class="dv-prod-btn" href="' + esc(whatsappHref(p)) + '" target="_blank" rel="noopener noreferrer" aria-label="Richiedi info su ' + esc(p.nome) + ' su WhatsApp">' + WA_ICON + 'Richiedi info</a>' +
         '</div>' +
       '</div>' +
     '</article>';

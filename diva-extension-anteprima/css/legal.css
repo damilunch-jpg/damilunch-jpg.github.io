@@ -1,0 +1,46 @@
+/* Footer legale (tutte le pagine) + stile pagine Privacy / Cookie. Colori: oro #CF923B, ardesia #425058. */
+footer.site-footer{background:#425058;color:#FAEAC2;padding:44px 7% 28px;display:grid;grid-template-columns:auto 1fr auto;gap:18px 44px;align-items:center;font-size:12px;line-height:1.8}
+footer.site-footer p{margin:0;color:#FAE2AE}
+footer.site-footer .footer-info strong{color:#FAEAC2;font-weight:700;letter-spacing:.04em}
+footer.site-footer .footer-links{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+footer.site-footer .footer-links a,footer.site-footer .footer-info a{color:#FAEAC2;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#CF923B}
+footer.site-footer a:hover,footer.site-footer a:focus-visible{color:#fff;text-decoration-color:#fff}
+footer.site-footer .footer-note{grid-column:1/-1;border-top:1px solid rgba(250,234,194,.25);padding-top:16px;font-size:11px;color:#FAE2AE}
+.piva-todo{background:rgba(207,146,59,.25);padding:0 5px;border-radius:2px}
+@media(max-width:750px){footer.site-footer{display:block;padding:36px 7% 26px}footer.site-footer .footer-info{margin-top:20px}footer.site-footer .footer-links{margin-top:14px;flex-direction:row;gap:22px;flex-wrap:wrap}footer.site-footer .footer-note{margin-top:20px}}
+
+/* Pagine legali */
+body.legal{margin:0;background:#f7f4ef;color:#282321;font-family:'DM Sans',sans-serif}
+body.legal a{color:inherit}
+body.legal header{height:86px;display:flex;align-items:center;justify-content:space-between;padding:0 7%;background:#faf8f4}
+body.legal .brand{display:inline-flex;align-items:center;flex:none}
+body.legal .brand img{display:block;width:76px;height:76px;object-fit:contain}
+body.legal .nav{display:flex;align-items:center;gap:32px;font-size:12px;letter-spacing:.06em}
+body.legal .nav a{text-decoration:none}
+body.legal .nav a:hover{text-decoration:underline}
+body.legal .nav .book{background:#425058;color:#FAEAC2;padding:16px 22px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none!important}
+body.legal footer.site-footer .brand{background:#faf8f4;border-radius:3px}
+body.legal footer.site-footer .brand img{width:100px;height:100px}
+.legal-hero{background:#425058;color:#FAEAC2;padding:64px 9% 52px}
+.legal-hero .eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:10px;font-weight:700;color:#CF923B}
+.legal-hero h1{font-family:'Playfair Display',serif;font-weight:400;line-height:1.1;font-size:clamp(36px,4.6vw,60px);margin:16px 0 10px}
+.legal-hero p{margin:0;color:#FAE2AE;font-size:14px}
+.legal-main{max-width:860px;margin:0 auto;padding:56px 7% 90px;font-size:15px;line-height:1.8;color:#3b3532}
+.legal-main h2{font-family:'Playfair Display',serif;font-weight:400;font-size:27px;line-height:1.2;color:#425058;margin:44px 0 10px;padding-top:22px;border-top:2px solid #CF923B}
+.legal-main h2:first-of-type{margin-top:0}
+.legal-main h3{font-size:15px;letter-spacing:.04em;margin:24px 0 4px;color:#425058}
+.legal-main p,.legal-main ul{margin:0 0 14px}
+.legal-main ul{padding-left:22px}
+.legal-main li{margin-bottom:6px}
+.legal-main a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:#CF923B}
+.legal-main a:hover{color:#425058}
+.legal-box{background:#faf8f5;border:1px solid #e6ddd4;border-left:4px solid #CF923B;padding:18px 22px;margin:0 0 22px}
+.legal-box p:last-child,.legal-box ul:last-child{margin-bottom:0}
+.table-wrap{overflow-x:auto;margin:0 0 20px;-webkit-overflow-scrolling:touch}
+.legal-main table{border-collapse:collapse;width:100%;min-width:560px;font-size:14px;line-height:1.6;background:#faf8f5}
+.legal-main th,.legal-main td{border:1px solid #dcd3cc;padding:10px 12px;text-align:left;vertical-align:top}
+.legal-main th{background:#425058;color:#FAEAC2;font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.legal-main code{background:#ece5dc;padding:1px 6px;border-radius:3px;font-size:13px}
+.legal-updated{font-size:13px;color:#6b625c}
+@media(max-width:750px){body.legal header{height:75px;padding:0 6%}body.legal .brand img{width:64px;height:64px}body.legal .nav a:not(.book){display:none}body.legal .nav .book{padding:13px}.legal-hero{padding:46px 7% 38px}.legal-main{padding:40px 7% 70px;font-size:14.5px}.legal-main h2{font-size:24px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
