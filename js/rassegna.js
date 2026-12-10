@@ -1,19 +1,19 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-10T05:12:24+01:00",
+  "aggiornato": "2026-12-10T20:45:38+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 4
+      "nuove": 2
     },
     {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 2
+      "nuove": 3
     },
     {
       "id": "ilcaffe",
@@ -25,7 +25,7 @@ window.M5S_RASSEGNA = {
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 3
+      "nuove": 4
     },
     {
       "id": "frosinonetoday",
@@ -35,6 +35,90 @@ window.M5S_RASSEGNA = {
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinacorriere.it/sermoneta-230-cittadini-allo-screening-dellaneurisma-dellorta-addominale1",
+      "titolo": "Sermoneta, 230 cittadini allo screening dell’aneurisma dell’orta addominale",
+      "anteprima": "Prosegue con risultati significativi il programma di prevenzione sanitaria promosso dall’amministrazione comunale di Sermoneta, guidata dal sindaco Giuseppina Giovannoli. Nell’ambito del progetto “Sermoneta in Salute”, si è tenuto un nuovo…",
+      "data": "2026-12-10",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "sermoneta"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/10/prima-laggressione-in-famiglia-poi-quella-al-comandante-dei-carabinieri-arrestato",
+      "titolo": "Prima l’aggressione in famiglia, poi quella al comandante dei carabinieri: arrestato",
+      "anteprima": "Nella notte tra domenica e lunedì, a Cori, i carabinieri della Stazione locale e i colleghi di Norma hanno arrestato in flagranza di reato un 38enne del posto: già noto alle forze di polizia, è accusato dei reati di resistenza e lesioni a pubblico…",
+      "data": "2026-12-10",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "cori"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/10/morte-del-14enne-paolo-mendico-indagati-preside-e-due-docenti",
+      "titolo": "Morte del 14enne Paolo Mendico, indagati preside e due docenti",
+      "anteprima": "Tre persone indagate per la morte di Paolo Mendico, il 14enne sancosimese che si tolse la vita in casa l’11 settembre del 2025, proprio poco prima dell’inizio del nuovo anno scolastico presso la sede distaccata di Santi Cosma e Damiano…",
+      "data": "2026-12-10",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/cisterna-volley-la-carica-di-magalini-a-monza-vittoria-di-squadra-ora-sotto-con-cuneo",
+      "titolo": "Cisterna Volley, la carica di Magalini: A Monza vittoria di squadra, ora sotto con Cuneo”",
+      "anteprima": "Il colpaccio esterno conquistato due giorni fa sul campo dell’Opiquad Arena di Monza ha rilanciato le ambizioni e l’entusiasmo in casa Cisterna Volley. Grazie al terzo successo stagionale, il secondo lontano dalle mura amiche, la formazione pontina…",
+      "data": "2026-12-10",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/centro-sportivo-di-via-cisterna-via-libera-alla-riqualificazione",
+      "titolo": "Centro sportivo di via Cisterna, via libera alla riqualificazione",
+      "anteprima": "Un investimento di oltre 1,2 milioni di euro interamente a carico dei privati per riqualificare il centro sportivo comunale di via Cisterna, nel quartiere R6. La Giunta comunale di Latina ha approvato la dichiarazione di pubblico interesse della…",
+      "data": "2026-12-10",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.frosinonetoday.it/eventi/cultura/ceccano-gaia-di-veronica-si-aggiudica-l-assegno-di-ricerca-sulla-storia-della-citta.html",
+      "titolo": "Ceccano, Gaia Di Veronica si aggiudica l’assegno di ricerca sulla storia della città",
+      "anteprima": "La vincitrice di “Storia in cammino” è stata decretata nella cerimonia voluta dall’Amministrazione Querqui per rendere onore a tutti e cinque i ricercatori partecipanti.",
+      "data": "2026-12-10",
+      "testata": "frosinonetoday",
+      "testataNome": "Frosinone Today",
+      "logo": "img/testate/frosinonetoday.png",
+      "comuni": [
+        "ceccano"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/aurora-livoli-udienza-preliminare-genitori-killer.html",
+      "titolo": "Aurora Livoli, la disperazione dei genitori davanti al killer: \"Ero a due metri da chi ha massacrato mia figlia”",
+      "anteprima": "Udienza preliminare per l’omicidio della ragazza di 19 anni che viveva a Monte San Biagio e uccisa a Milano. L'avvocato della famiglia annuncia che potrebbe ricorrere alla Corte europea: \"Doveva essere espulso\"",
+      "data": "2026-12-10",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "monte-san-biagio"
+      ]
+    },
     {
       "url": "https://www.latinatoday.it/cronaca/aggressione-comandante-carabinieri-cori-arresto.html",
       "titolo": "Una furia in caserma, aggredisce il comandante dei carabinieri",
