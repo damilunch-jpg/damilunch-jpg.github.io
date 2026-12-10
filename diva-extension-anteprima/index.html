@@ -79,8 +79,15 @@ body.dv-lb-open{overflow:hidden}
 /* v4 — Galleria: elemento grande in primo piano + striscia orizzontale di miniature */
 .gallery-grid{display:block}
 .gallery-featured{width:min(379px,100%);margin:40px auto 0}
-.gallery-feature-frame{position:relative;aspect-ratio:4/5;background:#eee6df;overflow:hidden}
+.gallery-feature-frame{position:relative;aspect-ratio:4/5;background:#eee6df;overflow:hidden;touch-action:pan-y}
+/* v4.1 — swipe sull'elemento grande */
+.gallery-feature-frame.is-dragging>.gallery-feature-media{transition:none}
+.gallery-feature-media img,.gallery-feature-media video{-webkit-user-drag:none;user-select:none}
+@media(min-width:751px){.gallery-feature-frame{cursor:grab}.gallery-feature-frame.is-dragging{cursor:grabbing}}
 .gallery-feature-media,.gallery-feature-media picture{display:block;width:100%;height:100%}
+.gallery-feature-frame>.gallery-feature-next{position:absolute;inset:0;z-index:0;pointer-events:none;transition:transform .28s ease}
+.gallery-feature-frame>.gallery-feature-media:not(.gallery-feature-next){position:relative;z-index:1;transition:transform .28s ease}
+.gallery-feature-open{z-index:1}
 .gallery-feature-media img,.gallery-feature-media video{display:block;width:100%;height:100%;object-fit:cover;background:#eee6df}
 .gallery-feature-open{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:transparent;cursor:zoom-in}
 .gallery-feature-open[hidden]{display:none}
@@ -116,7 +123,7 @@ body.dv-lb-open{overflow:hidden}
 .gallery-featured{margin-top:20px}
 .gallery-feature-caption{margin-top:10px}
 }
-@media(prefers-reduced-motion:reduce){.gallery-thumb{transition:none}}
+@media(prefers-reduced-motion:reduce){.gallery-thumb{transition:none}.gallery-feature-frame>.gallery-feature-media,.gallery-feature-frame>.gallery-feature-media:not(.gallery-feature-next){transition:none}}
 </style>
 <!-- ===== NEGOZIO-START: foglio di stile del negozio ===== -->
 <link rel="stylesheet" href="css/negozio.css">
@@ -200,6 +207,9 @@ function posterFor(item){
   const webpOk=item.posterWebp&&document.createElement('canvas').toDataURL('image/webp').indexOf('data:image/webp')===0;
   return (webpOk?item.posterWebp:item.poster)||item.poster||'';
 }
+const featNext=featMedia.cloneNode(false);featNext.className='gallery-feature-media gallery-feature-next';featNext.setAttribute('aria-hidden','true');
+featFrame.insertBefore(featNext,featMedia);
+const preloadedFull=new Set();
 galleryMedia.forEach((item,idx)=>{
   galleryEntries.push(item);
   const b=document.createElement('button');b.type='button';b.className='gallery-thumb'+(item.type==='video'?' is-video':'');
@@ -235,6 +245,9 @@ function selectFeatured(i,fromKeyboard){
   if(i===featIndex)return;
   featIndex=i;const item=galleryEntries[i];
   if(featVideo){featVideo.pause();featVideo=null}
+  const pv=featNext.querySelector('video');if(pv)pv.pause();
+  featNext.innerHTML='';featNext.style.transform='';featMedia.style.transform='';
+  featFrame.classList.remove('is-dragging','is-settling');
   featMedia.innerHTML='';
   const label=(item.type==='video'?'Apri il video a schermo intero: ':'Ingrandisci la foto: ')+item.alt.replace(/^Video:\s*/,'');
   featOpen.setAttribute('aria-label',label);featExpand.setAttribute('aria-label','Apri a schermo intero: '+item.alt.replace(/^Video:\s*/,''));
@@ -283,6 +296,126 @@ if('IntersectionObserver' in window){
 }else{galleryVisible=true}
 document.addEventListener('visibilitychange',syncFeaturedVideo);
 selectFeatured(0,false);updateStripNav();
+
+// v4.1 — Swipe orizzontale (dito o mouse) sull'elemento grande: a sinistra = successivo, a destra = precedente. Agli estremi si riparte dall'altro capo.
+// Movimenti soprattutto verticali: ignorati, la pagina scorre normalmente (touch-action: pan-y sul riquadro).
+(function(){
+  const THRESH=40, LOCK=8, VIDEO_CONTROLS_H=56;
+  const n=galleryEntries.length;
+  let pid=null,sx=0,sy=0,axis=null,dragDir=0,suppressClick=false,suppressTimer=null,animToken=0;
+  function webpSupported(){return document.createElement('canvas').toDataURL('image/webp').indexOf('data:image/webp')===0}
+  function preload(i){
+    const it=galleryEntries[(i+n)%n];if(!it||it.type!=='image')return;
+    const url=(webpSupported()&&it.fullWebp)?it.fullWebp:(it.full||it.src);
+    if(preloadedFull.has(url))return;preloadedFull.add(url);const im=new Image();im.decoding='async';im.src=url;
+  }
+  function fillPreview(dir){
+    const it=galleryEntries[(featIndex+dir+n)%n];
+    featNext.innerHTML='';
+    if(it.type==='video'){
+      const v=document.createElement('video');v.muted=true;v.defaultMuted=true;v.playsInline=true;v.setAttribute('playsinline','');v.preload='none';v.poster=posterFor(it);v.tabIndex=-1;
+      featNext.appendChild(v);
+    }else{
+      featNext.appendChild(pictureFor(it.full||it.src,it.fullWebp,'',false));
+    }
+    dragDir=dir;
+  }
+  function place(dx){
+    const w=featFrame.clientWidth;
+    featMedia.style.transform='translateX('+dx+'px)';
+    featNext.style.transform='translateX('+(dx+(dragDir>0?w:-w))+'px)';
+  }
+  function resetLayers(){
+    const pv=featNext.querySelector('video');if(pv)pv.pause();
+    featNext.innerHTML='';featNext.style.transform='';featMedia.style.transform='';
+    featFrame.classList.remove('is-dragging','is-settling');
+  }
+  // Scorre il nuovo elemento in posizione (nessuna animazione con prefers-reduced-motion).
+  function animateCommit(dir,startDx,viaDrag){
+    const token=++animToken;
+    selectFeatured(featIndex+dir,false);
+    if(reduceMotion.matches){resetLayers();return}
+    const w=featFrame.clientWidth;
+    featMedia.style.transition='none';
+    featMedia.style.transform='translateX('+(startDx+(viaDrag?(dir>0?w:-w):0))+'px)';
+    void featMedia.offsetWidth;
+    featMedia.style.transition='';
+    featFrame.classList.add('is-settling');
+    requestAnimationFrame(()=>{featMedia.style.transform='translateX(0)'});
+    const done=()=>{if(token!==animToken)return;featMedia.style.transform='';featFrame.classList.remove('is-settling')};
+    featMedia.addEventListener('transitionend',done,{once:true});
+    setTimeout(done,500);
+  }
+  function snapBack(){
+    featFrame.classList.remove('is-dragging');
+    if(reduceMotion.matches){resetLayers();return}
+    featFrame.classList.add('is-settling');
+    featMedia.style.transform='translateX(0)';
+    const w=featFrame.clientWidth;featNext.style.transform='translateX('+(dragDir>0?w:-w)+'px)';
+    setTimeout(resetLayers,320);
+  }
+  function onDown(e){
+    if(pid!==null)return;
+    if(e.pointerType==='mouse'&&e.button!==0)return;
+    if(e.target.closest('.gallery-feature-expand'))return;
+    if(lb&&!lb.hidden)return;
+    // Video: nella fascia dei controlli nativi il gesto resta al lettore.
+    if(featVideo){const r=featFrame.getBoundingClientRect();if(e.clientY>r.bottom-VIDEO_CONTROLS_H)return}
+    pid=e.pointerId;sx=e.clientX;sy=e.clientY;axis=null;
+  }
+  function onMove(e){
+    if(e.pointerId!==pid)return;
+    const dx=e.clientX-sx,dy=e.clientY-sy;
+    if(axis===null){
+      if(Math.abs(dx)<LOCK&&Math.abs(dy)<LOCK)return;
+      axis=Math.abs(dx)>Math.abs(dy)?'x':'y';
+      if(axis==='x'){
+        featFrame.classList.add('is-dragging');
+        if(e.pointerType==='mouse'){try{featFrame.setPointerCapture(pid)}catch(err){}}
+      }
+    }
+    if(axis!=='x')return;
+    const dir=dx<0?1:-1;
+    if(dir!==dragDir||!featNext.firstChild)fillPreview(dir);
+    place(dx);
+  }
+  function onUp(e){
+    if(e.pointerId!==pid)return;
+    pid=null;
+    const dx=e.clientX-sx,dy=e.clientY-sy;
+    if(axis!=='x'){axis=null;return}
+    axis=null;
+    if(Math.abs(dx)>=LOCK){suppressClick=true;clearTimeout(suppressTimer);suppressTimer=setTimeout(()=>{suppressClick=false},400)}
+    if(Math.abs(dx)>=THRESH&&Math.abs(dx)>Math.abs(dy)){
+      const dir=dx<0?1:-1;
+      if(featVideo)featVideo.pause();
+      animateCommit(dir,dx,true);
+    }else{
+      snapBack();
+    }
+  }
+  function onCancel(e){
+    if(e.pointerId!==pid)return;
+    pid=null;suppressClick=false;
+    if(axis==='x')snapBack();
+    axis=null;
+  }
+  featFrame.addEventListener('pointerdown',onDown);
+  featFrame.addEventListener('pointermove',onMove);
+  featFrame.addEventListener('pointerup',onUp);
+  featFrame.addEventListener('pointercancel',onCancel);
+  // Uno swipe non deve diventare un tocco (niente lightbox, niente pausa/play del video).
+  featFrame.addEventListener('click',e=>{
+    if(!suppressClick)return;
+    if(e.target.closest('.gallery-feature-expand'))return;
+    suppressClick=false;e.preventDefault();e.stopPropagation();
+  },true);
+  featFrame.addEventListener('dragstart',e=>e.preventDefault());
+  // Precarica le immagini grandi vicine quando la galleria si avvicina allo schermo, per uno swipe fluido.
+  if('IntersectionObserver' in window){
+    new IntersectionObserver((es,obs)=>{if(es[0].isIntersecting){preload(featIndex+1);preload(featIndex-1);obs.disconnect()}},{rootMargin:'300px 0px'}).observe(featFrame);
+  }
+})();
 
 // Lightbox leggero per foto e video della galleria (frecce, Esc, swipe).
 let lb=null,lbIndex=0,lbOpener=null;
