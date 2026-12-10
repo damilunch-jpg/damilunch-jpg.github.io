@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-10T14:27:16+01:00",
+  "aggiornato": "2026-12-10T16:38:43+01:00",
   "comuni": {
     "cori": {
       "ok": true,
@@ -444,7 +444,7 @@
       "esito": "errore",
       "errore": "Il portale dell'albo segnala una manutenzione in corso",
       "fonte": "https://servizionline.comune.sonnino.latina.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201895",
-      "aggiornato": "2026-12-10T14:27:16+01:00",
+      "aggiornato": "2026-12-10T16:38:43+01:00",
       "atti": []
     },
     "roccagorga": {
@@ -671,7 +671,7 @@
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059016/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059016",
-      "aggiornato": "2026-12-10T14:27:03+01:00",
+      "aggiornato": "2026-12-10T16:38:36+01:00",
       "atti": [
         {
           "titolo": "PROCEDURA APERTA PER L'AFFIDAMENTO IN CONCESSIONE DEL SERVIZIO DI ILLUMINAZIONE VOTIVA NEL CIMITERO COMUNALE PER LA DURATA DI NOVE ANNI - PERIODO 01/01/2027 - 31/12/2035 - CUP H74H26000220004 DETERMINAZIONE DI INDIZIONE E APPROVAZIONE ATTI DI GARA - Annul...",
@@ -729,7 +729,7 @@
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059005",
-      "aggiornato": "2026-12-10T14:25:33+01:00",
+      "aggiornato": "2026-12-10T16:37:07+01:00",
       "atti": [
         {
           "titolo": "ISTITUZIONE STALLO DI SOSTA E FERMATA RISERVATO AGLI SCUOLABUS IN VIA DEI RANGERS, ANTISTANTE IL PLESSO SCOLASTICO \"ISOLABELLA\" - I.C LEONE CAETANI.",
@@ -787,7 +787,7 @@
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059028/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059028",
-      "aggiornato": "2026-12-10T14:25:33+01:00",
+      "aggiornato": "2026-12-10T16:37:07+01:00",
       "atti": [
         {
           "titolo": "Regolamentazione temporanea della circolazione stradale in via Corradini, via Cavour e via Roma per l'esecuzione di interventi urgenti di riparazione della rete idrica e il conseguente ripristino della sede stradale in via Corradini.",
@@ -929,7 +929,7 @@
       "esito": "errore",
       "errore": "Fonte non raggiungibile: il sito non ha risposto in tempo",
       "fonte": "https://www.halleyweb.com/c059019/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059019",
-      "aggiornato": "2026-12-10T14:27:03+01:00",
+      "aggiornato": "2026-12-10T16:38:36+01:00",
       "atti": [
         {
           "titolo": "Regolamentazione provvisoria della circolazione veicolare in Via Consolare, nel tratto compreso dall'intersezione con Via Zaccaleoni e l'intersezione con Via Gaetano Ferraioli, dal 9 al 27 Dicembre 2026.",
@@ -1227,7 +1227,7 @@
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.comunedisermoneta.it/c059027/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-10T14:27:03+01:00",
+      "aggiornato": "2026-12-10T16:38:36+01:00",
       "atti": [
         {
           "titolo": "Indagine di mercato preliminare finalizzata all'affidamento diretto ai sensi dell'art. 50 c. 1 lett. b) del D. Lg n. 36/2023 per il \"Servizio di monitoraggio, razionalizzazione e contabilizzazione dei costi e dei consumi relativi alle forniture di energia elettrica, acqua e gas del Comune di Sermoneta per il triennio 2027-2029. Approvazione dell'avviso pubblico e istanza di partecipazione",
@@ -1341,7 +1341,7 @@
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-10T14:27:03+01:00",
+      "aggiornato": "2026-12-10T16:38:36+01:00",
       "atti": [
         {
           "titolo": "Lavori di realizzazione di micronido comunale al piano terra di immobile già destinato a scuola dell'infanzia - \"Scuola statale dell'infanzia Maestra Raffaela Marchetti - Boschetto - Linea d'intervento B\" - CUP C42B25000050002 - CIG BB0F9DB4C4. Approvazione della contabilità relativa al SAL n. 2 e determinazioni conseguenti in ordine al Certificato di pagamento n. 2.",
