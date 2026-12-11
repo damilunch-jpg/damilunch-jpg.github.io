@@ -1,13 +1,13 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-10T20:45:38+01:00",
+  "aggiornato": "2026-12-11T11:18:09+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 2
+      "nuove": 1
     },
     {
       "id": "latinacorriere",
@@ -35,6 +35,30 @@ window.M5S_RASSEGNA = {
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinacorriere.it/sonnino-sette-mesi-senza-verita-per-erica-sit-in-il-15-dicembre",
+      "titolo": "Sonnino, sette mesi senza verità per Erica: sit-in il 15 dicembre",
+      "anteprima": "Sette mesi senza risposte. Sette mesi in cui una famiglia, e un’intera comunità, aspettano di capire cosa sia successo a Erica Carroccia. La maestra di scuola elementare di Sonnino, trentenne, è morta il 13 maggio, dodici ore dopo aver dato alla…",
+      "data": "2026-12-11",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "sonnino"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/11/latina-riqualificazione-del-centro-sportivo-di-r6-la-giunta-approva-il-pubblico-interesse-della-proposta-privata",
+      "titolo": "Latina, riqualificazione del centro sportivo di R6: la Giunta approva il pubblico interesse della proposta privata",
+      "anteprima": "La riqualificazione del centro sportivo comunale di via Cisterna, nel quartiere R6, entra in una nuova fase amministrativa. La Giunta comunale ha approvato la dichiarazione di pubblico interesse della proposta avanzata dalla Asd Nuovo Latina per il…",
+      "data": "2026-12-11",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
     {
       "url": "https://www.latinacorriere.it/sermoneta-230-cittadini-allo-screening-dellaneurisma-dellorta-addominale1",
       "titolo": "Sermoneta, 230 cittadini allo screening dell’aneurisma dell’orta addominale",
@@ -105,6 +129,18 @@ window.M5S_RASSEGNA = {
       "logo": "img/testate/frosinonetoday.png",
       "comuni": [
         "ceccano"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/10/bomba-di-guerra-alla-stazione-venerdi-la-rimozione-nessun-blocco-del-traffico-viario-e-ferroviario",
+      "titolo": "Bomba di guerra alla stazione, venerdì la rimozione: nessun blocco del traffico viario e ferroviario",
+      "anteprima": "L’intervento di bonifica dell’ordigno bellico dissotterrato il 26 novembre alla stazione di Monte San Biagio, nel corso dei lavori per il parcheggio affacciato sull’Appia, circostanza che aveva bloccato per mezza giornata la circolazione…",
+      "data": "2026-12-10",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "monte-san-biagio"
       ]
     },
     {
