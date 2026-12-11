@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-10T00:14:43+01:00",
+  "aggiornato": "2026-12-11T02:18:07+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -16,6 +16,16 @@
     }
   ],
   "voci": [
+    {
+      "url": "https://www.movimento5stelle.eu/torna-giocattoli-in-movimento-dal-10-dicembre-al-10-gennaio-facciamo-girare-la-gioia",
+      "titolo": "Torna Giocattoli in Movimento: dal 10 dicembre al 10 gennaio facciamo girare la gioia!",
+      "anteprima": "Ci siamo! L’appuntamento più atteso delle feste è tornato! Da giovedì 10 dicembre a domenica 10 gennaio riparte in tutta Italia Giocattoli in Movimento, l’iniziativa che dal 2009 trasforma i giochi dimenticati in nuovi sorrisi. Peluche che…",
+      "data": "2026-12-10",
+      "fonte": "nazionale",
+      "fonteNome": "Movimento 5 Stelle",
+      "etichetta": "Dal Nazionale",
+      "logo": "img/m5s/movimento5stelle.png"
+    },
     {
       "url": "https://www.movimento5stelle.eu/unite-lab-dare-spazio-alle-idee-forza-alle-ambizioni",
       "titolo": "UNITE Lab. Dare spazio alle idee, forza alle ambizioni",
