@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_albo.py. Elenco degli atti letti dagli albi pretori. */
 window.M5S_ALBO = {
-  "aggiornato": "2026-12-12T16:48:32+01:00",
+  "aggiornato": "2026-12-12T18:51:01+01:00",
   "comuni": {
     "cori": {
       "ok": true,
@@ -445,7 +445,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Il portale dell'albo segnala una manutenzione in corso",
       "fonte": "https://servizionline.comune.sonnino.latina.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201895",
-      "aggiornato": "2026-12-12T16:48:32+01:00",
+      "aggiornato": "2026-12-12T18:51:01+01:00",
       "atti": []
     },
     "roccagorga": {
@@ -672,7 +672,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059016/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059016",
-      "aggiornato": "2026-12-12T16:48:21+01:00",
+      "aggiornato": "2026-12-12T18:50:49+01:00",
       "atti": [
         {
           "titolo": "PIANO NAZIONALE DI RIPRESA E RESILIENZA (PNRR) - MISSIONE 4 \"Istruzione e Ricerca\" COMPONENTE 1 \"Potenziamento dell'offerta dei servizi all'istruzione: dagli asili nido all'università\" INVESTIMENTO 5 \"Student Housing Fund\" Riforma 1.7 \"Alloggi per gli stu...",
@@ -730,7 +730,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059005",
-      "aggiornato": "2026-12-12T16:46:53+01:00",
+      "aggiornato": "2026-12-12T18:49:18+01:00",
       "atti": [
         {
           "titolo": "Contributo L. 145/2029 annualità 2023 - Medie opere Realizzazione dei lavori di mitigazione idraulica e riqualificazione tratto urbano \"Fosso Cisterna 2° stralcio\" CUP C58B22000150001 CIG B4D4874754. Integrazione impegno fondo incentivante e liquidazione(2° fase).",
@@ -788,7 +788,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059028/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059028",
-      "aggiornato": "2026-12-12T16:46:53+01:00",
+      "aggiornato": "2026-12-12T18:49:18+01:00",
       "atti": [
         {
           "titolo": "Collocamento a riposo con diritto alla pensione di vecchiaia con decorrenza 01.01.2027 del dipendente C.L",
@@ -937,7 +937,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile: il sito non ha risposto in tempo",
       "fonte": "https://www.halleyweb.com/c059019/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059019",
-      "aggiornato": "2026-12-12T16:48:21+01:00",
+      "aggiornato": "2026-12-12T18:50:49+01:00",
       "atti": [
         {
           "titolo": "Regolamentazione provvisoria della circolazione, dalle ore 8:00 alle ore 13:00 e comunque fino ad ultimazione delle operazioni di taglio dell'erba, per i giorni 14,15,17 e 18 Dicembre 2026, in varie strade del centro urbano.",
@@ -1235,7 +1235,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.comunedisermoneta.it/c059027/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-12T16:48:21+01:00",
+      "aggiornato": "2026-12-12T18:50:49+01:00",
       "atti": [
         {
           "titolo": "Istituzione temporanea del divieto di sosta su area Parcheggio Stazione F.F.S. per i giorni 14, 15, 16 e 28 dicembre 2026 dalle ore 07:00 sino al termine lavori - Taglio erba e spazzamento meccanico",
@@ -1349,7 +1349,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-12T16:48:21+01:00",
+      "aggiornato": "2026-12-12T18:50:49+01:00",
       "atti": [
         {
           "titolo": "Istituzione di Divieto di Sosta e di Transito per svolgimento dell'evento \"NATALE A ROCCA MASSIMA\" in programma dall'8/12/2026 al 6/1/2027, organizzato dal Comune di Rocca Massima in collaborazione con le associazioni culturali del territorio",
