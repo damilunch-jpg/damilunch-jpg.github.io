@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_m5s.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_UFFICIALE = {
-  "aggiornato": "2026-12-11T02:18:07+01:00",
+  "aggiornato": "2026-12-13T00:51:19+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -17,6 +17,16 @@ window.M5S_UFFICIALE = {
     }
   ],
   "voci": [
+    {
+      "url": "https://www.movimento5stelle.eu/ecco-il-calendario-dei-disastri-del-governo-meloni%f0%9f%8e%84",
+      "titolo": "Ecco il calendario dei disastri del Governo Meloni🎄",
+      "anteprima": "Oggi il Presidente Conte, ospite ad Atreju, la kermesse di Fratelli d’Italia, ha consegnato ai padroni di casa un pacco natalizio dal contenuto speciale: un calendario che ripercorre, mese dopo mese, i disastri del Governo Meloni. Un regalo…",
+      "data": "2026-12-12",
+      "fonte": "nazionale",
+      "fonteNome": "Movimento 5 Stelle",
+      "etichetta": "Dal Nazionale",
+      "logo": "img/m5s/movimento5stelle.png"
+    },
     {
       "url": "https://www.movimento5stelle.eu/torna-giocattoli-in-movimento-dal-10-dicembre-al-10-gennaio-facciamo-girare-la-gioia",
       "titolo": "Torna Giocattoli in Movimento: dal 10 dicembre al 10 gennaio facciamo girare la gioia!",
