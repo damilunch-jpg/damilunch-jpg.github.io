@@ -1,13 +1,13 @@
 /* Generato da scripts/sync_albo.py. Elenco degli atti letti dagli albi pretori. */
 window.M5S_ALBO = {
-  "aggiornato": "2026-12-11T20:06:19+01:00",
+  "aggiornato": "2026-12-12T13:15:11+01:00",
   "comuni": {
     "cori": {
       "ok": true,
       "esito": "atti",
       "errore": "",
       "fonte": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1233954",
-      "aggiornato": "2026-12-11T13:26:43+01:00",
+      "aggiornato": "2026-12-12T13:10:27+01:00",
       "atti": [
         {
           "titolo": "VARIAZIONI COLTURALI AGEA - ANNO 2026 - RICHIESTA PUBBLICIZZAZIONE ELENCHI DEL COMUNE DI CORI (D003) [D.L. 262/2006 E S.M.I.]",
@@ -122,6 +122,13 @@ window.M5S_ALBO = {
           "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1233954&w3cbt=S&StwEvent=91000302&IdMePubblica=8701"
         },
         {
+          "titolo": "LIQUIDAZIONE 8 CONTRIBUTI ECONOMICI INDIGENTI (DETERMINA/2026/1100/11-12-2026)(AREA 2 - WELFARE - 296)",
+          "data": "2026-12-11",
+          "tipo": "Determinazioni",
+          "numero": "1492/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1233954&w3cbt=S&StwEvent=91000302&IdMePubblica=8722"
+        },
+        {
           "titolo": "IMPEGNO PER LAVAGGIO E SANIFICAZIONE AUTOVETTURE DI SERVIZIO (DETERMINA/2026/1075/10-12-2026)(AREA 3- POLIZIA MUNICIPALE - 139)",
           "data": "2026-12-11",
           "tipo": "Determinazioni",
@@ -211,13 +218,6 @@ window.M5S_ALBO = {
           "tipo": "Determinazioni",
           "numero": "1475/2026",
           "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1233954&w3cbt=S&StwEvent=91000302&IdMePubblica=8705"
-        },
-        {
-          "titolo": "CONVOCAZIONE CONSIGLIO COMUNALE",
-          "data": "2026-12-10",
-          "tipo": "Convocazioni del consiglio comunale",
-          "numero": "1462/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1233954&w3cbt=S&StwEvent=91000302&IdMePubblica=8692"
         }
       ]
     },
@@ -226,7 +226,7 @@ window.M5S_ALBO = {
       "esito": "atti",
       "errore": "",
       "fonte": "https://servizionline.comune.bassiano.lt.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200145",
-      "aggiornato": "2026-12-11T13:30:11+01:00",
+      "aggiornato": "2026-12-12T13:10:55+01:00",
       "atti": [
         {
           "titolo": "VARIAZIONI COLTURALI AGEA - ANNO 2026 - RICHIESTA PUBBLICIZZAZIONE ELENCHI DEL COMUNE DI BASSIANO (A707) [D.L. 262/2006 E S.M.I.] (PROT. A/2026/7716/26-11-2026)",
@@ -445,7 +445,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Il portale dell'albo segnala una manutenzione in corso",
       "fonte": "https://servizionline.comune.sonnino.latina.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201895",
-      "aggiornato": "2026-12-11T20:06:19+01:00",
+      "aggiornato": "2026-12-12T13:15:11+01:00",
       "atti": []
     },
     "roccagorga": {
@@ -453,7 +453,7 @@ window.M5S_ALBO = {
       "esito": "atti",
       "errore": "",
       "fonte": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_roccagorga/",
-      "aggiornato": "2026-12-11T13:35:00+01:00",
+      "aggiornato": "2026-12-12T13:13:43+01:00",
       "atti": [
         {
           "titolo": "ORDINANZA nr. 63 AREA VIGILANZA AVENTE AD OGGETTO NUOVA REGOLAMENTAZIONE TEMPORANEA DELLA CIRCOLAZIONE STRADALE IN PIAZZA VI GENNAIO AREA ANTISTANTE “LA RIFOLTA” IN DATA 13.12.2026.",
@@ -668,11 +668,11 @@ window.M5S_ALBO = {
       ]
     },
     "norma": {
-      "ok": true,
-      "esito": "atti",
-      "errore": "",
+      "ok": false,
+      "esito": "errore",
+      "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059016/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059016",
-      "aggiornato": "2026-12-11T13:30:45+01:00",
+      "aggiornato": "2026-12-12T13:10:55+01:00",
       "atti": [
         {
           "titolo": "PIANO NAZIONALE DI RIPRESA E RESILIENZA (PNRR) - MISSIONE 4 \"Istruzione e Ricerca\" COMPONENTE 1 \"Potenziamento dell'offerta dei servizi all'istruzione: dagli asili nido all'università\" INVESTIMENTO 5 \"Student Housing Fund\" Riforma 1.7 \"Alloggi per gli stu...",
@@ -726,11 +726,11 @@ window.M5S_ALBO = {
       ]
     },
     "cisterna-di-latina": {
-      "ok": true,
-      "esito": "atti",
-      "errore": "",
+      "ok": false,
+      "esito": "errore",
+      "errore": "Fonte non raggiungibile",
       "fonte": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059005",
-      "aggiornato": "2026-12-11T12:54:55+01:00",
+      "aggiornato": "2026-12-12T13:03:14+01:00",
       "atti": [
         {
           "titolo": "Contributo L. 145/2029 annualità 2023 - Medie opere Realizzazione dei lavori di mitigazione idraulica e riqualificazione tratto urbano \"Fosso Cisterna 2° stralcio\" CUP C58B22000150001 CIG B4D4874754. Integrazione impegno fondo incentivante e liquidazione(2° fase).",
@@ -784,11 +784,11 @@ window.M5S_ALBO = {
       ]
     },
     "sezze": {
-      "ok": true,
-      "esito": "atti",
-      "errore": "",
+      "ok": false,
+      "esito": "errore",
+      "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059028/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059028",
-      "aggiornato": "2026-12-11T12:54:22+01:00",
+      "aggiornato": "2026-12-12T13:03:14+01:00",
       "atti": [
         {
           "titolo": "Collocamento a riposo con diritto alla pensione di vecchiaia con decorrenza 01.01.2027 del dipendente C.L",
@@ -933,11 +933,11 @@ window.M5S_ALBO = {
       ]
     },
     "priverno": {
-      "ok": true,
-      "esito": "atti",
-      "errore": "",
+      "ok": false,
+      "esito": "errore",
+      "errore": "Fonte non raggiungibile: il sito non ha risposto in tempo",
       "fonte": "https://www.halleyweb.com/c059019/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059019",
-      "aggiornato": "2026-12-11T13:03:01+01:00",
+      "aggiornato": "2026-12-12T13:04:45+01:00",
       "atti": [
         {
           "titolo": "Regolamentazione provvisoria della circolazione, dalle ore 8:00 alle ore 13:00 e comunque fino ad ultimazione delle operazioni di taglio dell'erba, per i giorni 14,15,17 e 18 Dicembre 2026, in varie strade del centro urbano.",
@@ -1016,7 +1016,7 @@ window.M5S_ALBO = {
       "esito": "atti",
       "errore": "",
       "fonte": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00034611",
-      "aggiornato": "2026-12-11T13:09:09+01:00",
+      "aggiornato": "2026-12-12T13:09:26+01:00",
       "atti": [
         {
           "titolo": "MISURE: 1.2 - ABILITAZIONE AL CLOUD - COMUNI - APRILE 2022 - 1.3.1 -PDND - ANNCSU - COMUNI - MAGGIO 2025 - 1.3.1 - PDND - COMUNI -OTTOBRE 2022 - 1.4.1 - ESPERIENZA DEL CITTADINO - COMUNI - SETTEMBRE2022 - 1.4.3 - APP IO - COMUNI - APRILE 2022 - 1.4.3 - APP IO - COMUNI -MAGGIO 2025 - 1.4.3 - PAGOPA - COMUNI - APRILE 2022 - 1.4.4 - ANPRANSC - COMUNI - LUGLIO 2024 - 1.4.4 - SPID CIE - COMUNI - APRILE 2022 -1.4.5 - NOTIFICHE DIGITALI - COMUNI - SETTEMBRE 2022, FINANZIATIDALL'UNIONE EUROPEA NEL CONTE",
@@ -1231,11 +1231,11 @@ window.M5S_ALBO = {
       ]
     },
     "sermoneta": {
-      "ok": true,
-      "esito": "atti",
-      "errore": "",
+      "ok": false,
+      "esito": "errore",
+      "errore": "Fonte non raggiungibile",
       "fonte": "https://www.comunedisermoneta.it/c059027/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-11T13:32:09+01:00",
+      "aggiornato": "2026-12-12T13:11:14+01:00",
       "atti": [
         {
           "titolo": "Istituzione temporanea del divieto di sosta su area Parcheggio Stazione F.F.S. per i giorni 14, 15, 16 e 28 dicembre 2026 dalle ore 07:00 sino al termine lavori - Taglio erba e spazzamento meccanico",
@@ -1345,11 +1345,11 @@ window.M5S_ALBO = {
       ]
     },
     "rocca-massima": {
-      "ok": true,
-      "esito": "atti",
-      "errore": "",
+      "ok": false,
+      "esito": "errore",
+      "errore": "Fonte non raggiungibile",
       "fonte": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-11T13:32:41+01:00",
+      "aggiornato": "2026-12-12T13:11:14+01:00",
       "atti": [
         {
           "titolo": "Istituzione di Divieto di Sosta e di Transito per svolgimento dell'evento \"NATALE A ROCCA MASSIMA\" in programma dall'8/12/2026 al 6/1/2027, organizzato dal Comune di Rocca Massima in collaborazione con le associazioni culturali del territorio",
@@ -1407,7 +1407,7 @@ window.M5S_ALBO = {
       "esito": "atti",
       "errore": "",
       "fonte": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597",
-      "aggiornato": "2026-12-11T13:44:12+01:00",
+      "aggiornato": "2026-12-12T13:14:58+01:00",
       "atti": [
         {
           "titolo": "PR FESR LAZIO \"2021-2027\". INTERVENTI EFFICIENZA ENERGETICA E REALIZZAZIONE SISTEMI PRODUZIONE ENERGIA FONTI RINNOVABILI SCUOLA \"GAETANO LATINI\" COMUNE CECCANO. CUP: B84D25000780008. CIG: BE322987F3. PRESA D'ATTO DETERMINAZIONE A CONTRARRE DEL R.U.P. N. 1335 DEL 28.11.2026, APPROVAZIONE ATTI GARA ED INDIZIONE PROCEDURA NEGOZIATA SENZA BANDO AI SENSI DELL'ART. 50, COMMA 1, LETT. C), DEL D. LGS. N. 36/2023. (DETERMINA/2026/1405/11-12-2026)",
@@ -1422,6 +1422,13 @@ window.M5S_ALBO = {
           "tipo": "Determine",
           "numero": "2142/2026",
           "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21616"
+        },
+        {
+          "titolo": "DIVIETO DI TRANSITO IN VIA PONTICINO DAL 15 AL 17 DICEMBRE 2026 IN OCCASIONE DEI LAVORI DI MANUTENZIONE STRAORDINARIA SUL METANODOTTO. (ORDINANZE/2026/133/11-12-2026)",
+          "data": "2026-12-11",
+          "tipo": "Ordinanze",
+          "numero": "2144/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21618"
         },
         {
           "titolo": "VARIAZIONE AL BILANCIO DI PREVISIONE DELL'ESERCIZIO 2026/2028 E DEI RELATIVI STANZIAMENTI NEI PROGRAMMI DEL P.E.G. 2026, SIA IN TERMINI DI COMPETENZA CHE DI CASSA COME DISPOSTO DAL 4° COMMA, DELL'ART. 175 DEL D. LGS. N. 267 DEL 18/08/2000 - II - NOVEMBRE. (GIUNTA/2026/291/30-11-2026)",
@@ -1578,13 +1585,6 @@ window.M5S_ALBO = {
           "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21594"
         },
         {
-          "titolo": "CONVOCAZIONE V COMMISSIONE CONSILIARE CHE SI TERRÀ NELLA SEDE COMUNALE DI PIAZZA MUNICIPIO N. 1 (SALA CONSILIARE) IL GIORNO 14 DICEMBRE 2026 ALLE ORE 9:00",
-          "data": "2026-12-09",
-          "tipo": "Commissioni Consigliari",
-          "numero": "2114/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21588"
-        },
-        {
           "titolo": "COMUNE DI CECCANO",
           "data": "2026-12-09",
           "tipo": "09-12-2026)",
@@ -1626,8 +1626,15 @@ window.M5S_ALBO = {
       "esito": "atti",
       "errore": "",
       "fonte": "https://comune.lenola.lt.it/albo-pretorio",
-      "aggiornato": "2026-12-11T13:31:02+01:00",
+      "aggiornato": "2026-12-12T13:11:14+01:00",
       "atti": [
+        {
+          "titolo": "Ordinanza n. 2 del 10.12.2026-Sospensione dei lavori e avvio al procedimento ex artt. 7 e 8 Legge 241/1990 e x art. 27 DPR 380/01-Località Camposerianni",
+          "data": "2026-12-11",
+          "tipo": "Ordinanze",
+          "numero": "2026001371",
+          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/1977860/pubblicazioni/3698663-ordinanza-n-2-10-12-2026-sospensione-lavori-avvio"
+        },
         {
           "titolo": "LIQUIDAZIONE AFFARI GENERALI N. 255 DEL 10.12.2026_FORNITURA GENERI ALIMENTARI PER MENSA SCOLASTICA_NOVEMBRE 2026",
           "data": "2026-12-11",
@@ -1706,6 +1713,104 @@ window.M5S_ALBO = {
           "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/2373862/pubblicazioni/3697481-liquidazione-affari-generali-n-245-07-12-2026"
         },
         {
+          "titolo": "Determinazione n 45 del 30.10.2026- Assunzione a tempo determinato e parziale ex art. 1 c. 557 L.N. 311/2004 e s.m.i.",
+          "data": "2026-12-11",
+          "tipo": "Determinazioni",
+          "numero": "2026001372",
+          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/1977859/pubblicazioni/3698667-determinazione-n-45-30-10-2026-assunzione-tempo"
+        },
+        {
+          "titolo": "Determinazione n 186 del 10.12.2026- Liquidazione Fiano Francesca Romana per servizi di assistenza archeologica e studio sui reperti. Linea azione n. 5 interventi n. 2 e 3 e Linea di azione n. 7 Intervento n. 3.Scavo Archeologico, Sistemazione sito, studio scientifico CUP D35I22000020006 CIG BBF79304EA. Progetto Lenola domani .",
+          "data": "2026-12-11",
+          "tipo": "Determinazioni",
+          "numero": "2026001370",
+          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/1977859/pubblicazioni/3698658-determinazione-n-186-10-12-2026-liquidazione"
+        },
+        {
+          "titolo": "Determinazione n 185 del 10.12.226- Affido familiare-Liquidazione contributo alle famiglie affidatarie (periodo Settembre, Ottobre e Novembre 2026).",
+          "data": "2026-12-11",
+          "tipo": "Determinazioni",
+          "numero": "2026001366",
+          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/1977859/pubblicazioni/3698634-determinazione-n-185-10-12-226-affido-familiare"
+        },
+        {
+          "titolo": "Determinazione n 183 del 09.12.2026- Servizio di assistenza scolastica specialistica. Integrazione impegno e liquidazione fatture CIG B8E0A4F1FD",
+          "data": "2026-12-11",
+          "tipo": "Determinazioni",
+          "numero": "2026001368",
+          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/1977859/pubblicazioni/3698653-determinazione-n-183-09-12-2026-servizio"
+        },
+        {
+          "titolo": "Determinazione n 182 del 09.12.2026-Progetto SAI Cat. MSNA 1281-Liquidazione XI Mensilità -Novembre 2026. CUP D 34F240021100001",
+          "data": "2026-12-11",
+          "tipo": "Determinazioni",
+          "numero": "2026001369",
+          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/1977859/pubblicazioni/3698656-determinazione-n-182-09-12-2026-progetto-sai-cat"
+        },
+        {
+          "titolo": "Determinazione n 179 del 26.11.2026- Progetto SAI Cat. MSNA 1281-Liquidazione X Mensilità -Ottobre 2026 CUP D34F24002110001",
+          "data": "2026-12-11",
+          "tipo": "Determinazioni",
+          "numero": "2026001365",
+          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/1977859/pubblicazioni/3698555-determinazione-n-179-26-11-2026-progetto-sai-cat"
+        },
+        {
+          "titolo": "Determinazione n 167 del 20.11.2026- Progetto SAI Cat. MSNA 1281-Liquidazione XII Mensilità -Dicembre 2025 CUP D34F24002110001",
+          "data": "2026-12-11",
+          "tipo": "Determinazioni",
+          "numero": "2026001364",
+          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/1977859/pubblicazioni/3698509-determinazione-n-167-20-11-2026-progetto-sai-cat"
+        },
+        {
+          "titolo": "Determinazione n 13 del 02.12.2026- Impegno di spesa a favore del Centro Sociale Albino Davia per servizio volontario noni vigili anno 2026- Liquidazione periodo Giugno, Settembre, Ottobre e Novembre 2026.",
+          "data": "2026-12-11",
+          "tipo": "Determinazioni",
+          "numero": "2026001367",
+          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/1977859/pubblicazioni/3698651-determinazione-n-13-02-12-2026-impegno-spesa"
+        },
+        {
+          "titolo": "Atto di liquidazione n. 264 del 10.12.2026- Petrol Gamma fornitura carburante",
+          "data": "2026-12-11",
+          "tipo": "Atti di Liquidazione",
+          "numero": "2026001380",
+          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/2373862/pubblicazioni/3698711-atto-liquidazione-n-264-10-12-2026-petrol-gamma"
+        },
+        {
+          "titolo": "Atto di liquidazione n 265 del 10.12.2026- Sabellico mese di novembre",
+          "data": "2026-12-11",
+          "tipo": "Atti di Liquidazione",
+          "numero": "2026001374",
+          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/2373862/pubblicazioni/3698704-atto-liquidazione-n-265-10-12-2026-sabellico-mese"
+        },
+        {
+          "titolo": "Atto di liquidazione n 263 del 09.12.2026- Saldo manutenzione del verde",
+          "data": "2026-12-11",
+          "tipo": "Atti di Liquidazione",
+          "numero": "2026001373",
+          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/2373862/pubblicazioni/3698703-atto-liquidazione-n-263-09-12-2026-saldo"
+        },
+        {
+          "titolo": "Atto di liquidazione n 262 del 09.12.2026- Conferimento rifiuti biodegradabili Ambiente & Risorse",
+          "data": "2026-12-11",
+          "tipo": "Atti di Liquidazione",
+          "numero": "2026001376",
+          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/2373862/pubblicazioni/3698707-deliberazione-n-262-09-12-2026-conferimento"
+        },
+        {
+          "titolo": "Atto di liquidazione n 261 del 09.12.2026 GIMAR Italia fornitura DPI",
+          "data": "2026-12-11",
+          "tipo": "Atti di Liquidazione",
+          "numero": "2026001375",
+          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/2373862/pubblicazioni/3698705-atto-liquidazione-n-261-09-12-2026"
+        },
+        {
+          "titolo": "Atto di liquidazione n 260 del 09.12.2026- FE.MAR Srl Interventi di disinfestazione, derattizzazione e processionaria",
+          "data": "2026-12-11",
+          "tipo": "Atti di Liquidazione",
+          "numero": "2026001377",
+          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/2373862/pubblicazioni/3698708-atto-liquidazione-n-260-09-12-2026-fe-mar-srl"
+        },
+        {
           "titolo": "Atto di liquidazione n 26 del 10.12.2026 Mediaeventi",
           "data": "2026-12-11",
           "tipo": "Atti di Liquidazione",
@@ -1713,130 +1818,25 @@ window.M5S_ALBO = {
           "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/2373862/pubblicazioni/3698199-atto-liquidazione-n-26-10-12-2026-mediaeventi"
         },
         {
+          "titolo": "Atto di liquidazione n 258 del 09.12.2026- GP Auto manutenzione automezzi comunali",
+          "data": "2026-12-11",
+          "tipo": "Atti di Liquidazione",
+          "numero": "2026001379",
+          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/2373862/pubblicazioni/3698710-atto-liquidazione-n-258-09-12-2026-gp-auto"
+        },
+        {
+          "titolo": "Atto di liquidazione n 257 del 09.12.2026-ADL Meccanica per manutenzione automezzi comunali",
+          "data": "2026-12-11",
+          "tipo": "Atti di Liquidazione",
+          "numero": "2026001378",
+          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/2373862/pubblicazioni/3698709-atto-liquidazione-n-257-09-12-2026-adl-meccanica"
+        },
+        {
           "titolo": "Atto di Liquidazione n 25 del 10.12.2026- TP One srl",
           "data": "2026-12-11",
           "tipo": "Atti di Liquidazione",
           "numero": "2026001362",
           "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/2373862/pubblicazioni/3698197-atto-liquidazione-n-25-10-12-2026-tp-one-srl"
-        },
-        {
-          "titolo": "Liquidazione n. 26 del 10/12/2026",
-          "data": "2026-12-10",
-          "tipo": "Atti di Liquidazione",
-          "numero": "2026001348",
-          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/2373862/pubblicazioni/3696992-liquidazione-n-26-10-12-2026"
-        },
-        {
-          "titolo": "Liquidazione N. 13 Del 10/12/2026",
-          "data": "2026-12-10",
-          "tipo": "Atti di Liquidazione",
-          "numero": "2026001347",
-          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/2373862/pubblicazioni/3696967-liquidazione-n-13-10-12-2026"
-        },
-        {
-          "titolo": "Determinazione n 53 del 27.11.2026- Accertamenti per mancato o insufficiente versamento TARI anno 2021.",
-          "data": "2026-12-09",
-          "tipo": "Determinazioni",
-          "numero": "2026001345",
-          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/1977859/pubblicazioni/3695970-determinazione-n-53-27-11-2026-accertamenti"
-        },
-        {
-          "titolo": "Atto di liquidazione n256 del 07.12.2026- Coop. la Pettegola mese di Novembre",
-          "data": "2026-12-09",
-          "tipo": "Atti di Liquidazione",
-          "numero": "2026001346",
-          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/2373862/pubblicazioni/3695984-atto-liquidazione-n256-07-12-2026-coop-pettegola"
-        },
-        {
-          "titolo": "Ordinanza n 51 del 07.12.2026-Istituzione temporanea del divieto di sosta e transito nel parcheggio \"Don Bosco\" per l'esecuzione di interventi urgenti di pavimentazione e regimazione delle acque a decorrere dalle ore 7:30 del giorno 10 Dicembre2026.",
-          "data": "2026-12-07",
-          "tipo": "Ordinanze",
-          "numero": "2026001344",
-          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/1977860/pubblicazioni/3695406-ordinanza-n-51-07-12-2026-istituzione-temporanea"
-        },
-        {
-          "titolo": "LIQUIDAZIONE AFFARI GENERALI N. 244 DEL 07/12/2026_CANONE SERVIZIO BRG_ANNO 2025",
-          "data": "2026-12-07",
-          "tipo": "Atti di Liquidazione",
-          "numero": "2026001335",
-          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/2373862/pubblicazioni/3695334-liquidazione-affari-generali-n-244-07-12-2026"
-        },
-        {
-          "titolo": "Determinazione n 262 del 02.12.2026- Scuola Media Statale Leonardo da Vinci in Lenola via del Mare- Predisposizione nuovi spazi da adibire al servizio di mensa scolastica. Liquidazione saldo finale a seguito di collaudo tecnico amministrativo CXUP D35E24000120006-CIG B610A2220A.",
-          "data": "2026-12-07",
-          "tipo": "Determinazioni",
-          "numero": "2026001332",
-          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/1977859/pubblicazioni/3695328-determinazione-n-262-02-12-2026-scuola-media"
-        },
-        {
-          "titolo": "Determinazione n 247 del 27.11.2026- Servizio di disinfestazione:trattamento processionaria del pino e interventi di larvicida, derattizzazione demuscazione. Accordo Quadro ai sensi dell'art. 59 del D.Lgs 36/2023 a favore della ditta FEMAR Servizi. CIG BB8C412260- Integrazione impegno d spesa",
-          "data": "2026-12-07",
-          "tipo": "Determinazioni",
-          "numero": "2026001341",
-          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/1977859/pubblicazioni/3695381-determinazione-n-247-27-11-2026-servizio"
-        },
-        {
-          "titolo": "Determinazione n 243 del 24.11.2026-Servizio di manutenzione automezzi comunali. Impegni ed integrazione di spesa a favore di: Officina GP Auto CIG BA8A363969, Lamancini CIG BA7A0CC446, ADL Meccanica CIG BA7A1522DB, Mastrobattista Carmelo CIG BA7A1CFA00.",
-          "data": "2026-12-07",
-          "tipo": "Manifesti",
-          "numero": "2026001340",
-          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/1977862/pubblicazioni/3695380-determinazione-n-243-24-11-2026-servizio"
-        },
-        {
-          "titolo": "Determinazione n 242 del 24.11.2026- Raccolta differenziata porta a porta-Integrazione impegno di spesa per servizio di conferimento frazione cod. 200108 anno 2026- Ambiente e Risorse srl .",
-          "data": "2026-12-07",
-          "tipo": "Determinazioni",
-          "numero": "2026001342",
-          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/1977859/pubblicazioni/3695382-determinazione-n-242-24-11-2026-raccolta"
-        },
-        {
-          "titolo": "Determinazione n 177 del 25.11.2026- Collocamento nucleo mamma-bambino presso struttura socio-assistenziale \"Futura\" di roccagorga (LT) in esecuzione del Decreto del tribunale per i minorenni di Roma prot 7868/2026. Integrazione impegno di spesa Utopia 2000 Società Cooperativa Sociale p.i. 01945050597 CIG BD3412F602-Liquidazione mese di Ottobre 2026",
-          "data": "2026-12-07",
-          "tipo": "Determinazioni",
-          "numero": "2026001333",
-          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/1977859/pubblicazioni/3695331-determinazione-n-177-25-11-2026-collocamento"
-        },
-        {
-          "titolo": "Determinazione n 175 del 25.11.2026- Impegno di spesa per fornitura stampante multifunzione e n. 1 pen drive 32 gb -CIG BDFB1B59AF",
-          "data": "2026-12-07",
-          "tipo": "Determinazioni",
-          "numero": "2026001339",
-          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/1977859/pubblicazioni/3695358-determinazione-n-175-25-11-2026-impegno-spesa"
-        },
-        {
-          "titolo": "Determinazione n 172 del 23.11.2026- Commissione per la formazione delle graduatorie per l'assegnazione degli alloggi di Edilizia Residenziale Popolare (E.R.P.). Aggiornamento graduatoria delle istanze pervenute al 30.06.2026 e relative integrazioni. Liquidazione gettoni ai membri della Commissione ERP.",
-          "data": "2026-12-07",
-          "tipo": "Determinazioni",
-          "numero": "2026001336",
-          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/1977859/pubblicazioni/3695339-determinazione-n-172-23-11-2026-commissione"
-        },
-        {
-          "titolo": "Determinazione n 170 del 20.11.2026- Quota associativa ANCI 2026-Impegno di spesa e liquidazione",
-          "data": "2026-12-07",
-          "tipo": "Determinazioni",
-          "numero": "2026001338",
-          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/1977859/pubblicazioni/3695355-determinazione-n-170-20-11-2026-quota-associativa"
-        },
-        {
-          "titolo": "Determinazione n 169 del 20.11.2026- Quota associativa XXII Comunità Montana anno 2026. Impegno di spesa e liquidazione.",
-          "data": "2026-12-07",
-          "tipo": "Determinazioni",
-          "numero": "2026001337",
-          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/1977859/pubblicazioni/3695352-determinazione-n-169-20-11-2026-quota-associativa"
-        },
-        {
-          "titolo": "Determinazione n 133 del 22.05.2026- Autorizzazione allo straordinario anno 2026 per servizi dell'Area 3-Tecnica/Urbanistica, manutentiva, ambiente, rifiuti e cimiteriale.",
-          "data": "2026-12-07",
-          "tipo": "Determinazioni",
-          "numero": "2026001334",
-          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/1977859/pubblicazioni/3695333-determinazione-n-133-22-05-2026-autorizzazione"
-        },
-        {
-          "titolo": "Deliberazione G.C. n 113 del 17.11.2026- Proroga convenzione per la prestazione lavorativa dell'Ufficiale di Stato Civile sig. Manzo Andrea dal 31.12.2026 al 31.12.2027.",
-          "data": "2026-12-07",
-          "tipo": "Deliberazioni",
-          "numero": "2026001343",
-          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/1977858/pubblicazioni/3695383-deliberazione-g-c-n-113-17-11-2026-proroga"
         }
       ]
     },
@@ -1845,42 +1845,49 @@ window.M5S_ALBO = {
       "esito": "atti",
       "errore": "",
       "fonte": "https://www.comune.montesanbiagio.lt.it/EG0/EGHOMEPAGE.HBL?ss=1&F=MC09&en=eg255&freeze=1",
-      "aggiornato": "2026-12-11T13:06:50+01:00",
+      "aggiornato": "2026-12-12T13:08:49+01:00",
       "atti": [
         {
           "titolo": "Servizio di igiene urbana e manutenzione del verde pubblico - D.G.C. n. 158 del 04/12/2026 - Subentro del Responsabile dell'Area VI nella funzione di RUP per la fase esecutiva e presa in carico del contratto rep. n. 30388/2026 - CIG: B9743C1BEA - CUP: G61E22000230004.",
           "data": "2026-12-11",
           "tipo": "DETERMINE",
           "numero": "74/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN405836.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN422360.pdf"
         },
         {
           "titolo": "Avviso di deposito atto nella casa comunale art. 60 comma 1 lett.e), del D.P.R. 29 settembre 1973 n. 600. - a carico del sig. Mirbahor Md Jamir Hossen.",
           "data": "2026-12-11",
           "tipo": "AVVISO DI DEPOSITO ATTI",
           "numero": "27501/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN405990.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN422413.pdf"
         },
         {
           "titolo": "Attivazione dell'ecosportello fisico del servizio di igiene urbana presso la porzione comunale di Via Roma n. 8 dal 2 gennaio 2027 - Modalità operative, consegna del locale, recapito della sede legale e rimborso delle pulizie - Approvazione dell'Allegato A.",
           "data": "2026-12-11",
           "tipo": "DETERMINE",
           "numero": "75/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN405617.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN422331.pdf"
         },
         {
           "titolo": "Affidamento diretto ai sensi dell'art. 50, comma 1, lett. b) del D.Lgs. n. 36/2023 e s.m.i. - Incarico di servizio tecnico specialistico per la redazione di perizie di stima per affrancazione del canone di natura enfiteutica al Perito Demaniale Geom. Stefano Zannella per il triennio 2027-2029 (annualità 2027, 2028 e 2029) - DECISIONE A CONTRARRE EX ART. 17, COMMA 1 DEL D.LGS. N. 36/2023 E S.M.I.",
           "data": "2026-12-11",
           "tipo": "DETERMINE",
           "numero": "76/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN405586.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN422300.pdf"
+        },
+        {
+          "titolo": "APPROVAZIONE SCHEMA DI CONVENZIONE SOSTENIBILITÀ SOCIALE PER L'INSEDIAMENTO DI MEDIE E GRANDI STRUTTURE DI VENDITA AI SENSI DELL'ARTICOLO 10 DEL REGOLAMENTO REGIONE LAZIO 11 AGOSTO 2020 N.10",
+          "data": "2026-12-11",
+          "tipo": "DELIBERE",
+          "numero": "161/2026",
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN422275.pdf"
         },
         {
           "titolo": "\"Il Villaggio di Babbo Natale 2026 - II edizione\" - Conferma dell'impegno complessivo di  16.000,00 sul contributo regionale e liquidazione dell'anticipazione di  8.000,00 in favore della Croce Oro Monte San Biagio APS.",
           "data": "2026-12-11",
           "tipo": "DETERMINE",
           "numero": "73/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN405913.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN422385.pdf"
         },
         {
           "titolo": "INTEGRA E SPECIFICA ORDINANZA CONTINGIBILE ED URGENTE PER LA TUTELA DELLA INCOLUMITÀ E SICUREZZA PUBBLICA CHIUSURA SCALA DI ACCESSO ALL'EDIFICIO DELLA \"TORRE TRIANGOLARE\", AI SENSI DEGLI ARTT. 50 E 54 CO. 2 DEL D.L.VO 18 AGOSTO 2000 N. 267.",
@@ -1894,28 +1901,21 @@ window.M5S_ALBO = {
           "data": "2026-12-10",
           "tipo": "ORDINANZA",
           "numero": "44/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN406071.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN422463.pdf"
         },
         {
           "titolo": "VARIAZIONE AL BILANCIO DI PREVISIONE FINANZIARIO 2026/2028 (ART. 175, COMMA 2, DEL D.LGS. N. 267/2000).",
           "data": "2026-12-09",
           "tipo": "DELIBERE",
           "numero": "45/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN406109.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN422501.pdf"
         },
         {
           "titolo": "INTERROGAZIONI ED INTERPELLANZE",
           "data": "2026-12-09",
           "tipo": "DELIBERE",
           "numero": "44/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN406138.pdf"
-        },
-        {
-          "titolo": "COMUNICAZIONI DEL SINDACO",
-          "data": "2026-12-09",
-          "tipo": "DELIBERE",
-          "numero": "43/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN406167.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN422530.pdf"
         }
       ]
     }
