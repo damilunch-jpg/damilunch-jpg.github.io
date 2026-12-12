@@ -1,19 +1,19 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-12T05:15:00+01:00",
+  "aggiornato": "2026-12-12T20:48:09+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 5
+      "nuove": 7
     },
     {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 3
+      "nuove": 2
     },
     {
       "id": "ilcaffe",
@@ -35,6 +35,67 @@ window.M5S_RASSEGNA = {
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinacorriere.it/volley-a-cisterna-arriva-cuneo-sfida-salvezza-al-palasport",
+      "titolo": "Volley, a Cisterna arriva Cuneo: sfida salvezza al Palasport",
+      "anteprima": "Un solo punto le separa. Domani, seppur ancora in dicembre, la posta in palio è comunque alta. “È uno scontro diretto in tutti i sensi“, infraintendibili le parole di coach Morato, che guarda anche alla qualificazione in Coppa Italia e non solo…",
+      "data": "2026-12-12",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/contrabando-sigarette-fabbrica-calndestina-17-arresti-sequestri-aprilia-cisterna.html",
+      "titolo": "Scoperta fabbrica clandestina di sigarette: 17 arresti. Smantellato un giro da 6 milioni di euro",
+      "anteprima": "Sequestrate dalla guardia di finanza oltre 23 tonnellate di tabacco con cui, si stima, sarebbe stato possibile produrre e immettere in consumo oltre un milione di pacchetti di sigarette. L’operazione tra Aprilia e Cisterna",
+      "data": "2026-12-12",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/attualita/ordigno-bellico-stazione-monte-san-biagio-brillamento-bonifica.html",
+      "titolo": "Ordigno bellico vicino alla stazione, completate le operazioni di bonifica: fatto brillare in una cava",
+      "anteprima": "Rimosso dallo scalo ferroviario di Monte San Biagio è stato distrutto a Priverno. L’intervento condotto dagli specialisti del 21° Reggimento Genio Guastatori dell'Esercito, con il coordinamento della Prefettura di Latina",
+      "data": "2026-12-12",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "priverno",
+        "monte-san-biagio"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/latina-basket-a-piombino-in-cerca-del-quarto-successo-di-fila",
+      "titolo": "Latina Basket, a Piombino in cerca del quarto successo di fila",
+      "anteprima": "Di Francesco Marigliani. Vincere per confermarsi tra le grandi e per dare continuità alla serie di vittorie consecutive, per ora ferma a tre dopo il successo di settimana scorsa contro Siena al Palasport di viale delle Province di Cisterna. La…",
+      "data": "2026-12-12",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/video/fabbrica-clandestina-sigarette-aprilia-17-arresti.html",
+      "titolo": "IL VIDEO | Fabbrica clandestina di sigarette: 17 arresti e sequestrate 23 tonnellate di tabacco",
+      "anteprima": "Le indagini della guardia di finanza che ha sequestrato un opificio ad Aprilia e un deposito di tabacchi lavorati esteri a Cisterna",
+      "data": "2026-12-12",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
     {
       "url": "https://www.latinacorriere.it/sonnino-sette-mesi-senza-verita-per-erica-sit-in-il-15-dicembre",
       "titolo": "Sonnino, sette mesi senza verità per Erica: sit-in il 15 dicembre",
