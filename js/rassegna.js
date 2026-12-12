@@ -1,13 +1,13 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-11T11:18:09+01:00",
+  "aggiornato": "2026-12-12T05:15:00+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 1
+      "nuove": 5
     },
     {
       "id": "latinacorriere",
@@ -25,7 +25,7 @@ window.M5S_RASSEGNA = {
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 4
+      "nuove": 5
     },
     {
       "id": "frosinonetoday",
@@ -48,9 +48,141 @@ window.M5S_RASSEGNA = {
       ]
     },
     {
+      "url": "https://www.latinatoday.it/attualita/ordigno-bellico-stazione-monte-san-biagio-rimosso.html",
+      "titolo": "Rimosso l’ordigno bellico vicino alla stazione ferroviaria, area messa in sicurezza",
+      "anteprima": "Le operazioni questa mattina nei pressi dello scalo ferroviario di Monte San Biagio. Senza disagi per la circolazione dei treni e sull’Appia",
+      "data": "2026-12-11",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "monte-san-biagio"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/rapine-tra-latina-e-cisterna-restano-in-carcere-due-giovani",
+      "titolo": "Rapine tra Latina e Cisterna: restano in carcere due giovani",
+      "anteprima": "Nuovo capitolo nell’inchiesta della polizia di stato su una serie di reati predatori messi a segno tra Latina e Cisterna di Latina. Nella giornata di mercoledì 9 dicembre, gli agenti del commissariato di Cisterna hanno notificato presso il carcere…",
+      "data": "2026-12-11",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/rapine-scippi-estorsioni-latina-cisterna-arresti-carcere.html",
+      "titolo": "Rapine e scippi in serie tra Latina Scalo e Cisterna: carcere per due giovanissimi",
+      "anteprima": "Aggressioni in strada, vittime pedinate, modalità violente. Ricostruito il quadro degli episodi avvenuti tra luglio e novembre",
+      "data": "2026-12-11",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/11/priverno-cane-tenuto-legato-alla-catena-sanzionato-il-proprietario",
+      "titolo": "Priverno, cane tenuto legato alla catena: sanzionato il proprietario",
+      "anteprima": "Un cane custodito legato a una catena, senza motivazioni sanitarie che giustificassero tale pratica. È quanto hanno accertato nei giorni scorsi i Carabinieri Forestali del Nucleo di Priverno durante un controllo sul benessere degli animali…",
+      "data": "2026-12-11",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "priverno"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/priverno-cane-tenuto-alla-catena-scatta-la-maxi-multa",
+      "titolo": "Priverno, cane tenuto alla catena: scatta la maxi-multa",
+      "anteprima": "Un cane tenuto legato alla catena, con la libertà di movimento limitata senza alcuna motivazione sanitaria a giustificarlo. È quanto hanno accertato nei giorni scorsi i militari del nucleo carabinieri forestale di Priverno durante una serie di…",
+      "data": "2026-12-11",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "priverno"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/odori-nauseabondi-nel-fosso-sanzionata-unazienda-ad-aprilia",
+      "titolo": "Odori nauseabondi nel fosso: sanzionata un’azienda ad Aprilia",
+      "anteprima": "Controlli ambientali a tappeto nei giorni scorsi sul territorio apriliano da parte dei carabinieri forestali del nucleo di Cisterna di Latina, affiancati dai tecnici di ARPA Lazio. L’intervento è scattato in seguito alle numerose segnalazioni dei…",
+      "data": "2026-12-11",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/odori-nauseabondi-scarico-acque-reflue-aprilia.html",
+      "titolo": "Odori nauseabondi da Fosso Carrocetello: scoperto scarico irregolare di acque reflue industriali",
+      "anteprima": "La segnalazione è arrivata ai carabinieri forestali di Cisterna, che hanno effettuato un'ispezione nel sito in collaborazione con il personale dell'Arpa",
+      "data": "2026-12-11",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/economia/mercato-settimanale-fondi-orario-pomeriggio-natale-2026.html",
+      "titolo": "Mercato settimanale, orario prolungato nelle due domeniche prima di Natale",
+      "anteprima": "A darne notizia il Comune di Fondi; apertura dei banchi fino alle 19 sia domenica 13 che domenica 20 dicembre per andare incontro alle esigenze degli avventori e dilatare i flussi di acquirenti",
+      "data": "2026-12-11",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
       "url": "https://www.h24notizie.com/2026/12/11/latina-riqualificazione-del-centro-sportivo-di-r6-la-giunta-approva-il-pubblico-interesse-della-proposta-privata",
       "titolo": "Latina, riqualificazione del centro sportivo di R6: la Giunta approva il pubblico interesse della proposta privata",
       "anteprima": "La riqualificazione del centro sportivo comunale di via Cisterna, nel quartiere R6, entra in una nuova fase amministrativa. La Giunta comunale ha approvato la dichiarazione di pubblico interesse della proposta avanzata dalla Asd Nuovo Latina per il…",
+      "data": "2026-12-11",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.frosinonetoday.it/eventi/cultura/ceccano-fiera-immacolata-successo.html",
+      "titolo": "Ceccano, Fiera dell’Immacolata: una tradizione radicata ancor più nel cuore della città",
+      "anteprima": "Grande apertura delle festività natalizie con uno storico appuntamento in versione rinnovata, spostato nella centrale Piazza 25 Luglio ed esteso fino al tardo pomeriggio.",
+      "data": "2026-12-11",
+      "testata": "frosinonetoday",
+      "testataNome": "Frosinone Today",
+      "logo": "img/testate/frosinonetoday.png",
+      "comuni": [
+        "ceccano"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/cane-lagato-catena-sanzione-proprietario-priverno.html",
+      "titolo": "Cane in catene in una proprietà privata: multa salata al proprietario",
+      "anteprima": "La scoperta dei carabinieri forestali a Priverno",
+      "data": "2026-12-11",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "priverno"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/11/aprilia-scarichi-nel-fosso-carrocetello-controlli-dei-forestali-e-sanzioni-per-uno-stabilimento",
+      "titolo": "Aprilia, scarichi nel Fosso Carrocetello: controlli dei Forestali e sanzioni per uno stabilimento",
+      "anteprima": "I cattivi odori provenienti dal Fosso Carrocetello, nella zona di via F. Baracca ad Aprilia, hanno fatto scattare i controlli dei Carabinieri Forestali. Nei giorni scorsi i militari del Nucleo di Cisterna di Latina, dopo aver ricevuto ripetute…",
       "data": "2026-12-11",
       "testata": "h24notizie",
       "testataNome": "H24 Notizie",
