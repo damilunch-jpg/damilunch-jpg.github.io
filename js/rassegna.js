@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-12T20:48:09+01:00",
+  "aggiornato": "2026-12-14T01:59:14+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -13,7 +13,7 @@ window.M5S_RASSEGNA = {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 2
+      "nuove": 1
     },
     {
       "id": "ilcaffe",
@@ -25,16 +25,76 @@ window.M5S_RASSEGNA = {
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 5
+      "nuove": 3
     },
     {
       "id": "frosinonetoday",
       "nome": "Frosinone Today",
       "esito": "ok",
-      "nuove": 1
+      "nuove": 0
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinatoday.it/politica/trasporto-pubblico-unita-rete-11-sud-pontino-modifiche-14-dicembre-2026.html",
+      "titolo": "Trasporti, nuove modifiche al servizio UdR 11 “Sud Pontino”: cosa cambia in tre comuni",
+      "anteprima": "Astral annuncia ulteriori migliorie al servizio nell’ambito dell’Unità di Rete 11; modifiche per orari, percorsi e corse a Lenola, Santi Cosma e Damiano e Minturno",
+      "data": "2026-12-13",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "lenola"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/attualita/raccolta-rifiuti-spiaggia-porto-badino-terracina-plastic-free.html",
+      "titolo": "Rimossi dalla spiaggia 150 chili di rifiuti, il freddo non ferma i volontari Plastic Free",
+      "anteprima": "L’iniziativa a Porto Badino, Terracina. Oltre alle consuete bottiglie, agli imballaggi di plastica e ai mozziconi di sigaretta, è emersa una presenza significativa di microplastiche",
+      "data": "2026-12-13",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "terracina"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/sport/volley/cisterna-volley-cuneo-13-dicembe-2026.html",
+      "titolo": "Pallavolo, a Cisterna arriva Cuneo: uno scontro diretto che vale doppio",
+      "anteprima": "A presentare la gara di domenica 13 dicembre al palasport di via delle Province è mister Morato: “In palio punti per la Coppa Italia e l’obiettivo salvezza”",
+      "data": "2026-12-13",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/erica-carroccia-sonnino-manifestazione-roma-15-dicembre-2026.html",
+      "titolo": "Erica Carroccia morta dopo aver partorito due gemelli: la manifestazione per chiedere giustizia",
+      "anteprima": "Il sit in martedì 15 dicembre davanti al Ministero della Giustizia a Roma promosso dal marito della 31enne con tutta la comunità di Sonnino",
+      "data": "2026-12-13",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "sonnino"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/cisterna-volley-stende-cuneo-3-0-brilla-duflos-rossi",
+      "titolo": "Cisterna Volley stende Cuneo 3-0, brilla Duflos Rossi",
+      "anteprima": "Arriva un successo netto e convincente per il Cisterna Volley, che nella 10ª giornata d’andata della Superlega 2026/2027 supera 3-0 l’Acqua Sant’Anna Cuneo sul parquet amico del Palasport di Cisterna di Latina davanti a 931 spettatori, in un match…",
+      "data": "2026-12-13",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
     {
       "url": "https://www.latinacorriere.it/volley-a-cisterna-arriva-cuneo-sfida-salvezza-al-palasport",
       "titolo": "Volley, a Cisterna arriva Cuneo: sfida salvezza al Palasport",
