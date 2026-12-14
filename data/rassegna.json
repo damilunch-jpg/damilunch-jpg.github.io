@@ -1,18 +1,18 @@
 {
-  "aggiornato": "2026-12-14T01:59:14+01:00",
+  "aggiornato": "2026-12-14T16:43:00+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 7
+      "nuove": 6
     },
     {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 1
+      "nuove": 4
     },
     {
       "id": "ilcaffe",
@@ -24,7 +24,7 @@
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 3
+      "nuove": 2
     },
     {
       "id": "frosinonetoday",
@@ -34,6 +34,103 @@
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinacorriere.it/weekend-di-furti-tra-latina-i-borghi-e-sezze-scalo-cresce-lallerta",
+      "titolo": "Weekend di furti tra Latina, i borghi e Sezze Scalo: cresce l’allerta",
+      "anteprima": "I ladri tornano a colpire nel territorio della provincia di Latina. È stato un weekend caratterizzato da una raffica di furti e tentate effrazioni a macchia di leopardo, con i malviventi che hanno preso di mira abitazioni private, villette e locali…",
+      "data": "2026-12-14",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "sezze"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/cisterna-sorpreso-a-cacciare-in-una-coltivazione-di-kiwi-scatta-la-doppia-sanzione.html",
+      "titolo": "Sorpreso a cacciare in una coltivazione di kiwi, scatta la doppia sanzione",
+      "anteprima": "I controlli da parte dei carabinieri a Cisterna",
+      "data": "2026-12-14",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/linfiorata-patrimonio-unesco-a-fondi-un-tappeto-floreale-ai-piedi-del-castello-caetani",
+      "titolo": "L’Infiorata patrimonio Unesco, a Fondi un tappeto floreale ai piedi del Castello Caetani",
+      "anteprima": "Un tappeto di colori e profumi identitari ai piedi del Castello Caetani, con le arance bionde e i fiori di zagara a raffigurare l’anima agricola e culturale della città. Nella giornata di ieri a Fondi, piazza Unità d’Italia ha ospitato la tappa…",
+      "data": "2026-12-14",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/sport/volley/cisterna-cuneo-3-0-analisi-tabellini-13-dicembre-2026.html",
+      "titolo": "Il Cisterna Volley vince lo scontro diretto con Cuneo (3-0). Ora la classifica sorride",
+      "anteprima": "Tre punti pesanti quelli conquistati dagli uomini di Morato che salgono al sesto posto a 12 punti; nell’undicesima giornata si gioca la qualificazione per la Coppa Italia e i pontini fanno visita a Verona",
+      "data": "2026-12-14",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/14/fondi-lanpi-chiama-a-raccolta-la-citta-il-congresso-per-rilanciare-limpegno-civile",
+      "titolo": "Fondi, l’ANPI chiama a raccolta la città: il congresso per rilanciare l’impegno civile",
+      "anteprima": "Dalla memoria della lotta partigiana alle sfide della società contemporanea. Sarà questo il filo conduttore del terzo congresso della sezione ANPI di Fondi “Pietro Ingrao”, che sabato 19 dicembre riunirà iscritti e rappresentanti della comunità…",
+      "data": "2026-12-14",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/cisterna-diventa-capitale-della-danza-con-la-seconda-edizione-del-winter-move-intensive",
+      "titolo": "Cisterna diventa capitale della danza con la seconda edizione del “Winter Move Intensive”",
+      "anteprima": "Cisterna si prepara a diventare per due giorni la capitale della formazione coreutica nazionale. Lunedì 28 e martedì 29 dicembre, negli spazi del Palazzetto dello Sport di San Valentino, torna infatti per la sua seconda edizione il “Winter Move…",
+      "data": "2026-12-14",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/14/caccia-irregolare-in-un-campo-coltivato-a-cisterna-doppia-multa-per-un-cacciatore",
+      "titolo": "Caccia irregolare in un campo coltivato a Cisterna: doppia multa per un cacciatore",
+      "anteprima": "Due infrazioni alla normativa sulla caccia sono state contestate dai Carabinieri Forestali a un uomo individuato mentre esercitava attività venatoria in un terreno agricolo di Cisterna di Latina. Il controllo è scattato in località via Abruzzo, in…",
+      "data": "2026-12-14",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/caccia-irregolare-a-cisterna-scatta-la-multa-per-un-uomo",
+      "titolo": "Caccia irregolare a Cisterna, scatta la multa per un uomo",
+      "anteprima": "Sorpreso a esercitare l’attività venatoria all’interno di un campo coltivato a kiwi e senza aver regolarmente registrato la selvaggina abbattuta. È quanto scoperto nei giorni scorsi dai militari del Nucleo Carabinieri Forestali di Terracina…",
+      "data": "2026-12-14",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina",
+        "terracina"
+      ]
+    },
     {
       "url": "https://www.latinatoday.it/politica/trasporto-pubblico-unita-rete-11-sud-pontino-modifiche-14-dicembre-2026.html",
       "titolo": "Trasporti, nuove modifiche al servizio UdR 11 “Sud Pontino”: cosa cambia in tre comuni",
