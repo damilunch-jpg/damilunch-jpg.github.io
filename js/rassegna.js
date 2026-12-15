@@ -1,19 +1,19 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-14T16:43:00+01:00",
+  "aggiornato": "2026-12-15T13:42:54+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 6
+      "nuove": 2
     },
     {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 4
+      "nuove": 1
     },
     {
       "id": "ilcaffe",
@@ -31,10 +31,46 @@ window.M5S_RASSEGNA = {
       "id": "frosinonetoday",
       "nome": "Frosinone Today",
       "esito": "ok",
-      "nuove": 0
+      "nuove": 1
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinatoday.it/politica/lavori-palestra-scuola-plinio-il-vecchio-ciserna.html",
+      "titolo": "Infiltrazioni d’acqua nella palestra: al via i lavori nella scuola Plinio il Vecchio",
+      "anteprima": "Al va il cantiere per i lavori di manutenzione straordinaria della copertura nel plesso di Cisterna. Un intervento complessivo da 111mila euro, finanziato con risorse comunali",
+      "data": "2026-12-15",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/fondi-via-madonna-delle-grazie-si-prepara-al-natale-con-quasi-2-km-di-luminarie",
+      "titolo": "Fondi: Via Madonna delle Grazie si prepara al Natale con quasi 2 km di luminarie",
+      "anteprima": "Via Madonna delle Grazie, una delle principali arterie commerciali di Fondi, si presenta per il Natale 2026 colorata e vestita a festa. Le luminarie natalizie sono state installate lungo il tratto che collega il centro cittadino al mercato…",
+      "data": "2026-12-15",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.frosinonetoday.it/eventi/cultura/ceccano-christmas-live-2026-gospel-conquista-pubblico.html",
+      "titolo": "Ceccano, “Christmas Live 2026” al Di Vittorio: il Gospel conquista il pubblico del Sacro Cuore",
+      "anteprima": "Chiesa del Sacro Cuore gremita per il concerto degli \"Amazing Grace Gospel Project\". Il sindaco Querqui e l'assessore Ciotoli: «Nel Quartiere di Vittorio uno degli eventi di punta di \"Natale a Ceccano\"».",
+      "data": "2026-12-15",
+      "testata": "frosinonetoday",
+      "testataNome": "Frosinone Today",
+      "logo": "img/testate/frosinonetoday.png",
+      "comuni": [
+        "ceccano"
+      ]
+    },
     {
       "url": "https://www.latinacorriere.it/weekend-di-furti-tra-latina-i-borghi-e-sezze-scalo-cresce-lallerta",
       "titolo": "Weekend di furti tra Latina, i borghi e Sezze Scalo: cresce l’allerta",
@@ -49,6 +85,18 @@ window.M5S_RASSEGNA = {
     },
     {
       "url": "https://www.latinatoday.it/cronaca/cisterna-sorpreso-a-cacciare-in-una-coltivazione-di-kiwi-scatta-la-doppia-sanzione.html",
+      "titolo": "Sorpreso a cacciare in una coltivazione di kiwi, scatta la doppia sanzione",
+      "anteprima": "I controlli da parte dei carabinieri a Cisterna",
+      "data": "2026-12-14",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/cisterna-caccia-coltivazione-kiwi-scatta-sanzione.html",
       "titolo": "Sorpreso a cacciare in una coltivazione di kiwi, scatta la doppia sanzione",
       "anteprima": "I controlli da parte dei carabinieri a Cisterna",
       "data": "2026-12-14",
