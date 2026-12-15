@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_albo.py. Elenco degli atti letti dagli albi pretori. */
 window.M5S_ALBO = {
-  "aggiornato": "2026-12-15T17:57:42+01:00",
+  "aggiornato": "2026-12-15T19:44:33+01:00",
   "comuni": {
     "cori": {
       "ok": true,
@@ -445,7 +445,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Il portale dell'albo segnala una manutenzione in corso",
       "fonte": "https://servizionline.comune.sonnino.latina.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201895",
-      "aggiornato": "2026-12-15T17:57:42+01:00",
+      "aggiornato": "2026-12-15T19:44:33+01:00",
       "atti": []
     },
     "roccagorga": {
@@ -665,7 +665,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059016/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059016",
-      "aggiornato": "2026-12-15T17:40:17+01:00",
+      "aggiornato": "2026-12-15T19:44:23+01:00",
       "atti": [
         {
           "titolo": "PIANO NAZIONALE DI RIPRESA E RESILIENZA (PNRR) - MISSIONE 4 \"Istruzione e Ricerca\" COMPONENTE 1 \"Potenziamento dell'offerta dei servizi all'istruzione: dagli asili nido all'università\" INVESTIMENTO 5 \"Student Housing Fund\" Riforma 1.7 \"Alloggi per gli stu...",
@@ -723,7 +723,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059005",
-      "aggiornato": "2026-12-15T17:20:46+01:00",
+      "aggiornato": "2026-12-15T19:42:53+01:00",
       "atti": [
         {
           "titolo": "Approvazione graduatoria definitiva degli aventi titolo all'assegnazione di alloggi di Edilizia Residenziale Pubblica destinati all'assistenza abitativa - Rif. Legge Regionale 6 agosto 1999 n. 12 e s.m.i. e del Regolamento Regionale 20 settembre 2000 n. 2 e s.m.i. - Pubblicazione.",
@@ -781,7 +781,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059028/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059028",
-      "aggiornato": "2026-12-15T17:20:46+01:00",
+      "aggiornato": "2026-12-15T19:42:53+01:00",
       "atti": [
         {
           "titolo": "Collocamento a riposo con diritto alla pensione di vecchiaia con decorrenza 01.01.2027 del dipendente C.L",
@@ -930,7 +930,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile: il sito non ha risposto in tempo",
       "fonte": "https://www.halleyweb.com/c059019/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059019",
-      "aggiornato": "2026-12-15T17:22:12+01:00",
+      "aggiornato": "2026-12-15T19:44:23+01:00",
       "atti": [
         {
           "titolo": "Regolamentazione provvisoria della circolazione veicolare in Via G. Matteotti, in occasione dell'inaugurazione della sede dell'Associazione Priverno Tricolore, che si terrà il giorno 19 Dicembre 2026.",
@@ -1228,7 +1228,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.comunedisermoneta.it/c059027/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-15T17:40:42+01:00",
+      "aggiornato": "2026-12-15T19:44:23+01:00",
       "atti": [
         {
           "titolo": "Istituzione temporanea del divieto di sosta su n. 3 stalli di sosta Via delle Rose per i giorni 14, 15, 16 dicembre 2026 - installazione colonnina ricarica veicoli elettrici",
@@ -1342,7 +1342,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-15T17:40:42+01:00",
+      "aggiornato": "2026-12-15T19:44:23+01:00",
       "atti": [
         {
           "titolo": "Istituzione di Divieto di Sosta e di Transito per svolgimento dell'evento \"NATALE A ROCCA MASSIMA\" in programma dall'8/12/2026 al 6/1/2027, organizzato dal Comune di Rocca Massima in collaborazione con le associazioni culturali del territorio",
