@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-16T07:35:54+01:00",
+  "aggiornato": "2026-12-16T18:59:38+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -25,16 +25,100 @@ window.M5S_RASSEGNA = {
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 3
+      "nuove": 4
     },
     {
       "id": "frosinonetoday",
       "nome": "Frosinone Today",
       "esito": "ok",
-      "nuove": 1
+      "nuove": 0
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinacorriere.it/sezze-rimessa-per-attrezzi-abusiva-due-denunce",
+      "titolo": "Sezze, rimessa per attrezzi abusiva: due denunce",
+      "anteprima": "I militari del nucleo Carabinieri Forestale di Sezze, dopo un controllo del territorio sono venuti a conoscenza della realizzazione di opere edilizie in assenza di titolo abitativo, in località via Melogrosso. Si tratta di una piattaforma in…",
+      "data": "2026-12-16",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "sezze"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/latina-nella-top-10-delle-province-piu-intelligenti-ditalia-nei-quiz",
+      "titolo": "Latina nella top 10 delle province più intelligenti d’Italia nei quiz",
+      "anteprima": "Poche province italiane possono dire di essere nate due volte. La prima nell’antichità, quando lungo la via Appia sorgevano Terracina, con il tempio di Giove Anxur affacciato sul mare, e Minturnae, la città romana sul Garigliano. La seconda nel…",
+      "data": "2026-12-16",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "terracina"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/16/fondi-al-museo-arriva-anamnesis-la-mostra-personale-di-fernando-fragione",
+      "titolo": "Fondi, al museo arriva “Anamnesis”: la mostra personale di Fernando Fragione",
+      "anteprima": "La memoria come spazio da attraversare, l’identità come racconto in continua trasformazione, il territorio come patrimonio di esperienze, emozioni e appartenenza. Sono questi i temi al centro di ‘Anamnesis‘, la mostra personale dell’artista…",
+      "data": "2026-12-16",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/16/fondi-aggredisce-lex-compagna-nonostante-il-divieto-di-avvicinamento-arrestato",
+      "titolo": "Fondi, aggredisce l’ex compagna nonostante il divieto di avvicinamento: arrestato",
+      "anteprima": "Nei giorni scorsi, a Fondi, i carabinieri della Tenenza locale hanno arrestato un 44enne del posto. Già noto alle forze dell’ordine, è accusato di aver violato il divieto di avvicinamento alla parte offesa, sua ex compagna. La vicenda ha avuto…",
+      "data": "2026-12-16",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/erica-carroccia-morta-parto-sit-in-roma.html",
+      "titolo": "Erica Carroccia, a sette mesi dalla sua morte un sit-in per chiedere la verità",
+      "anteprima": "La donna, 31enne di Sonnino, ha perso la vita in un ospedale di Roma dopo aver partorito due gemelli. Sul caso era stata aperta un'inchiesta",
+      "data": "2026-12-16",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "sonnino"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/sequestro-opere-abusive-sezze-.html",
+      "titolo": "Deposito abusivo scoperto dai carabinieri forestali: scattano le denunce e il sequestro",
+      "anteprima": "La struttura scoperta a Sezze, realizzata in assenza di titoli autorizzativi",
+      "data": "2026-12-16",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "sezze"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/16/abusivismo-edilizio-a-sezze-denunciati-dai-carabinieri-forestali",
+      "titolo": "Abusivismo edilizio a Sezze, denunciati dai carabinieri forestali",
+      "anteprima": "Nei giorni scorsi, a seguito di controllo ambientale nelle campagne di Sezze, i carabinieri del nucleo forestale di stanza in paese hanno accertato in località via Melogrosso la realizzazione di opere edilizie in assenza di titolo abilitativo. In…",
+      "data": "2026-12-16",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "sezze"
+      ]
+    },
     {
       "url": "https://www.latinatoday.it/eventi/winter-move-cisterna.html",
       "titolo": "Winter Move Intensive: a Cisterna sei big della danza",
