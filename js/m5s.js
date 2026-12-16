@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_m5s.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_UFFICIALE = {
-  "aggiornato": "2026-12-13T00:51:19+01:00",
+  "aggiornato": "2026-12-16T04:34:26+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -17,6 +17,16 @@ window.M5S_UFFICIALE = {
     }
   ],
   "voci": [
+    {
+      "url": "https://www.movimento5stelle.eu/elenco-dei-mediatori-del-movimento-5-stelle",
+      "titolo": "Elenco dei mediatori del MoVimento 5 Stelle",
+      "anteprima": "Il Comitato di Garanzia cura la predisposizione e tenuta dell’elenco dei mediatori da cui attingere, mediante estrazione a sorte, per i tentativi di conciliazione preventivi previsti in caso di eventuali controversie che dovessero insorgere tra gli…",
+      "data": "2026-12-15",
+      "fonte": "nazionale",
+      "fonteNome": "Movimento 5 Stelle",
+      "etichetta": "Dal Nazionale",
+      "logo": "img/m5s/movimento5stelle.png"
+    },
     {
       "url": "https://www.movimento5stelle.eu/ecco-il-calendario-dei-disastri-del-governo-meloni%f0%9f%8e%84",
       "titolo": "Ecco il calendario dei disastri del Governo Meloni🎄",
