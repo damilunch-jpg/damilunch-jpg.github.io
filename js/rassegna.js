@@ -1,19 +1,19 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-15T13:42:54+01:00",
+  "aggiornato": "2026-12-16T07:35:54+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 2
+      "nuove": 5
     },
     {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 1
+      "nuove": 3
     },
     {
       "id": "ilcaffe",
@@ -25,7 +25,7 @@ window.M5S_RASSEGNA = {
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 2
+      "nuove": 3
     },
     {
       "id": "frosinonetoday",
@@ -35,6 +35,90 @@ window.M5S_RASSEGNA = {
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinatoday.it/eventi/winter-move-cisterna.html",
+      "titolo": "Winter Move Intensive: a Cisterna sei big della danza",
+      "anteprima": "L'importante occasione di formazione per i giovani talenti pontini torna a Cisterna per la sua seconda edizione.",
+      "data": "2026-12-15",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/aggressione-ex-compagna-violazione-divieto-avvincamento-arresto-fondi.html",
+      "titolo": "Viola il divieto di avviamento e aggredisce la ex compagna: la donna finisce in ospedale",
+      "anteprima": "Nei mesi scorsi la vittima aveva denunciato l’uomo per atti persecutori. Ora per il 44enne si sono aperte le porte del carcere. I fatti a Fondi",
+      "data": "2026-12-15",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/attualita/vandalizzata-panchina-rossa-roccagorga.html",
+      "titolo": "Vanadalizzata a Roccagorga la panchina rossa, simbolo universale contro la violenza sulle donne",
+      "anteprima": "Si trova sulla Rifolta, in piazza VI Gennaio. Ferma condanna del Comune: “Dobbiamo ripartire dall'affettività, insegnando fin da piccoli il valore del rispetto: verso le persone, verso la storia e verso i beni che appartengono a tutti”",
+      "data": "2026-12-15",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "roccagorga"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/terracina-scontro-frontale-sulla-appia-quattro-feriti",
+      "titolo": "Terracina, scontro frontale sulla Appia: quattro feriti",
+      "anteprima": "Erano circa le 17.30 quando, sulla Statale Appia alle porte di Terracina, due auto si sono scontrate frontalmente. L’impatto è avvenuto al chilometro 97, all’altezza del distributore Agip Eni e a pochi metri dalla rampa per la Frosinone-Mare…",
+      "data": "2026-12-15",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "terracina"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/15/priverno-un-terreno-sequestrato-e-mai-bonificato-dietro-lallagamento-di-un-asilo-scatta-una-denuncia",
+      "titolo": "Priverno, un terreno sequestrato e mai bonificato dietro l’allagamento di un asilo: scatta una denuncia",
+      "anteprima": "Un vecchio illecito edilizio, un’area sequestrata e mai riportata alle condizioni originarie e, a distanza di anni, un allagamento che ha coinvolto un asilo nido. È la ricostruzione emersa dall’attività investigativa dei Carabinieri Forestali di…",
+      "data": "2026-12-15",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "priverno"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/omicidio-aurora-livoli-a-processo-il-killer-della-19enne",
+      "titolo": "Omicidio Aurora Livoli, a processo il killer della 19enne",
+      "anteprima": "Aurora Livoli era nata a Roma ma era cresciuta in provincia di Latina, dove la sua famiglia vive e dove si sono svolti i funerali, a Monte San Biagio. Aveva 19 anni quando è stata trovata senza vita la mattina del 29 dicembre 2025, nel cortile di…",
+      "data": "2026-12-15",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "monte-san-biagio"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/eventi/natale-2026-roccagorga.html",
+      "titolo": "Natale a Roccagorga: tra mercatini, spettacoli, musica e tradizioni popolari",
+      "anteprima": "Proseguono anche nel borgo lepino di Roccagorga (nella foto tratta dalla pagina Facebook del…",
+      "data": "2026-12-15",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "roccagorga"
+      ]
+    },
     {
       "url": "https://www.latinatoday.it/politica/lavori-palestra-scuola-plinio-il-vecchio-ciserna.html",
       "titolo": "Infiltrazioni d’acqua nella palestra: al via i lavori nella scuola Plinio il Vecchio",
@@ -51,6 +135,18 @@ window.M5S_RASSEGNA = {
       "url": "https://www.latinacorriere.it/fondi-via-madonna-delle-grazie-si-prepara-al-natale-con-quasi-2-km-di-luminarie",
       "titolo": "Fondi: Via Madonna delle Grazie si prepara al Natale con quasi 2 km di luminarie",
       "anteprima": "Via Madonna delle Grazie, una delle principali arterie commerciali di Fondi, si presenta per il Natale 2026 colorata e vestita a festa. Le luminarie natalizie sono state installate lungo il tratto che collega il centro cittadino al mercato…",
+      "data": "2026-12-15",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/fondi-viola-il-divieto-e-aggredisce-lex-arrestato",
+      "titolo": "Fondi, viola il divieto e aggredisce l’ex: arrestato",
+      "anteprima": "Aveva un divieto di avvicinamento alla ex compagna. L’ha violato, l’ha raggiunta e l’ha aggredita. Ora un 44enne di Fondi, già noto alle forze dell’ordine, è finito in carcere. La vicenda ha avuto inizio alla fine di ottobre, quando una 46enne ha…",
       "data": "2026-12-15",
       "testata": "latinacorriere",
       "testataNome": "Latina Corriere",
