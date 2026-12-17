@@ -1,12 +1,12 @@
 {
-  "aggiornato": "2026-12-16T04:34:26+01:00",
+  "aggiornato": "2026-12-17T15:57:23+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "nazionale",
       "nome": "Movimento 5 Stelle",
       "esito": "ok",
-      "nuove": 1
+      "nuove": 3
     },
     {
       "id": "regionale",
@@ -16,6 +16,36 @@
     }
   ],
   "voci": [
+    {
+      "url": "https://www.movimento5stelle.eu/voto-fuori-sede-2027-tutto-quello-che-ce-da-sapere-per-fare-domanda",
+      "titolo": "Voto fuori sede 2027: tutto quello che c’è da sapere per fare domanda",
+      "anteprima": "A pochi giorni dalla scadenza del 31 dicembre, il governo Meloni continua a non informare adeguatamente i cittadini sulla possibilità di votare fuori sede alle prossime elezioni politiche. Come Movimento 5 Stelle abbiamo chiesto in Parlamento una…",
+      "data": "2026-12-17",
+      "fonte": "nazionale",
+      "fonteNome": "Movimento 5 Stelle",
+      "etichetta": "Dal Nazionale",
+      "logo": "img/m5s/movimento5stelle.png"
+    },
+    {
+      "url": "https://www.movimento5stelle.eu/in-abruzzo-approvata-allunanimita-la-nostra-mozione-sul-depaving",
+      "titolo": "In Abruzzo approvata all’unanimità la nostra mozione sul depaving!",
+      "anteprima": "Grande risultato per il MoVimento 5 Stelle in Consiglio regionale! La II Commissione “Territorio, Ambiente e Infrastrutture” ha approvato all’unanimità la mozione presentata dai nostri consiglieri regionali Erika Alessandrini e Francesco Taglieri…",
+      "data": "2026-12-17",
+      "fonte": "nazionale",
+      "fonteNome": "Movimento 5 Stelle",
+      "etichetta": "Dal Nazionale",
+      "logo": "img/m5s/movimento5stelle.png"
+    },
+    {
+      "url": "https://www.movimento5stelle.eu/ennesima-vergognosa-marcia-indietro-del-governo-sulle-banche",
+      "titolo": "Ennesima vergognosa marcia indietro del Governo sulle banche",
+      "anteprima": "In questi anni sulla povertà è stata costruita una narrazione culturale tossica. Si è alimentata mediaticamente una contrapposizione tra chi guadagnava 1.500 euro al mese e chi percepiva il reddito di cittadinanza, mettendo gli uni contro gli altri…",
+      "data": "2026-12-17",
+      "fonte": "nazionale",
+      "fonteNome": "Movimento 5 Stelle",
+      "etichetta": "Dal Nazionale",
+      "logo": "img/m5s/movimento5stelle.png"
+    },
     {
       "url": "https://www.movimento5stelle.eu/elenco-dei-mediatori-del-movimento-5-stelle",
       "titolo": "Elenco dei mediatori del MoVimento 5 Stelle",
