@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-17T14:12:31+01:00",
+  "aggiornato": "2026-12-17T19:28:53+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -13,7 +13,7 @@ window.M5S_RASSEGNA = {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 1
+      "nuove": 2
     },
     {
       "id": "ilcaffe",
@@ -25,16 +25,77 @@ window.M5S_RASSEGNA = {
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 4
+      "nuove": 5
     },
     {
       "id": "frosinonetoday",
       "nome": "Frosinone Today",
       "esito": "ok",
-      "nuove": 0
+      "nuove": 1
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.h24notizie.com/2026/12/17/roccagorga-tentano-di-rapinare-unanziana-fingendosi-carabinieri-due-persone-ai-domiciliari",
+      "titolo": "Roccagorga, tentano di rapinare un’anziana fingendosi carabinieri: due persone ai domiciliari",
+      "anteprima": "Una telefonata, una falsa emergenza familiare e la trappola costruita per convincere un’anziana a consegnare denaro e oggetti preziosi. È il piano che, secondo la ricostruzione degli investigatori, sarebbe stato messo in atto ai danni di una donna…",
+      "data": "2026-12-17",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "roccagorga"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/roccacorga-tentano-di-rapinare-unanziana-ai-domiciliari",
+      "titolo": "Roccacorga, tentano di rapinare un’anziana: ai domiciliari",
+      "anteprima": "In due agli arresti domiciliari perché gravemente indiziati di tentata rapina impropria in concorso ai danni di un’anziana di Roccagorga. La misura è stata disposta dal GIP del Tribunale di Latina, su richiesta della Procura, a seguito delle…",
+      "data": "2026-12-17",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "roccagorga"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/tentata-truffa-rapina-anziana-roccagorga-arresti.html",
+      "titolo": "Raggiro a un’anziana, ma il finto carabiniere viene smascherato da un familiare",
+      "anteprima": "I fatti a Roccagorga, a dicembre del 2025. L'attività investigativa dei carabinieri è riuscita a stringere il cerchio e a portare all'arresto dei due responsabili, finiti ai domiciliari",
+      "data": "2026-12-17",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "roccagorga"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/17/monte-san-biagio-armi-clandestine-e-ricettazione-32enne-finisce-in-carcere",
+      "titolo": "Monte San Biagio, armi clandestine e ricettazione: 32enne finisce in carcere",
+      "anteprima": "I Carabinieri hanno eseguito un provvedimento della Procura di Latina dopo la condanna definitiva dell’uomo. Nel 2023 era stato trovato a Terracina con diverse armi dalla matricola abrasa nascoste in un vano ricavato nell’auto. Dagli arresti…",
+      "data": "2026-12-17",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "monte-san-biagio",
+        "terracina"
+      ]
+    },
+    {
+      "url": "https://www.frosinonetoday.it/eventi/cultura/ceccano-celebra-giurista-vassalli-avagliano.html",
+      "titolo": "Ceccano celebra il giurista partigiano Vassalli con Avagliano e prepara l’Albo della Memoria",
+      "anteprima": "Partecipato e commovente l’evento organizzato da Luigi Compagnoni e Diego Protani con l’Amministrazione Querqui. Consegnate targhe in memoria di due dei 219 Internati militari ceccanesi.",
+      "data": "2026-12-17",
+      "testata": "frosinonetoday",
+      "testataNome": "Frosinone Today",
+      "logo": "img/testate/frosinonetoday.png",
+      "comuni": [
+        "ceccano"
+      ]
+    },
     {
       "url": "https://www.latinacorriere.it/asl-latina-rischia-il-pignoramento-precetto-da-555mila-euro",
       "titolo": "ASL Latina rischia il pignoramento: precetto da 555mila euro",
