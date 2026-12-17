@@ -1,18 +1,18 @@
 {
-  "aggiornato": "2026-12-17T01:09:05+01:00",
+  "aggiornato": "2026-12-17T14:12:31+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 5
+      "nuove": 2
     },
     {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 3
+      "nuove": 1
     },
     {
       "id": "ilcaffe",
@@ -24,7 +24,7 @@
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 5
+      "nuove": 4
     },
     {
       "id": "frosinonetoday",
@@ -34,6 +34,18 @@
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinacorriere.it/asl-latina-rischia-il-pignoramento-precetto-da-555mila-euro",
+      "titolo": "ASL Latina rischia il pignoramento: precetto da 555mila euro",
+      "anteprima": "L’ASL di Latina finisce nuovamente sotto accusa per il mancato pagamento di risarcimenti stabiliti dai tribunali. Il caso più recente riguarda la morte di un uomo a Fondi nel 2003. Per questa vicenda, l’avvocato Renato Mattarelli, che assiste i…",
+      "data": "2026-12-17",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "fondi"
+      ]
+    },
     {
       "url": "https://www.h24notizie.com/2026/12/16/spendi-a-fondi-si-rinnova-lappello-di-fondi-vera",
       "titolo": "“Spendi a Fondi”, si rinnova l’appello di Fondi Vera",
