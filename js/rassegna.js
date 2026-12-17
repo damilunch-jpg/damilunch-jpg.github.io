@@ -1,13 +1,13 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-17T19:28:53+01:00",
+  "aggiornato": "2026-12-17T23:50:15+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 2
+      "nuove": 1
     },
     {
       "id": "latinacorriere",
@@ -82,6 +82,18 @@ window.M5S_RASSEGNA = {
       "comuni": [
         "monte-san-biagio",
         "terracina"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/17/lenola-aggredito-il-sindaco-magnafico-momenti-di-tensione-in-centro-intervengono-i-carabinieri",
+      "titolo": "Lenola, aggredito il sindaco Magnafico: momenti di tensione in centro, intervengono i Carabinieri",
+      "anteprima": "Incredulità e sconcerto a Lenola per quanto accaduto nelle scorse ore nel centro cittadino, dove il sindaco Fernando Magnafico è stato aggredito da un uomo poi fermato dai Carabinieri. Una vicenda che ha suscitato forte preoccupazione nella…",
+      "data": "2026-12-17",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "lenola"
       ]
     },
     {
