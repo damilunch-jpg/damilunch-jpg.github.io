@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-16T18:59:38+01:00",
+  "aggiornato": "2026-12-17T01:09:05+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -25,7 +25,7 @@ window.M5S_RASSEGNA = {
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 4
+      "nuove": 5
     },
     {
       "id": "frosinonetoday",
@@ -35,6 +35,18 @@ window.M5S_RASSEGNA = {
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.h24notizie.com/2026/12/16/spendi-a-fondi-si-rinnova-lappello-di-fondi-vera",
+      "titolo": "“Spendi a Fondi”, si rinnova l’appello di Fondi Vera",
+      "anteprima": "Da sei anni a questa parte, con l’arrivo del Natale, il movimento di partecipazione politica Fondi Vera rinnova il suo appello: “Fate i vostri acquisti nei negozi della nostra città“. Quest’anno non più solo un invito, ma una questione di…",
+      "data": "2026-12-16",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "fondi"
+      ]
+    },
     {
       "url": "https://www.latinacorriere.it/sezze-rimessa-per-attrezzi-abusiva-due-denunce",
       "titolo": "Sezze, rimessa per attrezzi abusiva: due denunce",
