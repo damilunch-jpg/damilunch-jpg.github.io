@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-18T17:17:03+01:00",
+  "aggiornato": "2026-12-18T21:38:28+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -25,7 +25,7 @@ window.M5S_RASSEGNA = {
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 3
+      "nuove": 2
     },
     {
       "id": "frosinonetoday",
@@ -35,6 +35,19 @@ window.M5S_RASSEGNA = {
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinatoday.it/attualita/calcio-vis-sezze-terracina-divieto-vendita-biglietti-20-dicembre-2026.html",
+      "titolo": "Partita con la Vis Sezze vietata ai tifosi del Terracina: scatta il divieto della Prefettura",
+      "anteprima": "Niente biglietti per i tifosi terracinesi “che anche in altre circostanze si è resa responsabile di gravi intemperanze”. Nel mirino anche gli episodi che hanno turbato l’ordine pubblico nei precedenti incontri tra le due squadre",
+      "data": "2026-12-18",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "sezze",
+        "terracina"
+      ]
+    },
     {
       "url": "https://www.latinatoday.it/cronaca/aggressione-sindaco-lenola-fernando-magnafico.html",
       "titolo": "Momenti di tensione a Lenola, il sindaco aggredito in strada",
@@ -64,6 +77,18 @@ window.M5S_RASSEGNA = {
       "url": "https://www.frosinonetoday.it/eventi/ceccano-serata-natalizia-in-memoria-di-don-luigi-mattone-con-le-ballate-di-moneti-e-spirito.html",
       "titolo": "Ceccano, serata natalizia in memoria di Don Luigi Mattone con le ballate di Moneti e Spirito",
       "anteprima": "La comunità di Ceccano si ritrova per celebrare lo spirito del Natale nel segno del ricordo e…",
+      "data": "2026-12-18",
+      "testata": "frosinonetoday",
+      "testataNome": "Frosinone Today",
+      "logo": "img/testate/frosinonetoday.png",
+      "comuni": [
+        "ceccano"
+      ]
+    },
+    {
+      "url": "https://www.frosinonetoday.it/attualita/ceccano-senza-gas-italgas-spiega-origine-disservizio.html",
+      "titolo": "Ceccano senza gas, Italgas spiega l’origine del disservizio: «Immesse aria nella rete per un’errata manovra»",
+      "anteprima": "Interruzioni e cali di pressione dalla serata di giovedì in alcune zone della città. La società esclude guasti ai propri impianti e ha attivato le squadre per le operazioni di spurgo",
       "data": "2026-12-18",
       "testata": "frosinonetoday",
       "testataNome": "Frosinone Today",
