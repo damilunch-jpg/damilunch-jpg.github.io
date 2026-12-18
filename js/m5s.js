@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_m5s.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_UFFICIALE = {
-  "aggiornato": "2026-12-18T15:48:34+01:00",
+  "aggiornato": "2026-12-18T21:10:56+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -17,6 +17,16 @@ window.M5S_UFFICIALE = {
     }
   ],
   "voci": [
+    {
+      "url": "https://www.movimento5stelle.eu/la-destra-in-piemonte-coerenza-questa-sconosciuta",
+      "titolo": "In Piemonte la destra inaugura in pompa magna i posti letto del piano Arcuri. A Roma la commissione Covid processa Conte. Coerenza, questa sconosciuta",
+      "anteprima": "Nei giorni scorsi la Capogruppo M5S in Consiglio regionale del Piemonte, Sarah Disabato, ha trasmesso ai componenti della Commissione parlamentare di inchiesta sul Covid-19 gli articoli di giornale con le immagini relative alle inaugurazioni in…",
+      "data": "2026-12-18",
+      "fonte": "nazionale",
+      "fonteNome": "Movimento 5 Stelle",
+      "etichetta": "Dal Nazionale",
+      "logo": "img/m5s/movimento5stelle.png"
+    },
     {
       "url": "https://www.movimento5stelle.eu/depressione-post-parto-in-friuli-venezia-giulia-50mila-euro-per-le-terapie-musicali-grazie-al-movimento-5-stelle",
       "titolo": "Depressione post parto: in Friuli-Venezia Giulia 50mila euro per le terapie musicali grazie al movimento 5 stelle!",
