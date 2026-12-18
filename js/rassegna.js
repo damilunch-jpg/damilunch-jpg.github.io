@@ -1,13 +1,13 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-17T23:50:15+01:00",
+  "aggiornato": "2026-12-18T17:17:03+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 1
+      "nuove": 2
     },
     {
       "id": "latinacorriere",
@@ -25,16 +25,53 @@ window.M5S_RASSEGNA = {
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 5
+      "nuove": 3
     },
     {
       "id": "frosinonetoday",
       "nome": "Frosinone Today",
       "esito": "ok",
-      "nuove": 1
+      "nuove": 2
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinatoday.it/cronaca/aggressione-sindaco-lenola-fernando-magnafico.html",
+      "titolo": "Momenti di tensione a Lenola, il sindaco aggredito in strada",
+      "anteprima": "Il racconto del primo cittadino che aveva invitato un uomo, sorpreso a urinare contro la parete del bancomat, ad avere un comportamento più decoroso. Intervengono i carabinieri; nessuna conseguenza per il primo cittadino",
+      "data": "2026-12-18",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "lenola"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/18/cittadinanza-italiana-come-funziona-lesame-di-italiano-b1-e-come-ci-si-prepara-in-provincia-di-latina",
+      "titolo": "Cittadinanza italiana: come funziona l’esame di italiano B1 e come ci si prepara in provincia di Latina",
+      "anteprima": "In provincia di Latina vivono oltre 55 mila cittadini stranieri, quasi un residente su dieci: dopo Roma, è la provincia del Lazio che ne conta di più. Le comunità più numerose sono la romena e l’indiana, quest’ultima con più di tredicimila…",
+      "data": "2026-12-18",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "fondi",
+        "terracina"
+      ]
+    },
+    {
+      "url": "https://www.frosinonetoday.it/eventi/ceccano-serata-natalizia-in-memoria-di-don-luigi-mattone-con-le-ballate-di-moneti-e-spirito.html",
+      "titolo": "Ceccano, serata natalizia in memoria di Don Luigi Mattone con le ballate di Moneti e Spirito",
+      "anteprima": "La comunità di Ceccano si ritrova per celebrare lo spirito del Natale nel segno del ricordo e…",
+      "data": "2026-12-18",
+      "testata": "frosinonetoday",
+      "testataNome": "Frosinone Today",
+      "logo": "img/testate/frosinonetoday.png",
+      "comuni": [
+        "ceccano"
+      ]
+    },
     {
       "url": "https://www.h24notizie.com/2026/12/17/roccagorga-tentano-di-rapinare-unanziana-fingendosi-carabinieri-due-persone-ai-domiciliari",
       "titolo": "Roccagorga, tentano di rapinare un’anziana fingendosi carabinieri: due persone ai domiciliari",
