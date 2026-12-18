@@ -1,13 +1,13 @@
 /* Generato da scripts/sync_m5s.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_UFFICIALE = {
-  "aggiornato": "2026-12-17T15:57:23+01:00",
+  "aggiornato": "2026-12-18T15:48:34+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "nazionale",
       "nome": "Movimento 5 Stelle",
       "esito": "ok",
-      "nuove": 3
+      "nuove": 1
     },
     {
       "id": "regionale",
@@ -17,6 +17,16 @@ window.M5S_UFFICIALE = {
     }
   ],
   "voci": [
+    {
+      "url": "https://www.movimento5stelle.eu/depressione-post-parto-in-friuli-venezia-giulia-50mila-euro-per-le-terapie-musicali-grazie-al-movimento-5-stelle",
+      "titolo": "Depressione post parto: in Friuli-Venezia Giulia 50mila euro per le terapie musicali grazie al movimento 5 stelle!",
+      "anteprima": "Dopo una maratona di tre giorni in Consiglio regionale è stata accolta la proposta della nostra consigliera regionale Rosaria Capozzi: 50.000 euro nel 2027 per un progetto di educazione musicale e canto corale rivolto alle mamme colpite da…",
+      "data": "2026-12-18",
+      "fonte": "nazionale",
+      "fonteNome": "Movimento 5 Stelle",
+      "etichetta": "Dal Nazionale",
+      "logo": "img/m5s/movimento5stelle.png"
+    },
     {
       "url": "https://www.movimento5stelle.eu/voto-fuori-sede-2027-tutto-quello-che-ce-da-sapere-per-fare-domanda",
       "titolo": "Voto fuori sede 2027: tutto quello che c’è da sapere per fare domanda",
