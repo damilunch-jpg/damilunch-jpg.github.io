@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_albo.py. Elenco degli atti letti dagli albi pretori. */
 window.M5S_ALBO = {
-  "aggiornato": "2026-12-18T03:11:06+01:00",
+  "aggiornato": "2026-12-18T05:19:25+01:00",
   "comuni": {
     "cori": {
       "ok": true,
@@ -445,7 +445,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Il portale dell'albo segnala una manutenzione in corso",
       "fonte": "https://servizionline.comune.sonnino.latina.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201895",
-      "aggiornato": "2026-12-18T03:11:06+01:00",
+      "aggiornato": "2026-12-18T05:19:25+01:00",
       "atti": []
     },
     "roccagorga": {
@@ -651,7 +651,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059016/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059016",
-      "aggiornato": "2026-12-18T03:04:07+01:00",
+      "aggiornato": "2026-12-18T05:19:13+01:00",
       "atti": [
         {
           "titolo": "PROVVEDIMENTO DI CANCELLAZIONE DALL'ANAGRAFE PER IRREPERIBILITA' CENSUARIA del Sig. G.K.O.",
@@ -709,7 +709,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059005",
-      "aggiornato": "2026-12-18T02:52:43+01:00",
+      "aggiornato": "2026-12-18T05:17:45+01:00",
       "atti": [
         {
           "titolo": "VARIAZIONE COMPENSATIVA TRA CAPITOLI DI SPESA APPARTENENTI ALLO STESSO MACRO-AGGREGATO (ART. 175, COMMA 5-QUATER, LETT. A), D.LGS. N. 267/000) Prot. n. 63936 del 15/12/2026",
@@ -767,7 +767,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059028/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059028",
-      "aggiornato": "2026-12-18T02:52:43+01:00",
+      "aggiornato": "2026-12-18T05:17:45+01:00",
       "atti": [
         {
           "titolo": "Chiusura pomeridiana degli uffici comunali nei giorni prefestivi 24 e 31 dicembre 2026 e apertura pomeridiana nei giorni 23 e 30 dicembre 2026",
@@ -916,7 +916,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile: il sito non ha risposto in tempo",
       "fonte": "https://www.halleyweb.com/c059019/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059019",
-      "aggiornato": "2026-12-18T02:54:14+01:00",
+      "aggiornato": "2026-12-18T05:19:13+01:00",
       "atti": [
         {
           "titolo": "Ristrutturazione del secondo livello di Palazzo Zaccaleoni da destinare a sede di un istituto tecnico superiore - settore turismo. Opere di manutenzione ordinaria e straordinaria. Approvazione del progetto esecutivo e richiesta di mutuo alla Cassa Depositi e Prestiti S.p.A. per  630.000,00. CUP I12F26000650005",
@@ -1214,7 +1214,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.comunedisermoneta.it/c059027/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-18T03:04:33+01:00",
+      "aggiornato": "2026-12-18T05:19:13+01:00",
       "atti": [
         {
           "titolo": "Det. LIQUIDAZIONE fornitura Verbali per Sanzioni CdS rif. My'O-EDK",
@@ -1328,7 +1328,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-18T03:04:33+01:00",
+      "aggiornato": "2026-12-18T05:19:13+01:00",
       "atti": [
         {
           "titolo": "Istituzione di Divieto di Sosta e di Transito per svolgimento dell'evento \"NATALE A ROCCA MASSIMA\" in programma dall'8/12/2026 al 6/1/2027, organizzato dal Comune di Rocca Massima in collaborazione con le associazioni culturali del territorio",
