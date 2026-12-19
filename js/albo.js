@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_albo.py. Elenco degli atti letti dagli albi pretori. */
 window.M5S_ALBO = {
-  "aggiornato": "2026-12-19T03:12:22+01:00",
+  "aggiornato": "2026-12-19T05:15:40+01:00",
   "comuni": {
     "cori": {
       "ok": true,
@@ -443,9 +443,9 @@ window.M5S_ALBO = {
     "sonnino": {
       "ok": false,
       "esito": "errore",
-      "errore": "Il portale dell'albo segnala una manutenzione in corso",
+      "errore": "Fonte non raggiungibile: il sito non ha risposto in tempo",
       "fonte": "https://servizionline.comune.sonnino.latina.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201895",
-      "aggiornato": "2026-12-19T03:12:22+01:00",
+      "aggiornato": "2026-12-19T05:15:40+01:00",
       "atti": []
     },
     "roccagorga": {
@@ -658,7 +658,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059016/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059016",
-      "aggiornato": "2026-12-19T03:04:51+01:00",
+      "aggiornato": "2026-12-19T05:14:12+01:00",
       "atti": [
         {
           "titolo": "PROVVEDIMENTO DI CANCELLAZIONE DALL'ANAGRAFE PER IRREPERIBILITA' CENSUARIA del Sig. C.S.",
@@ -716,7 +716,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059005",
-      "aggiornato": "2026-12-19T02:49:22+01:00",
+      "aggiornato": "2026-12-19T05:12:39+01:00",
       "atti": [
         {
           "titolo": "PUBBLICAZIONE ELENCO IRREPERIBILI N. 135/2026 - ART. 143",
@@ -774,7 +774,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059028/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059028",
-      "aggiornato": "2026-12-19T02:49:22+01:00",
+      "aggiornato": "2026-12-19T05:12:39+01:00",
       "atti": [
         {
           "titolo": "Trattenimento in servizio di un dipendente appartenente all'area degli operatori esperti, ai sensi dell'art. 1, comma 165, della legge 30 dicembre 2024, n. 207, recante 'Bilancio di previsione dello Stato per l'anno finanziario 2025 e bilancio pluriennale per il triennio 2025-2027'. DETERMINAZIONI.",
@@ -923,7 +923,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile: il sito non ha risposto in tempo",
       "fonte": "https://www.halleyweb.com/c059019/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059019",
-      "aggiornato": "2026-12-19T02:50:52+01:00",
+      "aggiornato": "2026-12-19T05:14:12+01:00",
       "atti": [
         {
           "titolo": "Regolamentazione provvisoria della circolazione veicolare nel Borgo di Fossanova, in occasione di un raduno di auto d'epoca, organizzato dal Circolo Pontino della Manovella di Latina, per il giorno 20 DICEMBRE 2026.",
@@ -1221,7 +1221,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.comunedisermoneta.it/c059027/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-19T03:05:13+01:00",
+      "aggiornato": "2026-12-19T05:14:12+01:00",
       "atti": [
         {
           "titolo": "SERVIZIO DI DISINFESTAZIONE E DERATTIZZAZIONE STRAORDINARIA PRESSO EDIFICI COMUNALI E TERRITORIO - Decisione di contrarre (art. 17, comma 1, D.Lgs. 36/2023), Affidamento servizio (art. 50, comma 1, lett. b) D.Lgs. 36/2023), e impegno di spesa (Smart CIG: BE5489DBE8)",
@@ -1335,7 +1335,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-19T03:05:13+01:00",
+      "aggiornato": "2026-12-19T05:14:12+01:00",
       "atti": [
         {
           "titolo": "Istituzione di Divieto di Sosta e di Transito per svolgimento dell'evento \"NATALE A ROCCA MASSIMA\" in programma dall'8/12/2026 al 6/1/2027, organizzato dal Comune di Rocca Massima in collaborazione con le associazioni culturali del territorio",
