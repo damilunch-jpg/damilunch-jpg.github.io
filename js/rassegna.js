@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-18T21:38:28+01:00",
+  "aggiornato": "2026-12-19T18:39:44+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -13,7 +13,7 @@ window.M5S_RASSEGNA = {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 2
+      "nuove": 1
     },
     {
       "id": "ilcaffe",
@@ -25,7 +25,7 @@ window.M5S_RASSEGNA = {
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 2
+      "nuove": 1
     },
     {
       "id": "frosinonetoday",
@@ -35,6 +35,30 @@ window.M5S_RASSEGNA = {
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinatoday.it/sport/volley/verona-cisterna-20-dicembre-2026.html",
+      "titolo": "Cisterna Volley: Superlega al giro di boa, domenica l'ultima di andata",
+      "anteprima": "La gara di Verona vale un posto in Coppa Italia",
+      "data": "2026-12-19",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/cisterna-volley-a-verona-per-staccare-il-pass-coppa-italia",
+      "titolo": "Cisterna Volley, a Verona per staccare il pass Coppa Italia",
+      "anteprima": "Basta un punto ai ragazzi di coach Morato per entrare tra le prime otto senza guardare gli altri campi. Fischio d'inizio alle ore 18 al Pala Magis.",
+      "data": "2026-12-19",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
     {
       "url": "https://www.latinatoday.it/attualita/calcio-vis-sezze-terracina-divieto-vendita-biglietti-20-dicembre-2026.html",
       "titolo": "Partita con la Vis Sezze vietata ai tifosi del Terracina: scatta il divieto della Prefettura",
