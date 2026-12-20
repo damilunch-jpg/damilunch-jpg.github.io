@@ -1,19 +1,19 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-20T19:28:30+01:00",
+  "aggiornato": "2026-12-20T23:27:29+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 6
+      "nuove": 7
     },
     {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 3
+      "nuove": 4
     },
     {
       "id": "ilcaffe",
@@ -35,6 +35,18 @@ window.M5S_RASSEGNA = {
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinatoday.it/cronaca/morto-14enne-sermoneta-20-dicembre-2026.html",
+      "titolo": "Tragedia a Sermoneta, 14enne trovato senza vita in casa",
+      "anteprima": "A fare la scoperta la madre; sul posto oltre all’intervento dei sanitari del 118 anche quello dei carabinieri a cui sono affidate le indagini",
+      "data": "2026-12-20",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "sermoneta"
+      ]
+    },
     {
       "url": "https://www.latinacorriere.it/scandalo-a-cisternaa-pugile-tira-testata-ad-un-arbitro",
       "titolo": "Scandalo a Cisterna, pugile colpisce l'arbitro con una testata",
@@ -91,6 +103,18 @@ window.M5S_RASSEGNA = {
       "testata": "latinatoday",
       "testataNome": "Latina Today",
       "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/cisterna-volley-ko-indolore-e-final-eight-di-coppa-italia",
+      "titolo": "Cisterna Volley, ko indolore: è Final Eight di Coppa Italia",
+      "anteprima": "I pontini della provincia perdono contro Verona ma accedono comunque alla fase finale della Coppa Italia",
+      "data": "2026-12-20",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
       "comuni": [
         "cisterna-di-latina"
       ]
