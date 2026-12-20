@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-19T18:39:44+01:00",
+  "aggiornato": "2026-12-20T14:25:17+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -24,16 +24,28 @@
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 1
+      "nuove": 0
     },
     {
       "id": "frosinonetoday",
       "nome": "Frosinone Today",
       "esito": "ok",
-      "nuove": 2
+      "nuove": 1
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinatoday.it/cronaca/incidente-stradale/morto-terracina-borgo-hermada-20-dicembre-2026.html",
+      "titolo": "Incidente a Borgo Hermada, fuori strada un’auto con cinque ragazzi: un morto e quattro feriti",
+      "anteprima": "E’ il bilancio del sinistro che nella notte si è verificato nella frazione di Terracina; sul posto sanitari del 118 e polizia stradale",
+      "data": "2026-12-20",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "terracina"
+      ]
+    },
     {
       "url": "https://www.latinatoday.it/sport/volley/verona-cisterna-20-dicembre-2026.html",
       "titolo": "Cisterna Volley: Superlega al giro di boa, domenica l'ultima di andata",
