@@ -1,19 +1,19 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-20T14:25:17+01:00",
+  "aggiornato": "2026-12-20T19:28:30+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 2
+      "nuove": 6
     },
     {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 1
+      "nuove": 3
     },
     {
       "id": "ilcaffe",
@@ -36,9 +36,81 @@ window.M5S_RASSEGNA = {
   ],
   "notizie": [
     {
+      "url": "https://www.latinacorriere.it/scandalo-a-cisternaa-pugile-tira-testata-ad-un-arbitro",
+      "titolo": "Scandalo a Cisterna, pugile colpisce l'arbitro con una testata",
+      "anteprima": "Una macchia enorme sulla Boxing Night di Cisterna di Latina, divenuta virale a livello nazionale: aggredito un arbitro",
+      "data": "2026-12-20",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/l-u19-gold-del-basket-bee-vola-ai-quarti-di-finale",
+      "titolo": "Play off U19 Gold, il Basket Bee Sermoneta vola ai quarti di finale",
+      "anteprima": "I ragazzi di Coach Pascarelli stupiscono tutti. Ora si giocano l'accesso in semifinale contro l'Eurobasket Roma.",
+      "data": "2026-12-20",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "sermoneta"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/incidente-stradale/morto-leonardo-valletta-borgo-hermada-pontinia.html",
+      "titolo": "Leonardo Valletta morto a 16 anni nell’incidente a Borgo Hermada. Due comunità in lutto",
+      "anteprima": "Il giovane originario di Pontinia ha perso la vita nel sinistro che nella notte c’è stato nella frazione di Terracina. Il sindaco Tombolillo: “Una perdita così grande e ingiusta, che colpisce duramente l’intera comunità”",
+      "data": "2026-12-20",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "terracina"
+      ]
+    },
+    {
       "url": "https://www.latinatoday.it/cronaca/incidente-stradale/morto-terracina-borgo-hermada-20-dicembre-2026.html",
-      "titolo": "Incidente a Borgo Hermada, fuori strada un’auto con cinque ragazzi: un morto e quattro feriti",
+      "titolo": "Incidente a Borgo Hermada: muore un ragazzo di 16 anni, altri quattro feriti",
       "anteprima": "E’ il bilancio del sinistro che nella notte si è verificato nella frazione di Terracina; sul posto sanitari del 118 e polizia stradale",
+      "data": "2026-12-20",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "terracina"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/sport/altro/pugile-rizzieri-testata-arbitro-cisterna.html",
+      "titolo": "Follia sul ring: testata del pugile Rizzieri all'arbitro dopo la squalifica",
+      "anteprima": "E’ accaduto a Cisterna durante l’incontro valido per il titolo Wbc Mediterraneo Pesi Mosca. Rizzieri ha colpito con una leggera, ma comunque gravissima, testata l’arbitro dopo la squalifica per colpi irregolari",
+      "data": "2026-12-20",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/incidente-stradale/carola-sagliocco-latina-leonardo-valletta-pontinia-borgo-hermada.html",
+      "titolo": "Carola e Leonardo morti in due incidenti: una notte drammatica sulle strade pontine",
+      "anteprima": "Una domenica di sangue sulle strade pontine: i due sinistri nell’arco di poco tempo, il primo in via del Crocifisso a Latina e il secondo a Borgo Hermada, Terracina",
+      "data": "2026-12-20",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "terracina"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/attualita/capodanno-2026-divieto-botti-terracina.html",
+      "titolo": "Capodanno, vietati botti e fuochi d’artificio a Terracina",
+      "anteprima": "L’ordinanza firmata dal sindaco Giannetti, quando ci si prepara a entrare nel vivo delle festività natalizie; il provvedimento valido per una settimana, dal 31 dicembre al 6 gennaio",
       "data": "2026-12-20",
       "testata": "latinatoday",
       "testataNome": "Latina Today",
