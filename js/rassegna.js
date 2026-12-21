@@ -1,13 +1,13 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-20T23:27:29+01:00",
+  "aggiornato": "2026-12-21T09:59:35+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 7
+      "nuove": 8
     },
     {
       "id": "latinacorriere",
@@ -31,10 +31,34 @@ window.M5S_RASSEGNA = {
       "id": "frosinonetoday",
       "nome": "Frosinone Today",
       "esito": "ok",
-      "nuove": 1
+      "nuove": 0
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinatoday.it/sport/volley/verona-cisterna-3-0-tabellini-commenti-20-dicembre-2026.html",
+      "titolo": "Il Cisterna Volley torna da Verona senza punti, ma con la qualificazione alla Coppa Italia",
+      "anteprima": "Gli uomini di coach Morato cedono in tre set ai padroni di casa che li sorpassano in classifica e salgono al sesto posto. Settimo per i pontini che ai quarti di Coppa Italia affronteranno la Lube Civitanova",
+      "data": "2026-12-21",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/attualita/comuni-ricicloni-ecoforum-dossier-legambiente-2026-latina-lazio.html",
+      "titolo": "Comuni ricicloni e \"rifiuti free\": Maenza prima nel Lazio. Latina arretra ancora",
+      "anteprima": "I dati contenuti nel nuovo dossier Ecoforum presentato da Legambiente nel Lazio. Menzione speciale a Fondi che dal 2019 ha una raccolta differenziata che supera l'80%",
+      "data": "2026-12-21",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "fondi"
+      ]
+    },
     {
       "url": "https://www.latinatoday.it/cronaca/morto-14enne-sermoneta-20-dicembre-2026.html",
       "titolo": "Tragedia a Sermoneta, 14enne trovato senza vita in casa",
