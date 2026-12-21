@@ -1,14 +1,28 @@
 /* Generato da scripts/sync_albo.py. Elenco degli atti letti dagli albi pretori. */
 window.M5S_ALBO = {
-  "aggiornato": "2026-12-21T02:59:35+01:00",
+  "aggiornato": "2026-12-21T05:41:16+01:00",
   "comuni": {
     "cori": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile: il sito non ha risposto in tempo",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1233954",
-      "aggiornato": "2026-12-21T02:52:14+01:00",
+      "aggiornato": "2026-12-21T05:37:03+01:00",
       "atti": [
+        {
+          "titolo": "LIQUIDAZIONE FATTURA - PENNACCHI,VINCENZO 14-12-2026/6/PA (2026.01.1012) (DETERMINA/2026/1143/18-12-2026)(AREA 4- GRANDI OPERE E LAVORI PUBBLICI - 102)",
+          "data": "2026-12-20",
+          "tipo": "Determinazioni",
+          "numero": "1531/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1233954&w3cbt=S&StwEvent=91000302&IdMePubblica=8761"
+        },
+        {
+          "titolo": "LIQUIDAZIONE FATTURA - PALOMBELLI,STEFANO 15-12-2026/FPA 8/26 (2026.01.1014) (DETERMINA/2026/1142/18-12-2026)(AREA 4- GRANDI OPERE E LAVORI PUBBLICI - 101)",
+          "data": "2026-12-20",
+          "tipo": "Determinazioni",
+          "numero": "1530/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1233954&w3cbt=S&StwEvent=91000302&IdMePubblica=8760"
+        },
         {
           "titolo": "LIQUIDAZIONE PER EVENTI NATALIZI 2026-2027 (DETERMINA/2026/1144/18-12-2026)(AREA 2 - WELFARE - 310)",
           "data": "2026-12-18",
@@ -171,25 +185,11 @@ window.M5S_ALBO = {
           "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1233954&w3cbt=S&StwEvent=91000302&IdMePubblica=8738"
         },
         {
-          "titolo": "LIQUIDAZIONE FATTURA - SOC. COOP. SOCIALE IL QUADRIFOGLIO A R.L. 03-11-2026/1312 (2026.01.999) (DETERMINA/2026/1104/11-12-2026)(AREA 2 - WELFARE - 297)",
-          "data": "2026-12-14",
-          "tipo": "Determinazioni",
-          "numero": "1500/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1233954&w3cbt=S&StwEvent=91000302&IdMePubblica=8730"
-        },
-        {
           "titolo": "LIQUIDAZIONE FATTURA - ESPERIENZA PA SRL 10-12-2026/2/A (2026.01.1000) (DETERMINA/2026/1119/14-12-2026)( AREA 1- ECONOMICO - FINANZIARIA - 166)",
           "data": "2026-12-14",
           "tipo": "Determinazioni",
           "numero": "1506/2026",
           "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1233954&w3cbt=S&StwEvent=91000302&IdMePubblica=8736"
-        },
-        {
-          "titolo": "IMPEGNO DI SPESA SINISTRO DEL 24.12.2025 (DETERMINA/2026/1115/12-12-2026)(AREA 5 - AFFARI GENERALI - 141)",
-          "data": "2026-12-14",
-          "tipo": "Determinazioni",
-          "numero": "1499/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1233954&w3cbt=S&StwEvent=91000302&IdMePubblica=8729"
         },
         {
           "titolo": "IMPEGNO DI SPESA PER FESTIVITÀ NATALIZIA 2026-2027 (DETERMINA/2026/1111/12-12-2026)(AREA 2 - WELFARE - 298)",
@@ -222,11 +222,11 @@ window.M5S_ALBO = {
       ]
     },
     "bassiano": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile: il sito non ha risposto in tempo",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://servizionline.comune.bassiano.lt.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200145",
-      "aggiornato": "2026-12-21T02:53:40+01:00",
+      "aggiornato": "2026-12-21T05:37:39+01:00",
       "atti": [
         {
           "titolo": "COMUNE DI BASSIANO",
@@ -443,9 +443,9 @@ window.M5S_ALBO = {
     "sonnino": {
       "ok": false,
       "esito": "errore",
-      "errore": "Fonte non raggiungibile: il sito non ha risposto in tempo",
+      "errore": "Il portale dell'albo segnala una manutenzione in corso",
       "fonte": "https://servizionline.comune.sonnino.latina.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201895",
-      "aggiornato": "2026-12-21T02:59:35+01:00",
+      "aggiornato": "2026-12-21T05:41:16+01:00",
       "atti": []
     },
     "roccagorga": {
@@ -654,11 +654,11 @@ window.M5S_ALBO = {
       ]
     },
     "norma": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://www.halleyweb.com/c059016/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059016",
-      "aggiornato": "2026-12-21T02:53:40+01:00",
+      "aggiornato": "2026-12-21T05:38:16+01:00",
       "atti": [
         {
           "titolo": "Lavori ed interventi di pulizia strade di montagna del Comune di Norma - CIG: BE616D593F - Impegno e liquidazione fattura n. 18 del 09 Dicembre 2026 importo complessivo euro 5.978,00 ditta SMT 2000 di Pistilli Tonino codice creditore 101022",
@@ -668,18 +668,18 @@ window.M5S_ALBO = {
           "url": "https://www.halleyweb.com/c059016/mc/mc_p_dettaglio.php?id_pubbl=4890"
         },
         {
+          "titolo": "ATTIVAZIONE AREA PEDONALE URBANA ANTICIPO MERCATO SETTIMANALE 21 E 28 DICEMBRE 2026",
+          "data": "2026-12-18",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.halleyweb.com/c059016/mc/mc_p_dettaglio.php?id_pubbl=4891"
+        },
+        {
           "titolo": "PROVVEDIMENTO DI CANCELLAZIONE DALL'ANAGRAFE PER IRREPERIBILITA' CENSUARIA del Sig. C.S.",
           "data": "2026-12-16",
           "tipo": "",
           "numero": "",
           "url": "https://www.halleyweb.com/c059016/mc/mc_p_dettaglio.php?id_pubbl=4885"
-        },
-        {
-          "titolo": "LAVORI DI MANUTENZIONE LOCALE ALL'INTERNO DELL'IMMOBILE COMUNALE VIA SALVO D'ACQUISTO - CIG. BE3BD50582 - Liquidazione fattura FPA12 n. 56 del 14/12/2026",
-          "data": "2026-12-14",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.halleyweb.com/c059016/mc/mc_p_dettaglio.php?id_pubbl=4884"
         },
         {
           "titolo": "Servizio di Igiene Urbana - Affidamento di nuovo incarico professionale per lo svolgimento delle funzioni di Direttore dell'Esecuzione del Contratto (DEC) del servizio di raccolta e trasporto dei rifiuti solidi urbani del Comune di Norma, nelle more dell'...",
@@ -712,11 +712,11 @@ window.M5S_ALBO = {
       ]
     },
     "cisterna-di-latina": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059005",
-      "aggiornato": "2026-12-21T02:44:16+01:00",
+      "aggiornato": "2026-12-21T05:26:39+01:00",
       "atti": [
         {
           "titolo": "Impegno di spesa per rimborso somme non dovute a titolo di Tari",
@@ -770,11 +770,11 @@ window.M5S_ALBO = {
       ]
     },
     "sezze": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://www.halleyweb.com/c059028/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059028",
-      "aggiornato": "2026-12-21T02:44:16+01:00",
+      "aggiornato": "2026-12-21T05:26:04+01:00",
       "atti": [
         {
           "titolo": "Trattenimento in servizio di un dipendente appartenente all'area degli operatori esperti, ai sensi dell'art. 1, comma 165, della legge 30 dicembre 2024, n. 207, recante 'Bilancio di previsione dello Stato per l'anno finanziario 2025 e bilancio pluriennale per il triennio 2025-2027'. DETERMINAZIONI.",
@@ -812,18 +812,25 @@ window.M5S_ALBO = {
           "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27150"
         },
         {
-          "titolo": "POSTA CERTIFICATA: PROGETTO DI FATTIBILITÀ TECNICO ECONOMICA RELATIVO AL \"RADDOPPIO CONDOTTA DI COLLEGAMENTO DA SARDELLANE ALLA VIA APPIA FINO AL PARTITORE SISTO II LOTTO - CUP G22E24000110005\"- COD. PDI. 72 - CONFERENZA DI SERVIZI DECISORIA EX ART",
+          "titolo": "Impegno di spesa contributi totali o parziali per il rimborso dei libri di testo e sussidi didattici per la scuola Secondaria di I° e II° grado erogati dalla Regione Lazio a.s. 2026/2027",
           "data": "2026-12-15",
           "tipo": "",
           "numero": "",
-          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27139"
+          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27160"
         },
         {
-          "titolo": "Avviso di rilascio autorizzazione allo scarico delle acque reflue domestiche. Autorizzazione n. 029 del 15/12/2026 - Richiesta pubblicazione avviso su Albo Pretorio",
+          "titolo": "Assunzione di impegno di spesa a completamento retta per nucleo familiare madre + bambino presso Comunità gestita Società cooperativa Sociale Onlus Il Girotondo",
           "data": "2026-12-15",
           "tipo": "",
           "numero": "",
-          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27140"
+          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27161"
+        },
+        {
+          "titolo": "Accertamento somme erogate dalla Regione Lazio per i contributi relativi al rimborso totale o parziale dei libri di testo e sussidi didattici per la Scuola Secondaria di I° e II° grado a.s. 2026/2027",
+          "data": "2026-12-15",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27159"
         },
         {
           "titolo": "Intervento di messa a norma degli edifici scolastici - Scuola Primaria e dell'Infanzia di Via Piagge Marine n. 8 - Impegno di spesa conseguente all'approvazione della perizia di variante in favore dell'impresa RU.MA. COSTRUZIONI DI ANTONIO RUSSO - CUP C15B19000010002 - CIG 99846444E2.",
@@ -896,13 +903,6 @@ window.M5S_ALBO = {
           "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27143"
         },
         {
-          "titolo": "Servizio integrato di disinfestazione, derattizzazione, profilassi antimurina, monitoraggio e controllo degli infestanti presso immobili comunali, edifici scolastici e spazi pubblici - Durata 24 mesi - Decisione a contrarre e contestuale affidamento diretto ai sensi degli artt. 17, comma 2, e 50, comma 1, lett. b), del D.Lgs. 36/2023 - Approvazione risultanze Net4Market e assunzione degli impegni pluriennali e copertura integrale sul capitolo 4721 - CIG BDF4F5398A.",
-          "data": "2026-12-05",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.halleyweb.com/c059028/mc/mc_p_dettaglio.php?id_pubbl=27141"
-        },
-        {
           "titolo": "Riorganizzazione funzionale degli uffici comunali - Servizio di trasferimento completo, imballaggio, movimentazione, trasporto e ricollocamento dell'archivio documentale comunale dalla sede di Via Armando Diaz n. 1 alla sede di Piazza Margherita. Decisione a contrarre e contestuale affidamento diretto alla società M.G.A. SRL SEMPLIFICATA, ai sensi degli artt. 17, comma 2, e 50, comma 1, lett. b), del D.Lgs. n. 36/2023 e ss.mm.ii. - Approvazione dell'offerta economica e assunzione dell'impegno di",
           "data": "2026-12-05",
           "tipo": "",
@@ -919,11 +919,11 @@ window.M5S_ALBO = {
       ]
     },
     "priverno": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile: il sito non ha risposto in tempo",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://www.halleyweb.com/c059019/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059019",
-      "aggiornato": "2026-12-21T02:45:47+01:00",
+      "aggiornato": "2026-12-21T05:34:52+01:00",
       "atti": [
         {
           "titolo": "Regolamentazione provvisoria della circolazione veicolare nel Borgo di Fossanova, in occasione di un raduno di auto d'epoca, organizzato dal Circolo Pontino della Manovella di Latina, per il giorno 20 DICEMBRE 2026.",
@@ -998,11 +998,11 @@ window.M5S_ALBO = {
       ]
     },
     "roccasecca-dei-volsci": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile: il sito non ha risposto in tempo",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00034611",
-      "aggiornato": "2026-12-21T02:50:47+01:00",
+      "aggiornato": "2026-12-21T05:35:25+01:00",
       "atti": [
         {
           "titolo": "INTERVENTO DI RIFACIMENTO E MANUTENZIONE STRAORDINARIA DELLA STRADA COMUNALE DI VIA LA SELVA. ATTO DI INDIRIZZO ED APPROVAZIONE \"QUADRO ESIGENZIALE (Q.E.) E \"DOCUMENTO DI INDIRIZZO ALLA PROGETTAZIONE\" (D.I.P.) (GIUNTA/2026/50/29-10-2026)",
@@ -1217,11 +1217,11 @@ window.M5S_ALBO = {
       ]
     },
     "sermoneta": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://www.comunedisermoneta.it/c059027/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-21T02:54:04+01:00",
+      "aggiornato": "2026-12-21T05:39:25+01:00",
       "atti": [
         {
           "titolo": "Avviso modifica impianti telefonici ILIAD SPA",
@@ -1331,11 +1331,11 @@ window.M5S_ALBO = {
       ]
     },
     "rocca-massima": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-21T02:54:04+01:00",
+      "aggiornato": "2026-12-21T05:39:55+01:00",
       "atti": [
         {
           "titolo": "APPROVAZIONE DELLA RICOGNIZIONE TECNICO-AMMINISTRATIVA E CONTABILE E DEL RIEPILOGO DELLA SPESA RELATIVA ALL'INTERVENTO DI REALIZZAZIONE DI MICRONIDO COMUNALE AL PIANO TERRA DI IMMOBILE GIÀ DESTINATO A SCUOLA DELL'INFANZIA - \"SCUOLA STATALE DELL'INFANZIA MAESTRA RAFFAELA MARCHETTI - BOSCHETTO - LINEA D'INTERVENTO B\" - CUP C42B25000050002 - CIG BB0F9DB4C4.",
@@ -1389,12 +1389,19 @@ window.M5S_ALBO = {
       ]
     },
     "ceccano": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile: il sito non ha risposto in tempo",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597",
-      "aggiornato": "2026-12-21T02:58:09+01:00",
+      "aggiornato": "2026-12-21T05:41:03+01:00",
       "atti": [
+        {
+          "titolo": "REVISIONE SEMESTRALE DELLE LISTE ELETTORALI - DEPOSITO",
+          "data": "2026-12-21",
+          "tipo": "Manifesti del Comune",
+          "numero": "2205/2026",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21535"
+        },
         {
           "titolo": "MISURE STRAORDINARIE DI SICUREZZA E TUTELA DELL'ORDINE PUBBLICO IN OCCASIONE DELL'INCONTRO SPORTIVO DA TENERSI PRESSO LO STADIO COMUNALE \"DANTEPOPOLLA\" NELLA GIORNATA DEL 20.12.2026 (CECCANO – VIS ARTENA). (ORDINANZE/2026/136/18-12-2026)",
           "data": "2026-12-18",
@@ -1569,13 +1576,6 @@ window.M5S_ALBO = {
           "tipo": "Delibere di Giunta",
           "numero": "2176/2026",
           "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21650"
-        },
-        {
-          "titolo": "APPROVAZIONE TARIFFE SERVIZIO MENSA E REFEZIONE SCOLASTICA PER L'ESERCIZIO FINANZIARIO 2027. (GIUNTA/2026/308/10-12-2026)",
-          "data": "2026-12-16",
-          "tipo": "Delibere di Giunta",
-          "numero": "2175/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21649"
         },
         {
           "titolo": "APPROVAZIONE TARIFFE E CANONI DI CONCESSIONE ED UTILIZZO DELLE STRUTTURE E DEI LOCALI DI PROPRIETÀ COMUNALE. ANNUALITÀ 2027. (GIUNTA/2026/311/10-12-2026)",
