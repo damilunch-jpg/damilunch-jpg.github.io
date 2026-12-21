@@ -1,13 +1,13 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-21T09:59:35+01:00",
+  "aggiornato": "2026-12-21T20:02:00+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 8
+      "nuove": 6
     },
     {
       "id": "latinacorriere",
@@ -25,16 +25,28 @@ window.M5S_RASSEGNA = {
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 0
+      "nuove": 2
     },
     {
       "id": "frosinonetoday",
       "nome": "Frosinone Today",
       "esito": "ok",
-      "nuove": 0
+      "nuove": 1
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinacorriere.it/sezze-furto-in-una-ditta-edile-i-carabinieri-arrestano-un-37enne",
+      "titolo": "Sezze, furto in un’azienda edile: arrestato un 37enne dai carabinieri",
+      "anteprima": "Furto aggravato e resistenza a pubblico ufficiale: i carabinieri hanno arrestato in flagranza un 37enne a Sezze. La refurtiva è stata restituita al proprietario; il giudice ha convalidato l’arresto.",
+      "data": "2026-12-21",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "sezze"
+      ]
+    },
     {
       "url": "https://www.latinatoday.it/sport/volley/verona-cisterna-3-0-tabellini-commenti-20-dicembre-2026.html",
       "titolo": "Il Cisterna Volley torna da Verona senza punti, ma con la qualificazione alla Coppa Italia",
@@ -48,9 +60,57 @@ window.M5S_RASSEGNA = {
       ]
     },
     {
+      "url": "https://www.h24notizie.com/2026/12/21/furto-notturno-in-una-ditta-edile-arrestato-dai-carabinieri",
+      "titolo": "Furto notturno in una ditta edile, arrestato dai carabinieri",
+      "anteprima": "Durante la nottata tra domenica e lunedì, a Sezze, i carabinieri della sezione Radiomobile della Compagnia di Latina hanno tratto in arresto in flagranza di reato un nordafricano di 37 anni, ritenuto responsabile dei reati di furto aggravato e…",
+      "data": "2026-12-21",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "sezze"
+      ]
+    },
+    {
+      "url": "https://www.frosinonetoday.it/attualita/frecciarossa-roma-bari-bloccato-frusinate-passeggeri-fermi-per-ore.html",
+      "titolo": "Frecciarossa Roma-Bari bloccato nel Frusinate: passeggeri fermi per ore",
+      "anteprima": "Disagi domenica 20 dicembre sulla linea ferroviaria tra Ceccano e Anagni. Un guasto tecnico ha fermato il treno in galleria",
+      "data": "2026-12-21",
+      "testata": "frosinonetoday",
+      "testataNome": "Frosinone Today",
+      "logo": "img/testate/frosinonetoday.png",
+      "comuni": [
+        "ceccano"
+      ]
+    },
+    {
       "url": "https://www.latinatoday.it/attualita/comuni-ricicloni-ecoforum-dossier-legambiente-2026-latina-lazio.html",
       "titolo": "Comuni ricicloni e \"rifiuti free\": Maenza prima nel Lazio. Latina arretra ancora",
       "anteprima": "I dati contenuti nel nuovo dossier Ecoforum presentato da Legambiente nel Lazio. Menzione speciale a Fondi che dal 2019 ha una raccolta differenziata che supera l'80%",
+      "data": "2026-12-21",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/21/ancora-drammi-sulle-strade-pontine-morti-una-25enne-e-un-16enne",
+      "titolo": "Ancora drammi sulle strade pontine: morti una 25enne e un 16enne",
+      "anteprima": "Ancora un weekend drammatico, sulle strade della provincia di Latina. Nella notte tra sabato e domenica sono morti due giovani: a Latina la 25enne Carola Sagliocco e a Terracina il 16enne di Pontinia Leonardo Valletta, vittime di due incidenti in…",
+      "data": "2026-12-21",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "terracina"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/eventi/il-teatro-nelle-scuole-gaeta-fondi.html",
+      "titolo": "Al Cinema Ariston di Gaeta e al teatro Nino Canale di Fondi arriva \"Il teatro nelle scuole”",
+      "anteprima": "Cosa accadrebbe se una scuola si trasformasse in una vera compagnia teatrale? Se gli studenti…",
       "data": "2026-12-21",
       "testata": "latinatoday",
       "testataNome": "Latina Today",
