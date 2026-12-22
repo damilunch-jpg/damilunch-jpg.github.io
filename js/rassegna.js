@@ -1,19 +1,19 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-21T20:02:00+01:00",
+  "aggiornato": "2026-12-22T09:58:27+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 6
+      "nuove": 5
     },
     {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 4
+      "nuove": 5
     },
     {
       "id": "ilcaffe",
@@ -31,10 +31,22 @@ window.M5S_RASSEGNA = {
       "id": "frosinonetoday",
       "nome": "Frosinone Today",
       "esito": "ok",
-      "nuove": 1
+      "nuove": 0
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinacorriere.it/finto-nutrizionista-nei-guai-a-sezze-sigilli-allo-studio",
+      "titolo": "Finto nutrizionista nei guai a Sezze: sigilli allo studio",
+      "anteprima": "Sequestrati ambulatorio, strumenti per le visite e carte dei pazienti per fermare l’attività e stimare i ricavi in nero",
+      "data": "2026-12-22",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "sezze"
+      ]
+    },
     {
       "url": "https://www.latinacorriere.it/sezze-furto-in-una-ditta-edile-i-carabinieri-arrestano-un-37enne",
       "titolo": "Sezze, furto in un’azienda edile: arrestato un 37enne dai carabinieri",
