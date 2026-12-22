@@ -1,19 +1,19 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-22T09:58:27+01:00",
+  "aggiornato": "2026-12-22T17:51:00+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 5
+      "nuove": 6
     },
     {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 5
+      "nuove": 6
     },
     {
       "id": "ilcaffe",
@@ -25,7 +25,7 @@ window.M5S_RASSEGNA = {
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 2
+      "nuove": 4
     },
     {
       "id": "frosinonetoday",
@@ -36,6 +36,102 @@ window.M5S_RASSEGNA = {
   ],
   "notizie": [
     {
+      "url": "https://www.h24notizie.com/2026/12/22/terracina-cassino-divieto-di-vendita-dei-biglietti-ai-residenti-in-provincia-di-frosinone",
+      "titolo": "Terracina-Cassino, divieto di vendita dei biglietti ai residenti in provincia di Frosinone",
+      "anteprima": "La partita tra Terracina 1925 e Cassino Calcio 1934 si avvicina, ma per la gara di Coppa Italia Eccellenza Lazio arriva una limitazione destinata a incidere sulla presenza sugli spalti. In vista dell’incontro, in programma mercoledì 23 dicembre…",
+      "data": "2026-12-22",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "terracina"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/22/stalking-tra-vicini-a-fondi-sentenza-ribaltata-il-fatto-non-sussiste",
+      "titolo": "Stalking tra vicini a Fondi, sentenza ribaltata: “Il fatto non sussiste”",
+      "anteprima": "“In merito alle notizie apparse in passato riguardo a una presunta vicenda di atti persecutori tra vicini di casa in una villetta bifamiliare di Fondi, si rende necessario fare chiarezza e ristabilire la verità dei fatti, così come accertata nelle…",
+      "data": "2026-12-22",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/22/sezze-esercizio-abusivo-della-professione-sanitaria-la-guardia-di-finanza-sequestra-uno-studio",
+      "titolo": "Sezze, esercizio abusivo della professione sanitaria: la Guardia di Finanza sequestra uno studio",
+      "anteprima": "La Guardia di Finanza di Latina ha individuato a Sezze un presunto nutrizionista abusivo, denunciato all’autorità giudiziaria per esercizio abusivo della professione sanitaria. I militari hanno inoltre eseguito il decreto di sequestro preventivo…",
+      "data": "2026-12-22",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "sezze"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/politica/sermoneta-approvato-bilancio-previsione-2027-2029.html",
+      "titolo": "Sermoneta, approvato il Bilancio di previsione finanziario",
+      "anteprima": "Rimangono invariate Imu, Irpef e Tari. Continua il sostegno alle famiglie",
+      "data": "2026-12-22",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "sermoneta"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/approvazione-del-bilancio",
+      "titolo": "Sermoneta approva il bilancio 2027-2029: novità su IMU, Irpef e scuolabus",
+      "anteprima": "Il Consiglio comunale di Sermoneta approva il bilancio di previsione 2027-2029 da oltre 11 milioni di euro. TARI e mensa scolastica restano invariate.",
+      "data": "2026-12-22",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "sermoneta"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/eventi/seguendo-la-cometa-2026-sezze.html",
+      "titolo": "Seguendo la cometa 2026: il concerto di Natale del coro Incantu alla concattedrale di Santa Maria",
+      "anteprima": "Torna a Sezze il tradizionale appuntamento natalizio con “Seguendo la Cometa 2026”, il…",
+      "data": "2026-12-22",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "sezze"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/rocca-massima-la-festa-dello-sport-e-un-successo-a-giugno-la-seconda-edizione",
+      "titolo": "Rocca Massima, la Festa dello Sport è un successo: a giugno la seconda edizione",
+      "anteprima": "Una risposta magnifica da parte del paese, che ha vissuto una giornata all'insegna del divertimento e dello sport",
+      "data": "2026-12-22",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "rocca-massima"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/nutrizionista-abusivo-sezze-sequestro-studio.html",
+      "titolo": "Riceveva pazienti e prescriveva diete, ma era un nutrizionista abusivo: studio sequestrato",
+      "anteprima": "La scoperta della guardia di finanza a Sezze. L'uomo è stato denunciato per esercizio abusivo della professione",
+      "data": "2026-12-22",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "sezze"
+      ]
+    },
+    {
       "url": "https://www.latinacorriere.it/finto-nutrizionista-nei-guai-a-sezze-sigilli-allo-studio",
       "titolo": "Finto nutrizionista nei guai a Sezze: sigilli allo studio",
       "anteprima": "Sequestrati ambulatorio, strumenti per le visite e carte dei pazienti per fermare l’attività e stimare i ricavi in nero",
@@ -45,6 +141,54 @@ window.M5S_RASSEGNA = {
       "logo": "img/testate/latinacorriere.png",
       "comuni": [
         "sezze"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/politica/franco-luberti-intitolazione-sala-consiliare-comune-cori.html",
+      "titolo": "Cori intitola la sala consiliare del Comune a Franco Luberti",
+      "anteprima": "Sindaco di Cori, deputato, senatore e membro del Csm, è stato una figura di significativo rilievo nel panorama professionale, politico e istituzionale italiano. De Lillis: “Un riconoscimento pubblico del valore del suo impegno”",
+      "data": "2026-12-22",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cori"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/cisterna-di-latina-musica-e-solidarieta-a-palazzo-caetani-arriva-note-in-dono",
+      "titolo": "Cisterna di Latina, musica e solidarietà a Palazzo Caetani: arriva “Note in Dono”",
+      "anteprima": "Concerto gratuito della Marco Lo Russo Music Center APS per sostenere il ripristino del portone della chiesa di Doganella di Ninfa.",
+      "data": "2026-12-22",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/calcio-terracina-cassino-divieto-vendita-biglietti-23-dicembre-2026.html",
+      "titolo": "Campionato d'Eccellenza, partita con il Terracina vietata ai tifosi del Cassino",
+      "anteprima": "Per ragioni di sicurezza la prefetta di Latina ha disposto il divieto di vendita di biglietti ai residenti in provincia di Frosinone",
+      "data": "2026-12-22",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "terracina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/anxur-christmas-park-dal-28-dicembre-musica-live-a-terracina-aspettando-il-2027",
+      "titolo": "Anxur Christmas Park, dal 28 dicembre musica live a Terracina aspettando il 2027",
+      "anteprima": "Piazzale Marcello Falcone si trasforma in un palco a cielo aperto ai piedi del Tempio di Giove. Dai tributi a Renato Zero e Giorgia fino alla grande festa di San Silvestro",
+      "data": "2026-12-22",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "terracina"
       ]
     },
     {
