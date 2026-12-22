@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-22T17:51:00+01:00",
+  "aggiornato": "2026-12-22T23:00:31+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -165,6 +165,18 @@ window.M5S_RASSEGNA = {
       "logo": "img/testate/latinacorriere.png",
       "comuni": [
         "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/eventi/capodanno-2027-terracina.html",
+      "titolo": "Capodanno a Terracina: quattro giorni di musica all’Anxur Christmas Park",
+      "anteprima": "Quattro giorni di musica dal vivo per accompagnare cittadini e visitatori verso il nuovo anno in…",
+      "data": "2026-12-22",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "terracina"
       ]
     },
     {
