@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-23T18:22:43+01:00",
+  "aggiornato": "2026-12-24T00:00:45+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -35,6 +35,18 @@ window.M5S_RASSEGNA = {
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinatoday.it/sport/squalifica-tre-anni-e-mezzo-pugile-manuel-rizzieri-testata-arbitro.html",
+      "titolo": "Testata all'arbitro sul ring: tre anni e mezzo di squalifica per il pugile Manuel Rizzieri",
+      "anteprima": "La decisione del giudice sportivo dopo l'aggressione nell'incontro di boxe disputato nei giorni scorsi al Palasport di Cisterna",
+      "data": "2026-12-23",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
     {
       "url": "https://www.frosinonetoday.it/sport/terracina-cassino-nuova-trasferta-vietata-tifosi-ciociari-coppa-italia.html",
       "titolo": "Terracina-Cassino, nuova trasferta vietata ai tifosi ciociari: stop alla vendita dei biglietti ai residenti nel Frusinate",
