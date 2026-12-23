@@ -1,19 +1,19 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-23T11:10:40+01:00",
+  "aggiornato": "2026-12-23T18:22:43+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 6
+      "nuove": 4
     },
     {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 5
+      "nuove": 7
     },
     {
       "id": "ilcaffe",
@@ -25,7 +25,7 @@ window.M5S_RASSEGNA = {
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 4
+      "nuove": 3
     },
     {
       "id": "frosinonetoday",
@@ -45,6 +45,103 @@ window.M5S_RASSEGNA = {
       "logo": "img/testate/frosinonetoday.png",
       "comuni": [
         "terracina"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/tentata-estorsione-arresto-cisterna-poste.html",
+      "titolo": "Tentata estorsione e minacce a un giovane: un impiegato delle Poste avverte la polizia",
+      "anteprima": "L'uomo ha costretto un ragazzo di Cisterna a recarsi in un ufficio per prelevare del denaro contante da consegnargli. Il tentativo però è andato in fumo grazie all'intervento degli agenti",
+      "data": "2026-12-23",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/cisterna-minaccia-un-automobilista-per-farsi-consegnare-denaro-arrestato",
+      "titolo": "Tentata estorsione a Cisterna, arrestato un uomo",
+      "anteprima": "A Cisterna di Latina un uomo avrebbe costretto un automobilista a recarsi alle Poste per prelevare denaro.",
+      "data": "2026-12-23",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/il-cisterna-volley-in-campo-a-santo-stefano-arriva-la-corazzata-perugia",
+      "titolo": "Il Cisterna Volley in campo a Santo Stefano, arriva la corazzata Perugia",
+      "anteprima": "La formazione pontina si prepara a una settimana decisiva tra Superlega, Coppa Italia e scontro salvezza contro Padova.",
+      "data": "2026-12-23",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/dal-2-gennaio-in-vigore",
+      "titolo": "Fondi, in arrivo il nuovo bando per le case popolari",
+      "anteprima": "A Fondi il nuovo bando per l’assegnazione degli alloggi di edilizia residenziale pubblica apre il 2 gennaio 2027. Le domande vanno presentate entro il 30 giugno 2027",
+      "data": "2026-12-23",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/attualita/autacqua-torbida-quattro-comuni-latina-dove-oggi-23-dicembre-2026.html",
+      "titolo": "Dopo il sud pontino, l’area dei Lepini: ancora l'acqua torbida dopo le piogge",
+      "anteprima": "A causa delle precipitazioni dei giorni scorsi, fenomeni di torbidità presso la centrale di Fiumicello con possibili disagi a Maenza, Prossedi, Roccagorga, Roccasecca dei Volsci",
+      "data": "2026-12-23",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "roccasecca-dei-volsci",
+        "roccagorga"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/23/cisterna-minaccia-un-giovane-per-farsi-consegnare-denaro-arrestato-dopo-il-tentativo-di-prelievo-alle-poste",
+      "titolo": "Cisterna, minaccia un giovane per farsi consegnare denaro: arrestato dopo il tentativo di prelievo alle Poste",
+      "anteprima": "Un viaggio verso l’ufficio postale trasformato in una richiesta di denaro sotto minaccia. Si è conclusa con l’intervento della Polizia di Stato e un arresto una vicenda avvenuta a Cisterna di Latina, dove un uomo, già conosciuto dalle forze…",
+      "data": "2026-12-23",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/23/capodanno-a-terracina-scatta-il-divieto-di-botti-e-petardi-stop-ai-fuochi-fino-allepifania",
+      "titolo": "Capodanno a Terracina, scatta il divieto di botti e petardi: stop ai fuochi fino all’Epifania",
+      "anteprima": "L’ordinanza del sindaco sarà valida dal 31 dicembre al 6 gennaio in tutta la città. Provvedimento per prevenire incidenti, limitare l’inquinamento e proteggere gli animali dagli effetti delle esplosioni. Niente esplosioni in strada, né fuochi…",
+      "data": "2026-12-23",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "terracina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/winter-move-intensive-cisterna-capitale-della-danza-per-due-giorni",
+      "titolo": "\"Winter Move Intensive\", Cisterna capitale della danza per due giorni",
+      "anteprima": "Cinque giorni al via della seconda edizione dell'appuntamento dedicato alla danza. Dopo Natale, Cisterna si colora di danza. Tra i docenti, anche Alessio di Ponzio, vincitore della scorsa edizione di \"Amici\"",
+      "data": "2026-12-23",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina"
       ]
     },
     {
