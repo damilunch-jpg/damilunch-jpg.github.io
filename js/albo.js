@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_albo.py. Elenco degli atti letti dagli albi pretori. */
 window.M5S_ALBO = {
-  "aggiornato": "2026-12-23T08:43:22+01:00",
+  "aggiornato": "2026-12-23T10:46:14+01:00",
   "comuni": {
     "cori": {
       "ok": true,
@@ -443,9 +443,9 @@ window.M5S_ALBO = {
     "sonnino": {
       "ok": false,
       "esito": "errore",
-      "errore": "Il portale dell'albo segnala una manutenzione in corso",
+      "errore": "Fonte non raggiungibile: il sito non ha risposto in tempo",
       "fonte": "https://servizionline.comune.sonnino.latina.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201895",
-      "aggiornato": "2026-12-23T08:43:22+01:00",
+      "aggiornato": "2026-12-23T10:46:14+01:00",
       "atti": []
     },
     "roccagorga": {
