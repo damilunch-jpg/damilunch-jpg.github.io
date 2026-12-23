@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_m5s.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_UFFICIALE = {
-  "aggiornato": "2026-12-18T21:10:56+01:00",
+  "aggiornato": "2026-12-23T16:37:40+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -17,6 +17,16 @@ window.M5S_UFFICIALE = {
     }
   ],
   "voci": [
+    {
+      "url": "https://www.movimento5stelle.eu/il-regalo-piu-bello-e-quello-che-passa-di-mano-in-mano",
+      "titolo": "Il regalo più bello è quello che passa di mano in mano",
+      "anteprima": "C’è un orsacchiotto che ha ascoltato segreti, scacciato paure e fatto compagnia per tante notti. Oggi è su uno scaffale, un po’ in disparte, perché il bambino che lo stringeva è cresciuto. Eppure può ancora diventare il migliore amico di qualcuno…",
+      "data": "2026-12-23",
+      "fonte": "nazionale",
+      "fonteNome": "Movimento 5 Stelle",
+      "etichetta": "Dal Nazionale",
+      "logo": "img/m5s/movimento5stelle.png"
+    },
     {
       "url": "https://www.movimento5stelle.eu/la-destra-in-piemonte-coerenza-questa-sconosciuta",
       "titolo": "In Piemonte la destra inaugura in pompa magna i posti letto del piano Arcuri. A Roma la commissione Covid processa Conte. Coerenza, questa sconosciuta",
