@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_albo.py. Elenco degli atti letti dagli albi pretori. */
 window.M5S_ALBO = {
-  "aggiornato": "2026-12-23T04:15:12+01:00",
+  "aggiornato": "2026-12-23T06:05:11+01:00",
   "comuni": {
     "cori": {
       "ok": true,
@@ -445,7 +445,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Il portale dell'albo segnala una manutenzione in corso",
       "fonte": "https://servizionline.comune.sonnino.latina.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201895",
-      "aggiornato": "2026-12-23T04:15:12+01:00",
+      "aggiornato": "2026-12-23T06:05:11+01:00",
       "atti": []
     },
     "roccagorga": {
@@ -672,7 +672,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059016/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059016",
-      "aggiornato": "2026-12-23T04:11:19+01:00",
+      "aggiornato": "2026-12-23T06:04:58+01:00",
       "atti": [
         {
           "titolo": "Norma Solidale - Bonus Spesa 2026. Approvazione avviso pubblico per famiglie e relativa modulistica. Prenotazione della spesa.",
@@ -730,7 +730,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059005",
-      "aggiornato": "2026-12-23T04:00:35+01:00",
+      "aggiornato": "2026-12-23T06:03:28+01:00",
       "atti": [
         {
           "titolo": "REGOLAMENTAZIONE PROVVISORIA DELLA CIRCOLAZIONE VEICOLARE IN VIA MASCHERPA ED IN PIAZZALE S. D'ACQUISTO, NEL PERIODO DAL 21 DICEMBRE 2026 AL 15/01/2027 (E COMUNQUE FINE AL TERMINE DEI LAVORI), PER PASSAGGIO AUTOCARRI IN TRANSITO PRESSO L'AREA FFS.",
@@ -781,7 +781,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059028/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059028",
-      "aggiornato": "2026-12-23T04:00:35+01:00",
+      "aggiornato": "2026-12-23T06:03:28+01:00",
       "atti": [
         {
           "titolo": "Trattenimento in servizio di un dipendente appartenente all'area degli operatori esperti, ai sensi dell'art. 1, comma 165, della legge 30 dicembre 2024, n. 207, recante 'Bilancio di previsione dello Stato per l'anno finanziario 2025 e bilancio pluriennale per il triennio 2025-2027'. DETERMINAZIONI.",
@@ -930,7 +930,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile: il sito non ha risposto in tempo",
       "fonte": "https://www.halleyweb.com/c059019/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059019",
-      "aggiornato": "2026-12-23T04:02:03+01:00",
+      "aggiornato": "2026-12-23T06:04:58+01:00",
       "atti": [
         {
           "titolo": "PRESA D'ATTO DELLA CESSAZIONE DAL SERVIZIO A DECORRERE DAL 28/12/2026 DEL DIPENDENTE A TEMPO PIENO E INDETERMINATO PINTO VALERIO, INQUADRATO NELL'AREA DEGLI ISTRUTTORI CON IL PROFILO DI ISTRUTTORE DI VIGILANZA (EX CATEGORIA GIURIDICA C, POSIZIONE ECONOMICA C1), PER TRASFERIMENTO MEDIANTE MOBILITÀ VOLONTARIA ART. 30 D. LGS. N. 165/2001 PRESSO IL COMUNE DI FONDI.",
@@ -1228,7 +1228,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.comunedisermoneta.it/c059027/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-23T04:11:38+01:00",
+      "aggiornato": "2026-12-23T06:04:58+01:00",
       "atti": [
         {
           "titolo": "\"MANUTENZIONE STRAORDINARIA DELLA RETE STRADALE COMUNALE - INTERVENTO SU VIA DEL SAMBUCO LOC. MONTICCHIO\" NEL COMUNE DI SERMONETA (LT) (CUP: G97H26000800004 - CUI L80003970599202600005) - Decisione di contrarre ai sensi dell'art. 17. comma 1, D. Lgs 36/2023 Avvio di una procedura negoziata sottosoglia, come disciplinata dall'art. 50, comma 1, lett. c) del D.Lgs. n. 36/2023 da effettuarsi con procedura telematica mediante RDO sul MePA",
@@ -1342,7 +1342,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-23T04:11:38+01:00",
+      "aggiornato": "2026-12-23T06:04:58+01:00",
       "atti": [
         {
           "titolo": "APPROVAZIONE DELLA RICOGNIZIONE TECNICO-AMMINISTRATIVA E CONTABILE E DEL RIEPILOGO DELLA SPESA RELATIVA ALL'INTERVENTO DI REALIZZAZIONE DI MICRONIDO COMUNALE AL PIANO TERRA DI IMMOBILE GIÀ DESTINATO A SCUOLA DELL'INFANZIA - \"SCUOLA STATALE DELL'INFANZIA MAESTRA RAFFAELA MARCHETTI - BOSCHETTO - LINEA D'INTERVENTO B\" - CUP C42B25000050002 - CIG BB0F9DB4C4.",
