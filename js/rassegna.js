@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-22T23:00:31+01:00",
+  "aggiornato": "2026-12-23T11:10:40+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -13,7 +13,7 @@ window.M5S_RASSEGNA = {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 6
+      "nuove": 5
     },
     {
       "id": "ilcaffe",
@@ -31,10 +31,22 @@ window.M5S_RASSEGNA = {
       "id": "frosinonetoday",
       "nome": "Frosinone Today",
       "esito": "ok",
-      "nuove": 0
+      "nuove": 1
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.frosinonetoday.it/sport/terracina-cassino-nuova-trasferta-vietata-tifosi-ciociari-coppa-italia.html",
+      "titolo": "Terracina-Cassino, nuova trasferta vietata ai tifosi ciociari: stop alla vendita dei biglietti ai residenti nel Frusinate",
+      "anteprima": "Il prefetto di Latina ha disposto il divieto in occasione della gara di Coppa Italia di Eccellenza Lazio in programma mercoledì 23 dicembre",
+      "data": "2026-12-23",
+      "testata": "frosinonetoday",
+      "testataNome": "Frosinone Today",
+      "logo": "img/testate/frosinonetoday.png",
+      "comuni": [
+        "terracina"
+      ]
+    },
     {
       "url": "https://www.h24notizie.com/2026/12/22/terracina-cassino-divieto-di-vendita-dei-biglietti-ai-residenti-in-provincia-di-frosinone",
       "titolo": "Terracina-Cassino, divieto di vendita dei biglietti ai residenti in provincia di Frosinone",
