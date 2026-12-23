@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_m5s.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_UFFICIALE = {
-  "aggiornato": "2026-12-23T16:37:40+01:00",
+  "aggiornato": "2026-12-23T21:57:06+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -17,6 +17,16 @@ window.M5S_UFFICIALE = {
     }
   ],
   "voci": [
+    {
+      "url": "https://www.movimento5stelle.eu/per-le-marchette-i-soldi-ci-sono-sempre-lultima-manovra-del-governo-meloni-e-un-festival-di-favori-e-mancette",
+      "titolo": "Per le marchette i soldi ci sono sempre. L’ultima manovra del Governo Meloni è un festival di favori e mancette",
+      "anteprima": "Per il salario minimo non ci sono le risorse. Per le pensioni non ci sono le risorse. Per restituire agli italiani il potere d’acquisto divorato dall’inflazione non ci sono le risorse. Ma basta scorrere gli emendamenti alla legge di Bilancio per…",
+      "data": "2026-12-23",
+      "fonte": "nazionale",
+      "fonteNome": "Movimento 5 Stelle",
+      "etichetta": "Dal Nazionale",
+      "logo": "img/m5s/movimento5stelle.png"
+    },
     {
       "url": "https://www.movimento5stelle.eu/il-regalo-piu-bello-e-quello-che-passa-di-mano-in-mano",
       "titolo": "Il regalo più bello è quello che passa di mano in mano",
