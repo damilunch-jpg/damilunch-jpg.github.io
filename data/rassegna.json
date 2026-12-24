@@ -1,18 +1,18 @@
 {
-  "aggiornato": "2026-12-24T12:32:53+01:00",
+  "aggiornato": "2026-12-24T19:48:06+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 3
+      "nuove": 5
     },
     {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 7
+      "nuove": 6
     },
     {
       "id": "ilcaffe",
@@ -24,7 +24,7 @@
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 3
+      "nuove": 2
     },
     {
       "id": "frosinonetoday",
@@ -42,6 +42,44 @@
       "testata": "latinacorriere",
       "testataNome": "Latina Corriere",
       "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "sezze"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/latina-cisterna-e-sermoneta-senza-acqua-fino-alle-18",
+      "titolo": "Latina, Cisterna e Sermoneta senza acqua fino alle 18",
+      "anteprima": "Guasto improvviso sulla rete proprio alla vigilia di Natale: disagi nei tre comuni nelle ore dei preparativi per il cenone",
+      "data": "2026-12-24",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina",
+        "sermoneta"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/attualita/manca-acqua-latina-cisterna-sermoneta-oggi-24-dicembre-2026.html",
+      "titolo": "Guasto improvviso sulla condotta, vigilia di Natale senza acqua: disagi in tre comuni",
+      "anteprima": "A darne notizia Acqualatina; l’interruzione idrica in alcune zone di Latina, Cisterna e Sermoneta. Tecnici al lavoro",
+      "data": "2026-12-24",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina",
+        "sermoneta"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/politica/centro-aggregazione-giovanile-sezze-finanziamento-125mila-euro.html",
+      "titolo": "Centro di aggregazione giovanile, approvato il nuovo progetto: finanziamento di circa 125mila euro",
+      "anteprima": "Il nuovo risultato raggiunto dal Comune di Sezze sul fronte delle politiche giovanili",
+      "data": "2026-12-24",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
       "comuni": [
         "sezze"
       ]
