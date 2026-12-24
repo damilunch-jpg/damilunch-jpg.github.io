@@ -1,13 +1,13 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-24T00:00:45+01:00",
+  "aggiornato": "2026-12-24T12:32:53+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 4
+      "nuove": 3
     },
     {
       "id": "latinacorriere",
@@ -31,10 +31,22 @@ window.M5S_RASSEGNA = {
       "id": "frosinonetoday",
       "nome": "Frosinone Today",
       "esito": "ok",
-      "nuove": 1
+      "nuove": 0
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinacorriere.it/sezze-altri-125mila-euro-per-il-centro-giovani",
+      "titolo": "Sezze, altri 125mila euro per il Centro Giovani",
+      "anteprima": "Fondi importanti per lo sviluppo del Centro di aggregazione giovanile: in arrivo ben 125mila euro",
+      "data": "2026-12-24",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "sezze"
+      ]
+    },
     {
       "url": "https://www.latinatoday.it/sport/squalifica-tre-anni-e-mezzo-pugile-manuel-rizzieri-testata-arbitro.html",
       "titolo": "Testata all'arbitro sul ring: tre anni e mezzo di squalifica per il pugile Manuel Rizzieri",
