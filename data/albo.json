@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-24T04:14:48+01:00",
+  "aggiornato": "2026-12-24T06:12:52+01:00",
   "comuni": {
     "cori": {
       "ok": true,
@@ -444,7 +444,7 @@
       "esito": "errore",
       "errore": "Il portale dell'albo segnala una manutenzione in corso",
       "fonte": "https://servizionline.comune.sonnino.latina.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201895",
-      "aggiornato": "2026-12-24T04:14:48+01:00",
+      "aggiornato": "2026-12-24T06:12:52+01:00",
       "atti": []
     },
     "roccagorga": {
@@ -671,7 +671,7 @@
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059016/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059016",
-      "aggiornato": "2026-12-24T04:07:42+01:00",
+      "aggiornato": "2026-12-24T06:12:38+01:00",
       "atti": [
         {
           "titolo": "Norma Solidale - Bonus Spesa 2026. Approvazione avviso pubblico per famiglie e relativa modulistica. Prenotazione della spesa.",
@@ -729,7 +729,7 @@
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059005",
-      "aggiornato": "2026-12-24T03:58:53+01:00",
+      "aggiornato": "2026-12-24T06:11:09+01:00",
       "atti": [
         {
           "titolo": "Prot_Par 0065102 del 22-12-2026 - Allegato Verbale n._21_I_comm_18.12.2026",
@@ -787,7 +787,7 @@
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059028/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059028",
-      "aggiornato": "2026-12-24T03:58:53+01:00",
+      "aggiornato": "2026-12-24T06:11:09+01:00",
       "atti": [
         {
           "titolo": "Concorso pubblico, per esami, per la copertura di n. 1 posto a tempo pieno e indeterminato nel profilo professionale di Istruttore Amministrativo area degli Istruttori CCNL Funzioni Locali - ASSUNZIONE A TEMPO PIENO E INDETERMINATO SIG.RA DE SANTIS VERONICA CON DECORRENZA 23.12.2026",
@@ -936,7 +936,7 @@
       "esito": "errore",
       "errore": "Fonte non raggiungibile: il sito non ha risposto in tempo",
       "fonte": "https://www.halleyweb.com/c059019/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059019",
-      "aggiornato": "2026-12-24T04:00:26+01:00",
+      "aggiornato": "2026-12-24T06:12:38+01:00",
       "atti": [
         {
           "titolo": "Soc. ACQUALATINA S.P.A. con sede legale in V.le P.L. Nervi snc 04100 - Latina - P.I./C.F. 02111020596- Fornitura Servizio Idrico Integrato - Liquidazione Fatture Anno 2026.",
@@ -1234,7 +1234,7 @@
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.comunedisermoneta.it/c059027/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-24T04:08:01+01:00",
+      "aggiornato": "2026-12-24T06:12:38+01:00",
       "atti": [
         {
           "titolo": "Approvazione contributo per acquisto defibrillatore per Tendostruttura Via Le Prate",
@@ -1348,7 +1348,7 @@
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-24T04:08:01+01:00",
+      "aggiornato": "2026-12-24T06:12:38+01:00",
       "atti": [
         {
           "titolo": "APPROVAZIONE DELLA RICOGNIZIONE TECNICO-AMMINISTRATIVA E CONTABILE E DEL RIEPILOGO DELLA SPESA RELATIVA ALL'INTERVENTO DI REALIZZAZIONE DI MICRONIDO COMUNALE AL PIANO TERRA DI IMMOBILE GIÀ DESTINATO A SCUOLA DELL'INFANZIA - \"SCUOLA STATALE DELL'INFANZIA MAESTRA RAFFAELA MARCHETTI - BOSCHETTO - LINEA D'INTERVENTO B\" - CUP C42B25000050002 - CIG BB0F9DB4C4.",
