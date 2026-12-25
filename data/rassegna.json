@@ -1,12 +1,12 @@
 {
-  "aggiornato": "2026-12-25T14:53:55+01:00",
+  "aggiornato": "2026-12-25T20:53:01+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 4
+      "nuove": 6
     },
     {
       "id": "latinacorriere",
@@ -47,6 +47,19 @@
       ]
     },
     {
+      "url": "https://www.latinatoday.it/cronaca/risarcimenti-asl-non-pagati-terracina-fondi.html",
+      "titolo": "Due pazienti morti, oltre 675mila euro di risarcimenti non pagati dalla Asl",
+      "anteprima": "I due casi a Terracina e a Fondi seguiti dall'avvocato Renato Mattarelli. Per una delle vicende all'azienda sanitaria è arrivato un precetto da 555mila euro",
+      "data": "2026-12-25",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "fondi",
+        "terracina"
+      ]
+    },
+    {
       "url": "https://www.latinatoday.it/eventi/concerto-natale-bassiano-27-dicembre-2026.html",
       "titolo": "Concerto di Natale a Bassiano",
       "anteprima": "Proseguono gli appuntamenti per le festività a Bassiano. Domenica 27 dicembre alle 18, c'è il…",
@@ -56,6 +69,18 @@
       "logo": "img/testate/latinatoday.png",
       "comuni": [
         "bassiano"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/sport/volley/cisterna-perugia-partita-26-dicembre-2026.html",
+      "titolo": "Cisterna Volley, mini tour de force durante le feste: si parte dalla sfida con Perugia",
+      "anteprima": "I campioni del mondo arrivano al palasport di via delle Province per la gara di Santo Stefano. Poi le gare contro Civitanova per la Coppa Italia e Padova per la seconda di campionato",
+      "data": "2026-12-25",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina"
       ]
     },
     {
