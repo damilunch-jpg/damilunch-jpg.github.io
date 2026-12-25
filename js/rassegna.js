@@ -1,13 +1,13 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-24T19:48:06+01:00",
+  "aggiornato": "2026-12-25T14:53:55+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 5
+      "nuove": 4
     },
     {
       "id": "latinacorriere",
@@ -31,10 +31,46 @@ window.M5S_RASSEGNA = {
       "id": "frosinonetoday",
       "nome": "Frosinone Today",
       "esito": "ok",
-      "nuove": 0
+      "nuove": 1
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinatoday.it/attualita/regali-canile-terracina-natale-2026.html",
+      "titolo": "Rinunciano ai regali di Natale per acquistare doni per il canile: la storia di Andrea e della sua famiglia",
+      "anteprima": "La bambina e i suoi cari hanno scelto di destinare agli ospiti a quattro zampe della struttura comunale di Terracina quanto avrebbero speso per i tradizionali regali di Natale, portando loro pacchi pieni di doni e affetto",
+      "data": "2026-12-25",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "terracina"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/eventi/concerto-natale-bassiano-27-dicembre-2026.html",
+      "titolo": "Concerto di Natale a Bassiano",
+      "anteprima": "Proseguono gli appuntamenti per le festività a Bassiano. Domenica 27 dicembre alle 18, c'è il…",
+      "data": "2026-12-25",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "bassiano"
+      ]
+    },
+    {
+      "url": "https://www.frosinonetoday.it/attualita/ceccano-fondi-nuovo-campo-sportivo-polivalente.html",
+      "titolo": "Ceccano, in arrivo 160mila euro per un nuovo campo sportivo polivalente nel piazzale Peppino Impastato",
+      "anteprima": "Il progetto è inserito tra gli interventi collegati alla Legge di Bilancio 2027. L'impianto sorgerà nell'area dell'ex campo da beach volley grazie alla collaborazione tra il sindaco Andrea Querqui e il deputato Nicola Ottaviani",
+      "data": "2026-12-25",
+      "testata": "frosinonetoday",
+      "testataNome": "Frosinone Today",
+      "logo": "img/testate/frosinonetoday.png",
+      "comuni": [
+        "ceccano"
+      ]
+    },
     {
       "url": "https://www.latinacorriere.it/sezze-altri-125mila-euro-per-il-centro-giovani",
       "titolo": "Sezze, altri 125mila euro per il Centro Giovani",
