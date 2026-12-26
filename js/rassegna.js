@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-26T19:08:52+01:00",
+  "aggiornato": "2026-12-26T22:54:26+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -13,7 +13,7 @@ window.M5S_RASSEGNA = {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 6
+      "nuove": 7
     },
     {
       "id": "ilcaffe",
@@ -57,6 +57,18 @@ window.M5S_RASSEGNA = {
       "logo": "img/testate/h24notizie.ico",
       "comuni": [
         "fondi"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/cisterna-perugia-e-troppo-0-3-al-palasport-nella-prima-di-ritorno",
+      "titolo": "Cisterna, Perugia è troppo: 0-3 al Palasport nella prima di ritorno",
+      "anteprima": "I pontini restano in partita solo nel terzo set, chiuso 23-25: Reggers e Semeniuk trascinano la capolista, a Duflos Rossi gli 8 punti dei padroni di casa",
+      "data": "2026-12-26",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina"
       ]
     },
     {
