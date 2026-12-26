@@ -1,12 +1,12 @@
 {
-  "aggiornato": "2026-12-25T20:53:01+01:00",
+  "aggiornato": "2026-12-26T14:12:56+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 6
+      "nuove": 5
     },
     {
       "id": "latinacorriere",
@@ -24,7 +24,7 @@
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 2
+      "nuove": 3
     },
     {
       "id": "frosinonetoday",
@@ -34,6 +34,18 @@
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.h24notizie.com/2026/12/26/fondi-lunedi-torna-il-trekking-urbano-appuntamento-speciale-su-san-francesco",
+      "titolo": "Fondi, lunedì torna il trekking urbano: appuntamento speciale su San Francesco",
+      "anteprima": "Proseguono gli appuntamenti di «Percorsi di Natale a Fondi», la rassegna promossa dalla Pro Loco Fondi. Lunedì 28 dicembre 2026, alle ore 16.30, è in programma «La Fondi che non ti aspetti», trekking urbano Speciale San Francesco: una visita…",
+      "data": "2026-12-26",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "fondi"
+      ]
+    },
     {
       "url": "https://www.latinatoday.it/attualita/regali-canile-terracina-natale-2026.html",
       "titolo": "Rinunciano ai regali di Natale per acquistare doni per il canile: la storia di Andrea e della sua famiglia",
