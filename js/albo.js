@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_albo.py. Elenco degli atti letti dagli albi pretori. */
 window.M5S_ALBO = {
-  "aggiornato": "2026-12-26T04:03:24+01:00",
+  "aggiornato": "2026-12-26T05:55:40+01:00",
   "comuni": {
     "cori": {
       "ok": true,
@@ -445,7 +445,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Il portale dell'albo segnala una manutenzione in corso",
       "fonte": "https://servizionline.comune.sonnino.latina.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201895",
-      "aggiornato": "2026-12-26T04:03:24+01:00",
+      "aggiornato": "2026-12-26T05:55:40+01:00",
       "atti": []
     },
     "roccagorga": {
@@ -637,7 +637,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059016/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059016",
-      "aggiornato": "2026-12-26T03:49:25+01:00",
+      "aggiornato": "2026-12-26T05:55:26+01:00",
       "atti": [
         {
           "titolo": "Servizio A - Sportello di ascolto psicologico e Servizio B - Supporto tecnico-professionale alle fragilità sociali e alle tutele legali. Approvazione dei due avvisi pubblici di indagine di mercato e della relativa modulistica, finalizzati agli eventuali a...",
@@ -695,7 +695,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059005",
-      "aggiornato": "2026-12-26T03:42:24+01:00",
+      "aggiornato": "2026-12-26T05:53:54+01:00",
       "atti": [
         {
           "titolo": "Sistema integrato di interventi e servizi sociali - Estensione contrattuale del servizio di assistenza scolastica per il potenziamento degli interventi di inclusione mediante metodiche di Comunicazione Aumentativa Alternativa (CAA), ai sensi dell'art. 120, comma 3, del D.Lgs. 36/2023. Impegno di spesa. CIG B681DEB3EF.",
@@ -753,7 +753,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059028/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059028",
-      "aggiornato": "2026-12-26T03:42:24+01:00",
+      "aggiornato": "2026-12-26T05:53:54+01:00",
       "atti": [
         {
           "titolo": "Impegno di spesa \"Natale Setino 2026\" Enoteca La Botte s.r.l.s.",
@@ -902,7 +902,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile: il sito non ha risposto in tempo",
       "fonte": "https://www.halleyweb.com/c059019/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059019",
-      "aggiornato": "2026-12-26T03:43:54+01:00",
+      "aggiornato": "2026-12-26T05:55:26+01:00",
       "atti": [
         {
           "titolo": "Accertamento entrate da diritti riscossi Ufficio Anagrafe e impegno di spesa per riversamento allo Stato dei diritti di emissione CIE IV trimestre 2026",
@@ -1200,7 +1200,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.comunedisermoneta.it/c059027/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-26T03:49:49+01:00",
+      "aggiornato": "2026-12-26T05:55:26+01:00",
       "atti": [
         {
           "titolo": "CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI UN POSTO A TEMPO INDETERMINATO E PIENO NEL PROFILO \"FUNZIONARIO TECNICO\" - AREA DEI FUNZIONARI ED EQ - CCNL PERSONALE COMPARTO FUNZIONI LOCALI",
@@ -1314,7 +1314,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-26T03:49:49+01:00",
+      "aggiornato": "2026-12-26T05:55:26+01:00",
       "atti": [
         {
           "titolo": "APPROVAZIONE DELLA RICOGNIZIONE TECNICO-AMMINISTRATIVA E CONTABILE E DEL RIEPILOGO DELLA SPESA RELATIVA ALL'INTERVENTO DI REALIZZAZIONE DI MICRONIDO COMUNALE AL PIANO TERRA DI IMMOBILE GIÀ DESTINATO A SCUOLA DELL'INFANZIA - \"SCUOLA STATALE DELL'INFANZIA MAESTRA RAFFAELA MARCHETTI - BOSCHETTO - LINEA D'INTERVENTO B\" - CUP C42B25000050002 - CIG BB0F9DB4C4.",
