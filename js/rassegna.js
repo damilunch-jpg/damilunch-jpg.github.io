@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-26T14:12:56+01:00",
+  "aggiornato": "2026-12-26T19:08:52+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -35,6 +35,18 @@ window.M5S_RASSEGNA = {
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinatoday.it/cronaca/abusi-edilizi-parco-monti-aurunci-sequestro-lenola.html",
+      "titolo": "Monolocali e piscina abusivi nel cuore del Parco dei Monti Aurunci: l'area sequestrata",
+      "anteprima": "La scoperta dei carabinieri forestali in località Camposerianni, nel comune di Lenola. Le opere, realizzate in assenza di autorizzazioni, occupavano un'area di circa 700 metri quadrati",
+      "data": "2026-12-26",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "lenola"
+      ]
+    },
     {
       "url": "https://www.h24notizie.com/2026/12/26/fondi-lunedi-torna-il-trekking-urbano-appuntamento-speciale-su-san-francesco",
       "titolo": "Fondi, lunedì torna il trekking urbano: appuntamento speciale su San Francesco",
