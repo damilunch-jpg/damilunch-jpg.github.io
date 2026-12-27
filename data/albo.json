@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-27T03:30:19+01:00",
+  "aggiornato": "2026-12-27T05:54:02+01:00",
   "comuni": {
     "cori": {
       "ok": true,
@@ -444,7 +444,7 @@
       "esito": "errore",
       "errore": "Il portale dell'albo segnala una manutenzione in corso",
       "fonte": "https://servizionline.comune.sonnino.latina.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201895",
-      "aggiornato": "2026-12-27T03:30:19+01:00",
+      "aggiornato": "2026-12-27T05:54:02+01:00",
       "atti": []
     },
     "roccagorga": {
@@ -590,11 +590,11 @@
       ]
     },
     "norma": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://www.halleyweb.com/c059016/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059016",
-      "aggiornato": "2026-12-27T03:16:21+01:00",
+      "aggiornato": "2026-12-27T05:52:17+01:00",
       "atti": [
         {
           "titolo": "Servizio A - Sportello di ascolto psicologico e Servizio B - Supporto tecnico-professionale alle fragilità sociali e alle tutele legali. Approvazione dei due avvisi pubblici di indagine di mercato e della relativa modulistica, finalizzati agli eventuali a...",
@@ -648,11 +648,11 @@
       ]
     },
     "cisterna-di-latina": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059005",
-      "aggiornato": "2026-12-27T03:08:52+01:00",
+      "aggiornato": "2026-12-27T05:43:41+01:00",
       "atti": [
         {
           "titolo": "Sistema integrato di interventi e servizi sociali - Estensione contrattuale del servizio di assistenza scolastica per il potenziamento degli interventi di inclusione mediante metodiche di Comunicazione Aumentativa Alternativa (CAA), ai sensi dell'art. 120, comma 3, del D.Lgs. 36/2023. Impegno di spesa. CIG B681DEB3EF.",
@@ -706,11 +706,11 @@
       ]
     },
     "sezze": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://www.halleyweb.com/c059028/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059028",
-      "aggiornato": "2026-12-27T03:08:52+01:00",
+      "aggiornato": "2026-12-27T05:43:08+01:00",
       "atti": [
         {
           "titolo": "Impegno di spesa \"Natale Setino 2026\" Enoteca La Botte s.r.l.s.",
@@ -855,12 +855,19 @@
       ]
     },
     "priverno": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile: il sito non ha risposto in tempo",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://www.halleyweb.com/c059019/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059019",
-      "aggiornato": "2026-12-27T03:10:22+01:00",
+      "aggiornato": "2026-12-27T05:51:44+01:00",
       "atti": [
+        {
+          "titolo": "Istituzione Divieto di Transito Veicolare, in Via Santi Vito e Stella, per eseguire lavori urgenti di manutenzione, per il giorno 28 e 29 Dicembre 2026, dalle ore 7,30 alle ore 9,30 e comunque fino ad ultimazione dei lavori stessi - Sig. SCERPA GIANNI.",
+          "data": "2026-12-26",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=31767"
+        },
         {
           "titolo": "Accertamento entrate da diritti riscossi Ufficio Anagrafe e impegno di spesa per riversamento allo Stato dei diritti di emissione CIE IV trimestre 2026",
           "data": "2026-12-18",
@@ -916,13 +923,6 @@
           "tipo": "",
           "numero": "",
           "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=31761"
-        },
-        {
-          "titolo": "RICONOSCIMENTO DEBITO FUORI BILANCIO DI CUI ALLA DELIBERA DI CONSIGLIO COMUNALE N.20 DEL 27/05/2026 SENTENZA n. 2174/2026 DEL TRIBUNALE DI ROMA - LIQUIDAZIONE 7 RATA",
-          "data": "2026-05-27",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=31757"
         },
         {
           "titolo": "AUTORIZZAZIONE UNICA AMBIENTALE D.P.R. N. OMISSIS ATTIVITA: BAR - RISTORANTE - PIZZERIA - PISCINA. LOCALIZZAZIONE: VIA OMISSIS - PRATICA N. OMISSIS - SUAP 4015",
@@ -1153,11 +1153,11 @@
       ]
     },
     "sermoneta": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://www.comunedisermoneta.it/c059027/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-27T03:16:47+01:00",
+      "aggiornato": "2026-12-27T05:53:21+01:00",
       "atti": [
         {
           "titolo": "CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI UN POSTO A TEMPO INDETERMINATO E PIENO NEL PROFILO \"FUNZIONARIO TECNICO\" - AREA DEI FUNZIONARI ED EQ - CCNL PERSONALE COMPARTO FUNZIONI LOCALI",
@@ -1267,12 +1267,19 @@
       ]
     },
     "rocca-massima": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-27T03:16:47+01:00",
+      "aggiornato": "2026-12-27T05:53:52+01:00",
       "atti": [
+        {
+          "titolo": "Impegno di spesa per il servizio esternalizzazione IVA trimestrale per l'anno 2027 - Halley Informatica Srl",
+          "data": "2026-12-18",
+          "tipo": "",
+          "numero": "",
+          "url": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_dettaglio.php?id_pubbl=8199"
+        },
         {
           "titolo": "APPROVAZIONE DELLA RICOGNIZIONE TECNICO-AMMINISTRATIVA E CONTABILE E DEL RIEPILOGO DELLA SPESA RELATIVA ALL'INTERVENTO DI REALIZZAZIONE DI MICRONIDO COMUNALE AL PIANO TERRA DI IMMOBILE GIÀ DESTINATO A SCUOLA DELL'INFANZIA - \"SCUOLA STATALE DELL'INFANZIA MAESTRA RAFFAELA MARCHETTI - BOSCHETTO - LINEA D'INTERVENTO B\" - CUP C42B25000050002 - CIG BB0F9DB4C4.",
           "data": "2026-12-16",
@@ -1307,13 +1314,6 @@
           "tipo": "",
           "numero": "",
           "url": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_dettaglio.php?id_pubbl=8193"
-        },
-        {
-          "titolo": "impegno di spesa per la società Abbabati per il servizio di fornitura di gasolio per i mezzi comunali",
-          "data": "2026-12-04",
-          "tipo": "",
-          "numero": "",
-          "url": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_dettaglio.php?id_pubbl=8192"
         },
         {
           "titolo": "Accertamento per l' Avviso Pubblico emanato con la Determinazione G05414 del 23.04.2026 - Manifestazione di interesse \"progetti sportivi e/o turistici nell'ambito dei territori dei Comuni della Regione Lazio e dei Municipi di Roma Capitale\". Comuni e Municipi di Roma Capitale ammessi a finanziamento con Deliberazione di Giunta n. 1190 del 19.11.2026. Indicazioni operative.",
