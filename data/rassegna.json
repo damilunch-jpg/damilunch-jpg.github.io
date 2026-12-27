@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-26T22:54:26+01:00",
+  "aggiornato": "2026-12-27T17:15:23+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -12,13 +12,13 @@
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 7
+      "nuove": 3
     },
     {
       "id": "ilcaffe",
       "nome": "Il Caffè",
       "esito": "ok",
-      "nuove": 0
+      "nuove": 1
     },
     {
       "id": "h24notizie",
@@ -30,10 +30,58 @@
       "id": "frosinonetoday",
       "nome": "Frosinone Today",
       "esito": "ok",
-      "nuove": 1
+      "nuove": 2
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinatoday.it/sport/volley-cisterna-perugia-0-tabellini-26-dicembre-2026.html",
+      "titolo": "Palasport da record, Cisterna lotta ma Perugia passa in tre set",
+      "anteprima": "Il Palasport di via delle Province fa registrare il record di presenze, ma la festa è tutta per Perugia. Cisterna prova a contrastare la corazzata umbra e nel terzo set sfiora l'impresa, prima di arrendersi 23-25",
+      "data": "2026-12-27",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.frosinonetoday.it/eventi/ceccano-musica-e-ricordi-per-don-luigi-mattone-il-comune-gli-intitolera-uno-spazio-pubblico.html",
+      "titolo": "Ceccano, musica e ricordi per Don Luigi Mattone, il Comune gli intitolerà uno spazio pubblico",
+      "anteprima": "Grande partecipazione alla serata natalizia con Fry Moneti e Gianluca Spirito, protagonisti di un concerto folk nell'auditorium della biblioteca comunale",
+      "data": "2026-12-27",
+      "testata": "frosinonetoday",
+      "testataNome": "Frosinone Today",
+      "logo": "img/testate/frosinonetoday.png",
+      "comuni": [
+        "ceccano"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/politica/acqua-da-gennaio-lavori-sulla-rete-idrica-a-cori.html",
+      "titolo": "Acqua, a Cori parte il piano contro le perdite: da gennaio i lavori sulla rete idrica",
+      "anteprima": "L’intervento di Acqualatina prevede la sostituzione di 5 chilometri di condotte e la separazione della rete di Sant’Oliva da quella di Cori Centro. A seguire il rifacimento di via dell’Annunziata",
+      "data": "2026-12-27",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cori"
+      ]
+    },
+    {
+      "url": "https://ilcaffe.tv/articolo/269643/lenola-4-casette-in-legno-e-una-piscina-nel-bosco-del-parco-tutto-abusivo-sequestrata-larea-e-denunciato-il-proprietario",
+      "titolo": "4 casette in legno e una piscina nel bosco del parco: tutto abusivo. Sequestrata l’area e denunciato il proprietario",
+      "anteprima": "i Carabinieri Forestali, durante un controllo ambientale effettuato in località Camposerianni a Lenola, hanno scoperto una piscina e 4 casette in legno, ciascuna di circa 24 metri quadrati, con tanto di bagno, realizzate all’interno di un bosco nel…",
+      "data": "2026-12-27",
+      "testata": "ilcaffe",
+      "testataNome": "Il Caffè",
+      "logo": "img/testate/ilcaffe.png",
+      "comuni": [
+        "lenola"
+      ]
+    },
     {
       "url": "https://www.latinatoday.it/cronaca/abusi-edilizi-parco-monti-aurunci-sequestro-lenola.html",
       "titolo": "Monolocali e piscina abusivi nel cuore del Parco dei Monti Aurunci: l'area sequestrata",
