@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_albo.py. Elenco degli atti letti dagli albi pretori. */
 window.M5S_ALBO = {
-  "aggiornato": "2026-12-28T03:44:10+01:00",
+  "aggiornato": "2026-12-28T06:18:47+01:00",
   "comuni": {
     "cori": {
       "ok": true,
@@ -445,7 +445,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Il portale dell'albo segnala una manutenzione in corso",
       "fonte": "https://servizionline.comune.sonnino.latina.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201895",
-      "aggiornato": "2026-12-28T03:44:10+01:00",
+      "aggiornato": "2026-12-28T06:18:47+01:00",
       "atti": []
     },
     "roccagorga": {
@@ -584,11 +584,11 @@ window.M5S_ALBO = {
       ]
     },
     "norma": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://www.halleyweb.com/c059016/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059016",
-      "aggiornato": "2026-12-28T03:40:36+01:00",
+      "aggiornato": "2026-12-28T06:17:01+01:00",
       "atti": [
         {
           "titolo": "Servizio A - Sportello di ascolto psicologico e Servizio B - Supporto tecnico-professionale alle fragilità sociali e alle tutele legali. Approvazione dei due avvisi pubblici di indagine di mercato e della relativa modulistica, finalizzati agli eventuali a...",
@@ -642,11 +642,11 @@ window.M5S_ALBO = {
       ]
     },
     "cisterna-di-latina": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059005",
-      "aggiornato": "2026-12-28T03:33:17+01:00",
+      "aggiornato": "2026-12-28T06:08:15+01:00",
       "atti": [
         {
           "titolo": "Sistema integrato di interventi e servizi sociali - Estensione contrattuale del servizio di assistenza scolastica per il potenziamento degli interventi di inclusione mediante metodiche di Comunicazione Aumentativa Alternativa (CAA), ai sensi dell'art. 120, comma 3, del D.Lgs. 36/2023. Impegno di spesa. CIG B681DEB3EF.",
@@ -700,11 +700,11 @@ window.M5S_ALBO = {
       ]
     },
     "sezze": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://www.halleyweb.com/c059028/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059028",
-      "aggiornato": "2026-12-28T03:33:17+01:00",
+      "aggiornato": "2026-12-28T06:07:45+01:00",
       "atti": [
         {
           "titolo": "Impegno di spesa \"Natale Setino 2026\" Enoteca La Botte s.r.l.s.",
@@ -849,11 +849,11 @@ window.M5S_ALBO = {
       ]
     },
     "priverno": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile: il sito non ha risposto in tempo",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://www.halleyweb.com/c059019/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059019",
-      "aggiornato": "2026-12-28T03:34:43+01:00",
+      "aggiornato": "2026-12-28T06:16:25+01:00",
       "atti": [
         {
           "titolo": "Istituzione Divieto di Transito Veicolare, in Via Santi Vito e Stella, per eseguire lavori urgenti di manutenzione, per il giorno 28 e 29 Dicembre 2026, dalle ore 7,30 alle ore 9,30 e comunque fino ad ultimazione dei lavori stessi - Sig. SCERPA GIANNI.",
@@ -1147,11 +1147,11 @@ window.M5S_ALBO = {
       ]
     },
     "sermoneta": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://www.comunedisermoneta.it/c059027/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-28T03:40:59+01:00",
+      "aggiornato": "2026-12-28T06:18:02+01:00",
       "atti": [
         {
           "titolo": "CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI UN POSTO A TEMPO INDETERMINATO E PIENO NEL PROFILO \"FUNZIONARIO TECNICO\" - AREA DEI FUNZIONARI ED EQ - CCNL PERSONALE COMPARTO FUNZIONI LOCALI",
@@ -1261,11 +1261,11 @@ window.M5S_ALBO = {
       ]
     },
     "rocca-massima": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-28T03:40:59+01:00",
+      "aggiornato": "2026-12-28T06:18:33+01:00",
       "atti": [
         {
           "titolo": "Impegno di spesa per il servizio esternalizzazione IVA trimestrale per l'anno 2027 - Halley Informatica Srl",
