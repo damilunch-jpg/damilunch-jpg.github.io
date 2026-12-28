@@ -1,13 +1,13 @@
 /* Generato da scripts/sync_albo.py. Elenco degli atti letti dagli albi pretori. */
 window.M5S_ALBO = {
-  "aggiornato": "2026-12-27T10:53:24+01:00",
+  "aggiornato": "2026-12-28T03:44:10+01:00",
   "comuni": {
     "cori": {
       "ok": true,
       "esito": "atti",
       "errore": "",
       "fonte": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1233954",
-      "aggiornato": "2026-12-27T03:15:42+01:00",
+      "aggiornato": "2026-12-28T03:40:02+01:00",
       "atti": [
         {
           "titolo": "PROCEDURA DI APPROVAZIONE DEL PROGETTO DI FATTIBILITÀ TECNICO ECONOMICO (P.F.T.E.) DEI \"LAVORI DI AMPLIAMENTO DEL CIMITERO DEL PROGETTO GENERALE (D.G.C. 185/2014 E SS.MM.II.)\" AGGIORNATO E REVISIONATO AI SENSI DEL D.LGS 36/2023. APPROVAZIONE INDIZIONE CONFERENZA DI SERVIZI EX ART. 14 BIS, LEGGE N. 241/1990 (FORMA SEMPLIFICATA E MODALITÀ ASINCRONA) AI SENSI DELL'ART. 38 DEL D. LGS N. 36/2023 SS.MM.II.. DEL 24.12.2026.RETTIFICA E MODIFICA DETERMINAZIONE N.R.G. 1150 DEL 22.12.2026. (DETERMINA/2026/",
@@ -226,7 +226,7 @@ window.M5S_ALBO = {
       "esito": "atti",
       "errore": "",
       "fonte": "https://servizionline.comune.bassiano.lt.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200145",
-      "aggiornato": "2026-12-27T03:16:21+01:00",
+      "aggiornato": "2026-12-28T03:40:36+01:00",
       "atti": [
         {
           "titolo": "APPROVAZIONE DELLO SCHEMA DEL DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP) SEMPLIFICATO 2027-2029, AI SENSI DELL'ART. 170 DEL TESTO UNICO DELLE LEGGI SULL'ORDINAMENTO DEGLI ENTI LOCALI, APPROVATO CON IL DECRETO LEGISLATIVO 18 AGOSTO 2000, N. 267 (TUEL), E DEL PARAGRAFO 8.4.1 DELL'ALLEGATO 4/1 AL DECRETO LEGISLATIVO 23 GIUGNO 2011, N. 118. (GIUNTA/2026/54/24-12-2026)",
@@ -445,7 +445,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Il portale dell'albo segnala una manutenzione in corso",
       "fonte": "https://servizionline.comune.sonnino.latina.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201895",
-      "aggiornato": "2026-12-27T10:53:24+01:00",
+      "aggiornato": "2026-12-28T03:44:10+01:00",
       "atti": []
     },
     "roccagorga": {
@@ -453,7 +453,7 @@ window.M5S_ALBO = {
       "esito": "atti",
       "errore": "",
       "fonte": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_roccagorga/",
-      "aggiornato": "2026-12-27T03:29:39+01:00",
+      "aggiornato": "2026-12-28T03:43:18+01:00",
       "atti": [
         {
           "titolo": "ORDINANZA AREA VIGILANZA AVENTE AD OGGETTO NUOVA REGOLAMENTAZIONE TEMPORANEA DELLA CIRCOLAZIONE STRADALE IN PIAZZA VI GENNAIO AREA ANTISTANTE LATO “MASCHERONE” IN DATA 26 DICEMBRE 2026.",
@@ -575,13 +575,6 @@ window.M5S_ALBO = {
           "url": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_roccagorga/ordinanze/2026/Pratica_1797331295036/"
         },
         {
-          "titolo": "ORDINANZA nr. 63 AREA VIGILANZA AVENTE AD OGGETTO NUOVA REGOLAMENTAZIONE TEMPORANEA DELLA CIRCOLAZIONE STRADALE IN PIAZZA VI GENNAIO AREA ANTISTANTE “LA RIFOLTA” IN DATA 13.12.2026.",
-          "data": "2026-12-11",
-          "tipo": "Ordinanze",
-          "numero": "",
-          "url": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_roccagorga/ordinanze/2026/Pratica_1796980749982/"
-        },
-        {
           "titolo": "Pubblicazione avviso deposito del motociclo, di colore blu, marca Yamaha, modello Majesty, targato AF29968 presso custode acquirente convenzionato",
           "data": "2026-12-09",
           "tipo": "Avvisi",
@@ -591,11 +584,11 @@ window.M5S_ALBO = {
       ]
     },
     "norma": {
-      "ok": true,
-      "esito": "atti",
-      "errore": "",
+      "ok": false,
+      "esito": "errore",
+      "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059016/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059016",
-      "aggiornato": "2026-12-27T05:52:17+01:00",
+      "aggiornato": "2026-12-28T03:40:36+01:00",
       "atti": [
         {
           "titolo": "Servizio A - Sportello di ascolto psicologico e Servizio B - Supporto tecnico-professionale alle fragilità sociali e alle tutele legali. Approvazione dei due avvisi pubblici di indagine di mercato e della relativa modulistica, finalizzati agli eventuali a...",
@@ -649,11 +642,11 @@ window.M5S_ALBO = {
       ]
     },
     "cisterna-di-latina": {
-      "ok": true,
-      "esito": "atti",
-      "errore": "",
+      "ok": false,
+      "esito": "errore",
+      "errore": "Fonte non raggiungibile",
       "fonte": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059005",
-      "aggiornato": "2026-12-27T05:43:41+01:00",
+      "aggiornato": "2026-12-28T03:33:17+01:00",
       "atti": [
         {
           "titolo": "Sistema integrato di interventi e servizi sociali - Estensione contrattuale del servizio di assistenza scolastica per il potenziamento degli interventi di inclusione mediante metodiche di Comunicazione Aumentativa Alternativa (CAA), ai sensi dell'art. 120, comma 3, del D.Lgs. 36/2023. Impegno di spesa. CIG B681DEB3EF.",
@@ -707,11 +700,11 @@ window.M5S_ALBO = {
       ]
     },
     "sezze": {
-      "ok": true,
-      "esito": "atti",
-      "errore": "",
+      "ok": false,
+      "esito": "errore",
+      "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059028/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059028",
-      "aggiornato": "2026-12-27T05:43:08+01:00",
+      "aggiornato": "2026-12-28T03:33:17+01:00",
       "atti": [
         {
           "titolo": "Impegno di spesa \"Natale Setino 2026\" Enoteca La Botte s.r.l.s.",
@@ -856,11 +849,11 @@ window.M5S_ALBO = {
       ]
     },
     "priverno": {
-      "ok": true,
-      "esito": "atti",
-      "errore": "",
+      "ok": false,
+      "esito": "errore",
+      "errore": "Fonte non raggiungibile: il sito non ha risposto in tempo",
       "fonte": "https://www.halleyweb.com/c059019/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059019",
-      "aggiornato": "2026-12-27T05:51:44+01:00",
+      "aggiornato": "2026-12-28T03:34:43+01:00",
       "atti": [
         {
           "titolo": "Istituzione Divieto di Transito Veicolare, in Via Santi Vito e Stella, per eseguire lavori urgenti di manutenzione, per il giorno 28 e 29 Dicembre 2026, dalle ore 7,30 alle ore 9,30 e comunque fino ad ultimazione dei lavori stessi - Sig. SCERPA GIANNI.",
@@ -939,7 +932,7 @@ window.M5S_ALBO = {
       "esito": "atti",
       "errore": "",
       "fonte": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00034611",
-      "aggiornato": "2026-12-27T03:15:09+01:00",
+      "aggiornato": "2026-12-28T03:39:23+01:00",
       "atti": [
         {
           "titolo": "CONVOCAZIONE CONSIGLIO COMUNALE PER IL 30 DICEMBRE 2026 ORE 15.30 (PROT. P/2026/5897/22-12-2026)",
@@ -1154,11 +1147,11 @@ window.M5S_ALBO = {
       ]
     },
     "sermoneta": {
-      "ok": true,
-      "esito": "atti",
-      "errore": "",
+      "ok": false,
+      "esito": "errore",
+      "errore": "Fonte non raggiungibile",
       "fonte": "https://www.comunedisermoneta.it/c059027/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-27T05:53:21+01:00",
+      "aggiornato": "2026-12-28T03:40:59+01:00",
       "atti": [
         {
           "titolo": "CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI UN POSTO A TEMPO INDETERMINATO E PIENO NEL PROFILO \"FUNZIONARIO TECNICO\" - AREA DEI FUNZIONARI ED EQ - CCNL PERSONALE COMPARTO FUNZIONI LOCALI",
@@ -1268,11 +1261,11 @@ window.M5S_ALBO = {
       ]
     },
     "rocca-massima": {
-      "ok": true,
-      "esito": "atti",
-      "errore": "",
+      "ok": false,
+      "esito": "errore",
+      "errore": "Fonte non raggiungibile",
       "fonte": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_ricerca.php",
-      "aggiornato": "2026-12-27T05:53:52+01:00",
+      "aggiornato": "2026-12-28T03:40:59+01:00",
       "atti": [
         {
           "titolo": "Impegno di spesa per il servizio esternalizzazione IVA trimestrale per l'anno 2027 - Halley Informatica Srl",
@@ -1330,7 +1323,7 @@ window.M5S_ALBO = {
       "esito": "atti",
       "errore": "",
       "fonte": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597",
-      "aggiornato": "2026-12-27T03:30:10+01:00",
+      "aggiornato": "2026-12-28T03:43:56+01:00",
       "atti": [
         {
           "titolo": "IMPEGNO DI SPESA PER EVENTO ISTITUZIONALE. CIG: BE75FA83F6. (DETERMINA/2026/1459/24-12-2026)",
@@ -1549,7 +1542,7 @@ window.M5S_ALBO = {
       "esito": "atti",
       "errore": "",
       "fonte": "https://comune.lenola.lt.it/albo-pretorio",
-      "aggiornato": "2026-12-27T03:16:47+01:00",
+      "aggiornato": "2026-12-28T03:40:59+01:00",
       "atti": [
         {
           "titolo": "Determinzione n 249 del 27.11.2026- Supporto per servizio di raccolta differenziata porta a porta coop. sociale Onlus la Pettegola anno 2026. Integrazione impegno di spesa CIG B9C3DE71D4",
@@ -1768,77 +1761,77 @@ window.M5S_ALBO = {
       "esito": "atti",
       "errore": "",
       "fonte": "https://www.comune.montesanbiagio.lt.it/EG0/EGHOMEPAGE.HBL?ss=1&F=MC09&en=eg255&freeze=1",
-      "aggiornato": "2026-12-27T03:14:38+01:00",
+      "aggiornato": "2026-12-28T03:38:49+01:00",
       "atti": [
         {
           "titolo": "RETTIFICA PARZIALE, INTEGRAZIONE, RIPARTIZIONE DELL'IMPEGNO DI SPESA E AUTORIZZAZIONE ALL'ACCONTO - DETERMINAZIONE N. 150 DEL 23/10/2026 (R.G. N. 754) - AFFIDAMENTO DIRETTO DI SERVIZI AI SENSI DELL'ART. 50, COMMA 1, LETT. B) DEL D.LGS. N. 36/2023 E S.M.I. PER LA REALIZZAZIONE DI EVENTI A CARATTERE ARTISTICO, CULTURALE, TURISTICO ED ENOGASTRONOMICO. QUOTA FINANZIAMENTO REGIONE LAZIO - CUP: G69126002180002",
           "data": "2026-12-23",
           "tipo": "DETERMINE",
           "numero": "208/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN910979.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN926472.pdf"
         },
         {
           "titolo": "NOLEGGIO N.7 DEFIBRILLATORI JOUSING IAED-S1-P IN EXCHANGE E PERMUTA N.7 DEFIBRILLATORI DI PROPRIETÀ TRIENNIO 2027/2029. LIQUIDAZIONE DELLA SPESA PER IL PRIMO ANNO A FAVORE DI PERETTI SRL",
           "data": "2026-12-23",
           "tipo": "DETERMINE",
           "numero": "210/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN910923.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN926422.pdf"
         },
         {
           "titolo": "Convocazione Consiglio Comunale per il 29-12-2026",
           "data": "2026-12-23",
           "tipo": "CONVOCAZIONE CONSIGLIO COMUNALE",
           "numero": "",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN910898.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN926394.pdf"
         },
         {
           "titolo": "AVVISO PUBBLICO \"SPAZIO SVILUPPO\" (PR FSE+2021-2027 - PRIORITÀ 1 \"OCCUPAZIONE\", OBIETTIVO SPECIFICO, B) ESO 4.2 - AP 16.) - ID PROGETTO 47684 - CODICE UNIVOCO 25009DP000000076 - SPAZIO SVILUPPO MONTE SAN BIAGIO - HUB PER LAVORO, INCLUSIONE E VALORE TERRITORIALE CUP G61D25002260008 - TRASFERIMENTO ACCONTO A FAVORE DELL'APS KOINE'",
           "data": "2026-12-23",
           "tipo": "DETERMINE",
           "numero": "209/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN910951.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN926447.pdf"
         },
         {
           "titolo": "AUTORIZZAZIONE SOTTOSCRIZIONE CONTRATTO DECENTRATO INTEGRATIVO ANNO 2026 PARTE ECONOMICA - APPROVAZIONE VERBALE SOTTOSCRIZIONE IPOTESI DI UTIZZO FONDO RISORSE DECENTRATE ANNO 2026.",
           "data": "2026-12-23",
           "tipo": "DELIBERE",
           "numero": "172/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN911004.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN926497.pdf"
         },
         {
           "titolo": "ORDINANZA CONTINGIBILE E URGENTE PER LA MESSA IN SICUREZZA DELL' ACCESSO CARRABILE ALLE ABITAZIONI SITE IN VIA SAN VITO I TRAVERSA N. 1 - A TUTELA DELLA PUBBLICA E PRIVATA INCOLUMITÀ.",
           "data": "2026-12-22",
           "tipo": "ORDINANZA",
           "numero": "43/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN911029.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN926522.pdf"
         },
         {
           "titolo": "CONFERIMENTO INCARICO LEGALE ALL'AVV. FRANCESCO TOMMASINO - APPELLO DINANZI AL TRIBUNALE ORDINARIO DI LATINA AVVERSO LA SENTENZA EMESSA DAL GIUDICE DI PACE DI FONDI SEZIONE CIVILE IN DATA 13.11.2026, NEL PROCEDIMENTO R.G. N. 988/2025, PROMOSSO DAI SIGG. R.G. + 1 NEI CONFRONTI DEL COMUNE DI MONTE SAN BIAGIO.",
           "data": "2026-12-22",
           "tipo": "DELIBERE",
           "numero": "171/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN911054.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN926547.pdf"
         },
         {
           "titolo": "APPROVAZIONE DELLA GRADUAZIONE DELLE POSIZIONI DI ELEVATA QUALIFICAZIONE (E.Q.) - DETERMINAZIONE DELLA RETRIBUZIONE DI POSIZIONE CON DECORRENZA 1° GENNAIO 2027.",
           "data": "2026-12-22",
           "tipo": "DELIBERE",
           "numero": "170/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN911079.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN926572.pdf"
         },
         {
           "titolo": "Pubblicazione di matrimonio di Zalat Mohamed Mohamed Mohamed Rashad e Carroccia Francesca",
           "data": "2026-12-21",
           "tipo": "PUBBLICAZIONI DI MATRIMONIO",
           "numero": "",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN911104.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN926597.pdf"
         },
         {
           "titolo": "Avviso Deposito Atti Rev.Sem.Mod.11",
           "data": "2026-12-21",
           "tipo": "AVVISO",
           "numero": "",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN911129.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCN926628.pdf"
         }
       ]
     }
