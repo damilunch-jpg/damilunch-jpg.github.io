@@ -1,25 +1,25 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-27T17:15:23+01:00",
+  "aggiornato": "2026-12-28T20:08:45+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 5
+      "nuove": 2
     },
     {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 3
+      "nuove": 1
     },
     {
       "id": "ilcaffe",
       "nome": "Il Caffè",
       "esito": "ok",
-      "nuove": 1
+      "nuove": 0
     },
     {
       "id": "h24notizie",
@@ -31,10 +31,70 @@ window.M5S_RASSEGNA = {
       "id": "frosinonetoday",
       "nome": "Frosinone Today",
       "esito": "ok",
-      "nuove": 2
+      "nuove": 0
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinacorriere.it/roccagorga-apre-il-centro-studi-sulle-marocchinate",
+      "titolo": "Roccagorga, apre il Centro Studi sulle Marocchinate",
+      "anteprima": "Oltre 28mila risorse documentali, una biblioteca specializzata e un museo dedicato alla Seconda guerra mondiale. Il progetto è sostenuto dalla Regione Lazio",
+      "data": "2026-12-28",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "roccagorga"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/28/fuochi-dartificio-botti-e-petardi-di-capodanno-divieto-a-fondi",
+      "titolo": "Fuochi d’artificio, botti e petardi di Capodanno: divieto a Fondi",
+      "anteprima": "Sono pericolosi, mettono a rischio l’incolumità di adulti e bambini, spaventano gli animali, sporcano la città: sono alcune delle motivazioni che hanno portato il sindaco di Fondi Vincenzo Carnevale a firmare un’ordinanza che vieta l’utilizzo di…",
+      "data": "2026-12-28",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/capodanno-2026-divieto-botti-fondi.html",
+      "titolo": "Fuochi d'artificio e botti vietati a Capodanno: scatta l'ordinanza del sindaco a Fondi",
+      "anteprima": "Il primo cittadino Carnevale: \"I dati sui ferimenti e i numeri degli animali fuggiti a causa delle esplosioni di Capodanno parlano chiaro: sono pericolosi\". Divieto assoluto in tutto il comune",
+      "data": "2026-12-28",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/28/cisterna-di-latina-inaugurato-il-parco-del-fiume-antico",
+      "titolo": "Cisterna di Latina, inaugurato il Parco del Fiume Antico",
+      "anteprima": "Cisterna di Latina si è riappropriata di un luogo ricco di storia e memoria con l’inaugurazione, domenica mattina, del Parco del Fiume Antico, un nuovo spazio verde restituito alla collettività grazie a un intervento che ha saputo coniugare…",
+      "data": "2026-12-28",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/eventi/capodanno-2026-fondi-voglio-tornare-anni-90.html",
+      "titolo": "Capodanno a Fondi è con “Voglio Tornare Negli Anni 90”: la festa in piazza",
+      "anteprima": "Il Capodanno a Fondi si vive in piazza a ritmo delle migliori hit degli anni ’90. Sarà una…",
+      "data": "2026-12-28",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "fondi"
+      ]
+    },
     {
       "url": "https://www.latinatoday.it/sport/volley-cisterna-perugia-0-tabellini-26-dicembre-2026.html",
       "titolo": "Palasport da record, Cisterna lotta ma Perugia passa in tre set",
