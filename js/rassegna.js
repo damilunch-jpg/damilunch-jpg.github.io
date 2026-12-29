@@ -1,13 +1,13 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-28T20:08:45+01:00",
+  "aggiornato": "2026-12-29T12:05:59+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 2
+      "nuove": 3
     },
     {
       "id": "latinacorriere",
@@ -31,10 +31,34 @@ window.M5S_RASSEGNA = {
       "id": "frosinonetoday",
       "nome": "Frosinone Today",
       "esito": "ok",
-      "nuove": 0
+      "nuove": 1
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.frosinonetoday.it/cronaca/padre-figlio-gravemente-feriti-incidente-monti-lepini.html",
+      "titolo": "Paura in strada, padre e figlio gravemente feriti in un incidente sulla Monti Lepini, trasferiti in elicottero a Roma",
+      "anteprima": "Il violento scontro è avvenuto nel territorio di Priverno (Lt). Tre i mezzi coinvolti e quattro le persone ferite. Serie le condizioni dell'uomo e del bambino, entrambi di Giuliano di Roma",
+      "data": "2026-12-29",
+      "testata": "frosinonetoday",
+      "testataNome": "Frosinone Today",
+      "logo": "img/testate/frosinonetoday.png",
+      "comuni": [
+        "priverno"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/incidente-stradale/feriti-padre-fglio-monti-lepini-priverno-28-dicembre-2028.html",
+      "titolo": "Incidente sulla Monti Lepini, scontro tra tre mezzi: feriti gravemente padre e figlio",
+      "anteprima": "Il sinistro nel territorio di Priverno; i due trasportati in eliambulanza in ospedale. Accertamenti sulla dinamica",
+      "data": "2026-12-29",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "priverno"
+      ]
+    },
     {
       "url": "https://www.latinacorriere.it/roccagorga-apre-il-centro-studi-sulle-marocchinate",
       "titolo": "Roccagorga, apre il Centro Studi sulle Marocchinate",
