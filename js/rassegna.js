@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-29T12:05:59+01:00",
+  "aggiornato": "2026-12-29T19:52:54+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -13,7 +13,7 @@ window.M5S_RASSEGNA = {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 1
+      "nuove": 5
     },
     {
       "id": "ilcaffe",
@@ -25,16 +25,28 @@ window.M5S_RASSEGNA = {
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 3
+      "nuove": 2
     },
     {
       "id": "frosinonetoday",
       "nome": "Frosinone Today",
       "esito": "ok",
-      "nuove": 1
+      "nuove": 2
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinacorriere.it/terracina-investimento-da-oltre-un-milione-di-euro-per-lo-stadio-colavolpe",
+      "titolo": "Terracina, quasi due milioni di euro per i lavori al Colavolpe",
+      "anteprima": "Approvato il progetto di rigenerazione, completamento ed efficientamento energetico",
+      "data": "2026-12-29",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "terracina"
+      ]
+    },
     {
       "url": "https://www.frosinonetoday.it/cronaca/padre-figlio-gravemente-feriti-incidente-monti-lepini.html",
       "titolo": "Paura in strada, padre e figlio gravemente feriti in un incidente sulla Monti Lepini, trasferiti in elicottero a Roma",
@@ -57,6 +69,67 @@ window.M5S_RASSEGNA = {
       "logo": "img/testate/latinatoday.png",
       "comuni": [
         "priverno"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/castello-delle-querce-a-fondi-140mila-euro-per-la-messa-in-sicurezza-dell-area-esterna",
+      "titolo": "Fondi, 140mila euro per mettere in sicurezza il Castello delle Querce",
+      "anteprima": "Il Parco dei Monti Aurunci ottiene un finanziamento regionale di 50mila euro, integrato con 90mila euro di risorse proprie",
+      "data": "2026-12-29",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/cisterna-volley",
+      "titolo": "Cisterna Volley, domani quarti di Coppa Italia in casa della Lube",
+      "anteprima": "Domani alle 20:30 il Cisterna Volley gioca a Civitanova i quarti di finale della Del Monte Coppa Italia: gara secca contro la Lube per un posto nella Final Four di Roma.",
+      "data": "2026-12-29",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.frosinonetoday.it/attualita/ceccano-21mila-euro-dalla-regione-microforesta-scuole-via-gaeta.html",
+      "titolo": "Ceccano, 21mila euro dalla Regione per una microforesta vicino alle scuole di via Gaeta",
+      "anteprima": "Il Comune è tra i 21 enti ammessi al finanziamento del bando regionale “Ossigeno”. Prevista la realizzazione di un'area verde di 100 metri quadrati a ridosso delle scuole Sindici",
+      "data": "2026-12-29",
+      "testata": "frosinonetoday",
+      "testataNome": "Frosinone Today",
+      "logo": "img/testate/frosinonetoday.png",
+      "comuni": [
+        "ceccano"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/attualita/capodanno-2026-divieto-botti-cisterna-ordinanza.html",
+      "titolo": "Capodanno 2026: niente botti e fuochi artificiali a Cisterna. Ecco tutti i divieti",
+      "anteprima": "L’ordinanza firmata dal sindaco Mantini per “tutelare l’incolumità sia delle persone che degli animali”",
+      "data": "2026-12-29",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/ancora-divieti-sui-botti-a-capodanno-cisterna-si-unisce-ai-comuni-che-dicono-no",
+      "titolo": "Ancora divieti sui botti a Capodanno: Cisterna si unisce ai comuni che dicono no",
+      "anteprima": "Dopo Latina, Aprilia e Fondi, anche Cisterna sceglie di vietare botti e fuochi d'artificio tra la notte di San Silvestro e Capodanno",
+      "data": "2026-12-29",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "fondi",
+        "cisterna-di-latina"
       ]
     },
     {
