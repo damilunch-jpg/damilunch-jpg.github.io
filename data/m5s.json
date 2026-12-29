@@ -1,12 +1,12 @@
 {
-  "aggiornato": "2026-12-29T01:19:39+01:00",
+  "aggiornato": "2026-12-29T17:19:28+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "nazionale",
       "nome": "Movimento 5 Stelle",
       "esito": "ok",
-      "nuove": 0
+      "nuove": 1
     },
     {
       "id": "regionale",
@@ -16,6 +16,16 @@
     }
   ],
   "voci": [
+    {
+      "url": "https://www.movimento5stelle.eu/arrivano-i-giochi-nuovi-e-quelli-vecchi-rimettiamoli-in-movimento",
+      "titolo": "Arrivano i giochi nuovi. E quelli vecchi? Rimettiamoli in movimento!",
+      "anteprima": "I pacchetti sono stati scartati, la cameretta è piena e nell’armadio non entra più nemmeno una macchinina. È una scena che molte famiglie conoscono bene: dopo Natale arriva il momento di fare spazio. E con lui una domanda: che cosa ne facciamo dei…",
+      "data": "2026-12-29",
+      "fonte": "nazionale",
+      "fonteNome": "Movimento 5 Stelle",
+      "etichetta": "Dal Nazionale",
+      "logo": "img/m5s/movimento5stelle.png"
+    },
     {
       "url": "https://www.movimento5stelle.eu/per-le-marchette-i-soldi-ci-sono-sempre-lultima-manovra-del-governo-meloni-e-un-festival-di-favori-e-mancette",
       "titolo": "Per le marchette i soldi ci sono sempre. L’ultima manovra del Governo Meloni è un festival di favori e mancette",
