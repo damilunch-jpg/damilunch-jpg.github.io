@@ -1,12 +1,12 @@
 {
-  "aggiornato": "2026-12-23T21:57:06+01:00",
+  "aggiornato": "2026-12-29T01:19:39+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "nazionale",
       "nome": "Movimento 5 Stelle",
       "esito": "ok",
-      "nuove": 1
+      "nuove": 0
     },
     {
       "id": "regionale",
@@ -314,16 +314,6 @@
       "fonte": "nazionale",
       "fonteNome": "Movimento 5 Stelle",
       "etichetta": "Dal Nazionale",
-      "logo": "img/m5s/movimento5stelle.png"
-    },
-    {
-      "url": "https://www.movimento5stelle.eu/gli-alberi-di-roma-non-si-toccano-no-alle-deroghe-al-regolamento-del-verde-si-a-una-citta-che-guarda-al-futuro-alberiperilfuturo",
-      "titolo": "Gli alberi di Roma non si toccano: no alle deroghe al Regolamento del Verde, sì a una città che guarda al futuro #Alberiperilfuturo",
-      "anteprima": "Non possiamo chiedere agli alberi di salvarci dal caldo e, allo stesso tempo, sacrificare le loro radici per fare spazio a tavolini e dehors. Roma ha bisogno di più verde, più suolo libero e regole rispettate, non di nuove deroghe. Gli alberi non…",
-      "data": "2026-10-29",
-      "fonte": "regionale",
-      "fonteNome": "Movimento 5 Stelle Lazio",
-      "etichetta": "Dal Regionale",
       "logo": "img/m5s/movimento5stelle.png"
     }
   ]
