@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-29T19:52:54+01:00",
+  "aggiornato": "2026-12-30T17:11:00+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -12,7 +12,7 @@
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 5
+      "nuove": 8
     },
     {
       "id": "ilcaffe",
@@ -24,7 +24,7 @@
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 2
+      "nuove": 3
     },
     {
       "id": "frosinonetoday",
@@ -34,6 +34,114 @@
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinacorriere.it/terracina-continuano-i-controlli",
+      "titolo": "Terracina, feste di controlli: 137 persone identificate",
+      "anteprima": "Intensificate le verifiche degli agenti: su sicurezza stradale, alcol, stupefacenti e fuochi d'artificio non autorizzati",
+      "data": "2026-12-30",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "terracina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/sezze-lancia-bastone-roncola-e-decespugliatore-contro-i-carabinieri",
+      "titolo": "Sezze: lancia bastone, roncola e decespugliatore contro i carabinieri",
+      "anteprima": "Lanciati oggetti contro i militari durante il fermo: oggi il rito direttissimo davanti il giudice",
+      "data": "2026-12-30",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "sezze"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/30/sezze-irrompe-nel-giardino-del-figlio-e-devasta-gli-arredi-59enne-arrestato",
+      "titolo": "Sezze, irrompe nel giardino del figlio e devasta gli arredi: 59enne arrestato",
+      "anteprima": "Serata di tensione a Sezze, dove un uomo di 59 anni, di origini rumene, è stato arrestato in flagranza dai carabinieri della locale Stazione dopo aver danneggiato il giardino dell’abitazione del figlio e aver tentato di sottrarsi al controllo dei…",
+      "data": "2026-12-30",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "sezze"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/30/fondi-un-secolo-di-calcio-rivive-in-un-libro-al-palazzetto-una-serata-nel-segno-dei-colori-rossoblu",
+      "titolo": "Fondi, un secolo di calcio rivive in un libro: al Palazzetto una serata nel segno dei colori rossoblù",
+      "anteprima": "Foto di Vincenzo Bucci Oltre cento anni di partite, volti, vittorie e delusioni. Ma soprattutto una passione capace di attraversare le generazioni e continuare a tenere unita una comunità. Il calcio fondano si è ritrovato lunedì 28 dicembre al…",
+      "data": "2026-12-30",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/danneggia-giardino-casa-figlio-aggressione-carabinieri-arresto-sezze.html",
+      "titolo": "Dà in escandescenze e danneggia il giardino di casa del figlio, poi aggredisce i carabinieri",
+      "anteprima": "L’intervento dei militari dopo la segnalazione. L’uomo è stato arrestato a Sezze",
+      "data": "2026-12-30",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "sezze"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/cisterna-individuato-il-responsabile-dell-incidente-sul-ponte-di-via-roma-paghera-i-danni",
+      "titolo": "Cisterna, individuato il responsabile dell'incidente sul ponte di via Roma: pagherà i danni",
+      "anteprima": "Gli uomini della Polizia Locale sono riusciti a risalire al conducente della Polo bianca fuggito dopo l'impatto contro le balaustre del cavalcavia ferroviario",
+      "data": "2026-12-30",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/cisterna-avra-il-suo-museo-archeologico",
+      "titolo": "Cisterna avrà il suo Museo Archeologico",
+      "anteprima": "Pronto oltre un milione per la realizzazione di un polo moderno e sostenibile pensato per restituire alla comunità il proprio patrimonio storico",
+      "data": "2026-12-30",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/sport/volley/coppa-italia-lube-cisterna-volley-30-dicembre-2026.html",
+      "titolo": "Cisterna Volley, la sfida contro Lube per i quarti di Coppa Italia",
+      "anteprima": "A Civitanova la gara da dentro o fuori per i pontini. Coach Morato: “Orgogliosi di giocarci questa partita, dovremo essere resilienti”",
+      "data": "2026-12-30",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.frosinonetoday.it/politica/ceccano-3-milioni-euro-finanziamenti-sindaco-bilancio-2027.html",
+      "titolo": "Ceccano, oltre 3 milioni di euro di finanziamenti nel 2026. Querqui: “Il 2027 sarà l'anno delle opere e dei servizi”",
+      "anteprima": "Tra le priorità la riapertura del Castello dei Conti, il completamento dei 700 nuovi loculi cimiteriali, gli investimenti nelle scuole e la riattivazione dello scuolabus",
+      "data": "2026-12-30",
+      "testata": "frosinonetoday",
+      "testataNome": "Frosinone Today",
+      "logo": "img/testate/frosinonetoday.png",
+      "comuni": [
+        "ceccano"
+      ]
+    },
     {
       "url": "https://www.latinacorriere.it/terracina-investimento-da-oltre-un-milione-di-euro-per-lo-stadio-colavolpe",
       "titolo": "Terracina, quasi due milioni di euro per i lavori al Colavolpe",
@@ -108,7 +216,7 @@
     },
     {
       "url": "https://www.latinatoday.it/attualita/capodanno-2026-divieto-botti-cisterna-ordinanza.html",
-      "titolo": "Capodanno 2026: niente botti e fuochi artificiali a Cisterna. Ecco tutti i divieti",
+      "titolo": "Capodanno: niente botti e fuochi artificiali a Cisterna. Ecco tutti i divieti",
       "anteprima": "L’ordinanza firmata dal sindaco Mantini per “tutelare l’incolumità sia delle persone che degli animali”",
       "data": "2026-12-29",
       "testata": "latinatoday",
