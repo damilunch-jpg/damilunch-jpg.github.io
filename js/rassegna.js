@@ -1,13 +1,13 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-30T17:11:00+01:00",
+  "aggiornato": "2026-12-30T23:09:07+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 3
+      "nuove": 4
     },
     {
       "id": "latinacorriere",
@@ -25,7 +25,7 @@ window.M5S_RASSEGNA = {
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 3
+      "nuove": 4
     },
     {
       "id": "frosinonetoday",
@@ -35,6 +35,18 @@ window.M5S_RASSEGNA = {
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.frosinonetoday.it/attualita/ceccano-raccolta-differenziata-cimitero-nuovo-servizio-2027.html",
+      "titolo": "Ceccano, la raccolta differenziata arriva anche al cimitero: nuovo servizio dal 2027",
+      "anteprima": "L’assessora Ciotoli punta su pulizia e decoro, mentre il sindaco Querqui richiama l’obiettivo di ridurre i costi e scongiurare aumenti della Tari",
+      "data": "2026-12-31",
+      "testata": "frosinonetoday",
+      "testataNome": "Frosinone Today",
+      "logo": "img/testate/frosinonetoday.png",
+      "comuni": [
+        "ceccano"
+      ]
+    },
     {
       "url": "https://www.latinacorriere.it/terracina-continuano-i-controlli",
       "titolo": "Terracina, feste di controlli: 137 persone identificate",
@@ -72,6 +84,18 @@ window.M5S_RASSEGNA = {
       ]
     },
     {
+      "url": "https://www.latinatoday.it/cronaca/incidente-stradale/cisterna-danneggiato-ponte-ferroviario-via-roma.html",
+      "titolo": "Incidente a Cisterna, si schianta contro il ponte ferroviario e scappa: pagherà i danni",
+      "anteprima": "La vettura rimossa prima dell’arrivo delle forze dell’ordine. Il conducente identificato dalla polizia locale",
+      "data": "2026-12-30",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
       "url": "https://www.h24notizie.com/2026/12/30/fondi-un-secolo-di-calcio-rivive-in-un-libro-al-palazzetto-una-serata-nel-segno-dei-colori-rossoblu",
       "titolo": "Fondi, un secolo di calcio rivive in un libro: al Palazzetto una serata nel segno dei colori rossoblù",
       "anteprima": "Foto di Vincenzo Bucci Oltre cento anni di partite, volti, vittorie e delusioni. Ma soprattutto una passione capace di attraversare le generazioni e continuare a tenere unita una comunità. Il calcio fondano si è ritrovato lunedì 28 dicembre al…",
@@ -84,6 +108,30 @@ window.M5S_RASSEGNA = {
       ]
     },
     {
+      "url": "https://www.latinacorriere.it/fondi-grande-partecipazione-per-va-tutto-bene-il-nuovo-cortometraggio-di-antonio-annunziata",
+      "titolo": "Fondi, successo per il nuovo cortometraggio di Antonio Annunziata",
+      "anteprima": "Grande partecipazione all’Auditorium comunale di Fondi per la prima di “Va tutto bene”, il nuovo cortometraggio di Antonio Annunziata. Un’opera girata in città che riflette su mascolinità, fragilità e aspettative sociali.",
+      "data": "2026-12-30",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "fondi"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/30/festivita-e-capodanno-stretta-sulla-sicurezza-a-terracina-carabinieri-in-campo-anche-di-notte",
+      "titolo": "Festività e Capodanno, stretta sulla sicurezza a Terracina: carabinieri in campo anche di notte",
+      "anteprima": "Terracina alza il livello di attenzione in vista del Capodanno. Con l’avvicinarsi dei festeggiamenti, i carabinieri della Compagnia cittadina hanno intensificato i controlli sul territorio, concentrando le verifiche soprattutto nelle ore notturne e…",
+      "data": "2026-12-30",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "terracina"
+      ]
+    },
+    {
       "url": "https://www.latinatoday.it/cronaca/danneggia-giardino-casa-figlio-aggressione-carabinieri-arresto-sezze.html",
       "titolo": "Dà in escandescenze e danneggia il giardino di casa del figlio, poi aggredisce i carabinieri",
       "anteprima": "L’intervento dei militari dopo la segnalazione. L’uomo è stato arrestato a Sezze",
@@ -93,6 +141,18 @@ window.M5S_RASSEGNA = {
       "logo": "img/testate/latinatoday.png",
       "comuni": [
         "sezze"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/30/dj-eryx-sbarca-a-napoli-per-capodanno-sara-protagonista-in-piazza-municipioo",
+      "titolo": "DJ Eryx sbarca a Napoli per Capodanno, sarà protagonista in Piazza Municipio",
+      "anteprima": "Da Fondi a uno dei palcoscenici più importanti della notte di San Silvestro in Italia. Per DJ Eryx il nuovo anno comincerà sotto i riflettori di Napoli, dove il dj e producer Erasmo Giuliano sarà tra i protagonisti del grande appuntamento musicale…",
+      "data": "2026-12-30",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "fondi"
       ]
     },
     {
@@ -135,6 +195,18 @@ window.M5S_RASSEGNA = {
       "url": "https://www.frosinonetoday.it/politica/ceccano-3-milioni-euro-finanziamenti-sindaco-bilancio-2027.html",
       "titolo": "Ceccano, oltre 3 milioni di euro di finanziamenti nel 2026. Querqui: “Il 2027 sarà l'anno delle opere e dei servizi”",
       "anteprima": "Tra le priorità la riapertura del Castello dei Conti, il completamento dei 700 nuovi loculi cimiteriali, gli investimenti nelle scuole e la riattivazione dello scuolabus",
+      "data": "2026-12-30",
+      "testata": "frosinonetoday",
+      "testataNome": "Frosinone Today",
+      "logo": "img/testate/frosinonetoday.png",
+      "comuni": [
+        "ceccano"
+      ]
+    },
+    {
+      "url": "https://www.frosinonetoday.it/attualita/botti-fuochi-artificio-capodanno-ecco-dove-sono-vietati-provincia-frosinone.html",
+      "titolo": "Botti e fuochi d'artificio a Capodanno, ecco dove sono vietati in provincia di Frosinone",
+      "anteprima": "Dai divieti a Sora, Isola del Liri, Alatri, Guarcino e Castrocielo all’appello di Ceccano: ecco le regole per la notte di San Silvestro",
       "data": "2026-12-30",
       "testata": "frosinonetoday",
       "testataNome": "Frosinone Today",
