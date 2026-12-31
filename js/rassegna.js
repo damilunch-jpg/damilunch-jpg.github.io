@@ -1,31 +1,31 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-31T12:03:01+01:00",
+  "aggiornato": "2026-12-31T19:49:25+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 4
+      "nuove": 5
     },
     {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 9
+      "nuove": 8
     },
     {
       "id": "ilcaffe",
       "nome": "Il Caffè",
       "esito": "ok",
-      "nuove": 0
+      "nuove": 1
     },
     {
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 4
+      "nuove": 7
     },
     {
       "id": "frosinonetoday",
@@ -48,6 +48,66 @@ window.M5S_RASSEGNA = {
       ]
     },
     {
+      "url": "https://www.h24notizie.com/2026/12/31/terracina-due-arresti-per-spaccio-di-droga",
+      "titolo": "Terracina, due arresti per spaccio di droga",
+      "anteprima": "A Terracina, nell’ambito delle attività investigative coordinate dalla Procura della Repubblica di Latina, la polizia ha dato esecuzione a un’ordinanza di custodia cautelare in carcere emessa dal Gip presso il Tribunale di Latina nei confronti di…",
+      "data": "2026-12-31",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "terracina"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/sequestro-mezza-tonnellata-fuochi-artificio-negozio-deposito-cisterna.html",
+      "titolo": "Sequestrata mezza tonnellata di fuochi d’artificio, scoperti rivendita e deposito abusivi",
+      "anteprima": "Doppia operazione della guardia di finanza a Cisterna dove sono stati denunciati i titolari dell’esercizio commerciale e e quello della ditta dove si trovava il deposito",
+      "data": "2026-12-31",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/31/schianto-sul-ponte-ferroviario-individuato-il-responsabile-dovra-pagare-i-danni",
+      "titolo": "Schianto sul ponte ferroviario, individuato il responsabile: dovrà pagare i danni",
+      "anteprima": "Il Comando di polizia locale di Cisterna di Latina ha individuato il conducente ritenuto responsabile dell’incidente stradale avvenuto nella notte tra il 28 e il 29 dicembre lungo il ponte di via Roma, che sovrasta la linea ferroviaria Roma-Napoli…",
+      "data": "2026-12-31",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/botti-capodanno-41-chili-sequesto-furgone-ortofrutta-sezze.html",
+      "titolo": "Il furgone dell’ortofrutta per trasportare i “fuochi”: sequestrati 41 chili di botti",
+      "anteprima": "I carabinieri hanno denunciato a Sezze due uomini della provincia di Napoli che dopo aver trasportato i “fuochi” erano pronti a commerciarli senza licenza",
+      "data": "2026-12-31",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "sezze"
+      ]
+    },
+    {
+      "url": "https://www.h24notizie.com/2026/12/31/dal-furgone-dellortofrutta-spuntano-40-chili-di-botti-due-denunciati",
+      "titolo": "Dal furgone dell’ortofrutta spuntano 40 chili di botti: due denunciati",
+      "anteprima": "Le insegne erano quelle di una rivendita ortofrutticola. Attaccati al furgone, però, c’erano due cartoni con una scritta che con frutta e verdura aveva ben poco a che fare: “Fuochi”. È il singolare dettaglio che caratterizza il mezzo fermato il 30…",
+      "data": "2026-12-31",
+      "testata": "h24notizie",
+      "testataNome": "H24 Notizie",
+      "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "sezze"
+      ]
+    },
+    {
       "url": "https://www.latinatoday.it/sport/volley/coppa-italia-lube-cisterna-3-0-tabellini-30-dicembre-2026.html",
       "titolo": "Coppa Italia: niente da fare per il Cisterna Volley, la Lube si qualifica per la final four",
       "anteprima": "Pontini sconfitti in tre set a Civitanova, alla loro seconda partecipazione ai quarti di finale nella storia del club. Ora la testa è di nuovo tuta sul campionato",
@@ -55,6 +115,30 @@ window.M5S_RASSEGNA = {
       "testata": "latinatoday",
       "testataNome": "Latina Today",
       "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/spaccio-capanne-arresti-terracina-31-dicembre-2026.html",
+      "titolo": "Cocaina, crack, hashish: così i due pusher gestivano la piazza di spaccio",
+      "anteprima": "Le indagini della polizia su un giro messo in piedi nel quartiere Capanne a Terracina. Ordinanza di custodia cautelare in carcere per due uomini, già agli arresti lo scorso anno sempre per spaccio",
+      "data": "2026-12-31",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "terracina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/cisterna-volley-la-lube-passa-3-0-sfuma-la-final-four",
+      "titolo": "Cisterna Volley, la Lube passa 3-0: sfuma la Final Four",
+      "anteprima": "I pontini escono ai quarti di finale dopo una gara in salita. Ora l'attenzione si sposta sul campionato e sugli scontri diretti per la salvezza",
+      "data": "2026-12-31",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
       "comuni": [
         "cisterna-di-latina"
       ]
@@ -69,6 +153,30 @@ window.M5S_RASSEGNA = {
       "logo": "img/testate/frosinonetoday.png",
       "comuni": [
         "ceccano"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/capodanno-maxi-sequestro-di-botti-illegali-due-denunce-a-cisterna",
+      "titolo": "Capodanno, maxi sequestro di botti illegali: due denunce a Cisterna",
+      "anteprima": "Scoperti dalla Guardia di Finanza una rivendita e un deposito abusivi: denunciati i due titolari per vendita illegale",
+      "data": "2026-12-31",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
+    {
+      "url": "https://ilcaffe.tv/articolo/269942/aprilia-scoperta-una-discarica-abusiva-con-rifiuti-pericolosi-sequestrata-larea-e-denunciato-il-responsabile",
+      "titolo": "Aprilia, scoperta una discarica abusiva con rifiuti pericolosi: sequestrata l’area e denunciato il responsabile",
+      "anteprima": "Nel corso di una serie di controlli finalizzati alla tutela ambientale, i Carabinieri Forestali di Cisterna di Latina hanno individuato, in un terreno privato situato in località La Cogna, nel territorio di Aprilia, una discarica abusiva con…",
+      "data": "2026-12-31",
+      "testata": "ilcaffe",
+      "testataNome": "Il Caffè",
+      "logo": "img/testate/ilcaffe.png",
+      "comuni": [
+        "cisterna-di-latina"
       ]
     },
     {
