@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-30T23:09:07+01:00",
+  "aggiornato": "2026-12-31T12:03:01+01:00",
   "giorni": 60,
   "fonti": [
     {
@@ -12,7 +12,7 @@
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 8
+      "nuove": 9
     },
     {
       "id": "ilcaffe",
@@ -34,6 +34,30 @@
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinacorriere.it/terracina-spaccio-al-quartiere-capanne-in-carcere-due-uomini",
+      "titolo": "Terracina, spaccio al quartiere Capanne: in carcere due uomini",
+      "anteprima": "Due arresti dopo un’indagine su una piazza di droga strutturata",
+      "data": "2026-12-31",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "terracina"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/sport/volley/coppa-italia-lube-cisterna-3-0-tabellini-30-dicembre-2026.html",
+      "titolo": "Coppa Italia: niente da fare per il Cisterna Volley, la Lube si qualifica per la final four",
+      "anteprima": "Pontini sconfitti in tre set a Civitanova, alla loro seconda partecipazione ai quarti di finale nella storia del club. Ora la testa è di nuovo tuta sul campionato",
+      "data": "2026-12-31",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
     {
       "url": "https://www.frosinonetoday.it/attualita/ceccano-raccolta-differenziata-cimitero-nuovo-servizio-2027.html",
       "titolo": "Ceccano, la raccolta differenziata arriva anche al cimitero: nuovo servizio dal 2027",
