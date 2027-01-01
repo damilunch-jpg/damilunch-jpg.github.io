@@ -1,13 +1,13 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2026-12-31T19:49:25+01:00",
+  "aggiornato": "2027-01-01T01:42:13+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 5
+      "nuove": 6
     },
     {
       "id": "latinacorriere",
@@ -25,7 +25,7 @@ window.M5S_RASSEGNA = {
       "id": "h24notizie",
       "nome": "H24 Notizie",
       "esito": "ok",
-      "nuove": 7
+      "nuove": 6
     },
     {
       "id": "frosinonetoday",
@@ -55,6 +55,18 @@ window.M5S_RASSEGNA = {
       "testata": "h24notizie",
       "testataNome": "H24 Notizie",
       "logo": "img/testate/h24notizie.ico",
+      "comuni": [
+        "terracina"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/cronaca/controlli-carabinieri-feste-natale-capodanno-terracina.html",
+      "titolo": "Stretta dei carabinieri per le festività: nel mirino droga, alcol e fuochi illegali",
+      "anteprima": "Rafforzati i servizi in queste settimane anche a Terracina; identificate 137 persone e controllati 77 veicoli",
+      "data": "2026-12-31",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
       "comuni": [
         "terracina"
       ]
