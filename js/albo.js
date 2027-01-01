@@ -1,6 +1,6 @@
 /* Generato da scripts/sync_albo.py. Elenco degli atti letti dagli albi pretori. */
 window.M5S_ALBO = {
-  "aggiornato": "2027-01-01T06:45:45+01:00",
+  "aggiornato": "2027-01-01T09:41:39+01:00",
   "comuni": {
     "cori": {
       "ok": true,
@@ -445,7 +445,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Il portale dell'albo segnala una manutenzione in corso",
       "fonte": "https://servizionline.comune.sonnino.latina.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201895",
-      "aggiornato": "2027-01-01T06:45:45+01:00",
+      "aggiornato": "2027-01-01T09:41:39+01:00",
       "atti": []
     },
     "roccagorga": {
@@ -616,7 +616,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059016/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059016",
-      "aggiornato": "2027-01-01T06:45:33+01:00",
+      "aggiornato": "2027-01-01T09:41:31+01:00",
       "atti": [
         {
           "titolo": "ISTITUZIONE SOSPENSIONE TEMPORANEA DELLA CIRCOLAZIONE SU VIA G. MARCONI PER LAVORI MANUTENZIONE STRADALE",
@@ -674,7 +674,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059005",
-      "aggiornato": "2027-01-01T06:44:04+01:00",
+      "aggiornato": "2027-01-01T09:39:58+01:00",
       "atti": [
         {
           "titolo": "SETTORE 1 SERVIZI AL CITTADINO - ATTRIBUZIONE SPECIFICHE RESPONSABILITÀ. ANNO 2026.",
@@ -732,7 +732,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059028/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059028",
-      "aggiornato": "2027-01-01T06:44:04+01:00",
+      "aggiornato": "2027-01-01T09:39:58+01:00",
       "atti": [
         {
           "titolo": "Impegno di spesa \"Natale Setino 2026\" Enoteca La Botte s.r.l.s.",
@@ -881,7 +881,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile: il sito non ha risposto in tempo",
       "fonte": "https://www.halleyweb.com/c059019/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059019",
-      "aggiornato": "2027-01-01T06:45:33+01:00",
+      "aggiornato": "2027-01-01T09:41:31+01:00",
       "atti": [
         {
           "titolo": "Servizio di supporto all'attività dell'ufficio tributi - Mercurio Supporto Riscossioni SRL LIQUIDAZIONE cig : B59ED1F2F5",
@@ -1179,7 +1179,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.comunedisermoneta.it/c059027/mc/mc_p_ricerca.php",
-      "aggiornato": "2027-01-01T06:45:33+01:00",
+      "aggiornato": "2027-01-01T09:41:31+01:00",
       "atti": [
         {
           "titolo": "Procedimento Unico finalizzato al rilascio di Permesso di Costruire - Società FAITI IMMOBILIARE SRL - Determinazione di conclusione negativa della conferenza di servizi decisoria ex art. 14, co. 2, legge n. 241/1990 e smi - Forma semplificata e modalità asincrona",
@@ -1293,7 +1293,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_ricerca.php",
-      "aggiornato": "2027-01-01T06:45:33+01:00",
+      "aggiornato": "2027-01-01T09:41:31+01:00",
       "atti": [
         {
           "titolo": "AVVISO DI CONVOCAZIONE DEL CONSIGLIO COMUNALE - PROT. 5533/2026.",
