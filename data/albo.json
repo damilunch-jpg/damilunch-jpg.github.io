@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2027-01-01T09:41:39+01:00",
+  "aggiornato": "2027-01-01T11:57:32+01:00",
   "comuni": {
     "cori": {
       "ok": true,
@@ -444,7 +444,7 @@
       "esito": "errore",
       "errore": "Il portale dell'albo segnala una manutenzione in corso",
       "fonte": "https://servizionline.comune.sonnino.latina.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201895",
-      "aggiornato": "2027-01-01T09:41:39+01:00",
+      "aggiornato": "2027-01-01T11:57:32+01:00",
       "atti": []
     },
     "roccagorga": {
@@ -611,12 +611,19 @@
       ]
     },
     "norma": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://www.halleyweb.com/c059016/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059016",
-      "aggiornato": "2027-01-01T09:41:31+01:00",
+      "aggiornato": "2027-01-01T11:55:51+01:00",
       "atti": [
+        {
+          "titolo": "AVVISO DI DEPOSITO ATTO NELLA CASA COMUNALE NEI CONFRONTI DEL SIG. C.V.C.",
+          "data": "2026-12-31",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.halleyweb.com/c059016/mc/mc_p_dettaglio.php?id_pubbl=4930"
+        },
         {
           "titolo": "ISTITUZIONE SOSPENSIONE TEMPORANEA DELLA CIRCOLAZIONE SU VIA G. MARCONI PER LAVORI MANUTENZIONE STRADALE",
           "data": "2026-12-27",
@@ -658,71 +665,50 @@
           "tipo": "",
           "numero": "",
           "url": "https://www.halleyweb.com/c059016/mc/mc_p_dettaglio.php?id_pubbl=4924"
-        },
-        {
-          "titolo": "Liquidazione fattura n. 75_26 del 06/10/2026 del Direttore dell'Esecuzione del Contratto - Servizi di raccolta e trasporto dei rifiuti urbani del Comune di Norma per il mese di Luglio, Agosto e Settembre 2026. CIG: B9B0B640DO",
-          "data": "2026-10-06",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.halleyweb.com/c059016/mc/mc_p_dettaglio.php?id_pubbl=4923"
         }
       ]
     },
     "cisterna-di-latina": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059005",
-      "aggiornato": "2027-01-01T09:39:58+01:00",
+      "aggiornato": "2027-01-01T11:46:56+01:00",
       "atti": [
         {
-          "titolo": "SETTORE 1 SERVIZI AL CITTADINO - ATTRIBUZIONE SPECIFICHE RESPONSABILITÀ. ANNO 2026.",
-          "data": "2026-12-30",
+          "titolo": "Oggetto: Servizio di refezione scolastica a basso impatto ambientale - Ampliamento delle prestazioni per la fornitura di pasti aggiuntivi agli alunni e al personale docente avente diritto. Proroga tecnica per un periodo massimo di sei mesi dal 9 gennaio 2027, nelle more del nuovo affidamento. Impegni di spesa. Art. 106 del D.Lgs. n. 50/2016 e art. 226, comma 2, del D.Lgs. n. 36/2023. CIG 9400842C39.",
+          "data": "2026-12-31",
           "tipo": "",
           "numero": "",
-          "url": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=49284"
+          "url": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=49288"
         },
         {
-          "titolo": "Nulla osta definitivo e incondizionato al trasferimento per mobilità volontaria esterna di un dipendente nell'ambito della procedura indetta dal Comune di Latina.",
-          "data": "2026-12-30",
+          "titolo": "Indizione della procedura comparativa per la progressione ordinaria tra le aree, ai sensi dell'art. 52, comma 1-bis, del D.Lgs. n. 165/2001 e dell'art. 13 del CCNL Funzioni Locali del 23 febbraio 2026, riservata al personale dipendente per la copertura di n. 1 posto di Funzionario contabile e n. 1 posto di Funzionario di vigilanza, Area dei Funzionari e dell'Elevata Qualificazione. Approvazione dell'avviso e degli schemi di domanda.",
+          "data": "2026-12-31",
           "tipo": "",
           "numero": "",
-          "url": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=49281"
+          "url": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=49292"
         },
         {
-          "titolo": "Nulla osta definitivo e incondizionato al trasferimento per mobilità volontaria esterna di un dipendente nell'ambito della procedura indetta dal Comune di Latina.",
-          "data": "2026-12-30",
+          "titolo": "Individuazione delle posizioni di lavoro con specifiche responsabilità per l'anno 2026, approvazione dei punteggi e determinazione degli importi teorici delle relative indennità. Clausola di salvaguardia finanziaria.",
+          "data": "2026-12-31",
           "tipo": "",
           "numero": "",
-          "url": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=49280"
+          "url": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=49293"
         },
         {
-          "titolo": "Autorizzazione al Presidente della delegazione trattante per la sottoscrizione del Contratto decentrato integrativo parte normativa 2026/2028 e parte economica 2026 del personale non dirigente del Comparto Funzioni locali.",
-          "data": "2026-12-30",
+          "titolo": "GRADUATORIA DI MERITO PROCEDURA INTERPELLO ASMEL PER LA COPERTURA DI N.2 POSTI DI ISTRUTTORE DI VIGILANZA.",
+          "data": "2026-12-31",
           "tipo": "",
           "numero": "",
-          "url": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=49283"
+          "url": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=49294"
         },
         {
-          "titolo": "Approvazione dell'aggiornamento del Manuale di gestione documentale.",
-          "data": "2026-12-30",
+          "titolo": "Conferimento incarichi di specifiche responsabilità - Settori 3 e 5 - Anno 2026",
+          "data": "2026-12-31",
           "tipo": "",
           "numero": "",
-          "url": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=49279"
-        },
-        {
-          "titolo": "Accertamento Oneri concessori, Contributo straordinario L.R.10/2011, Sanzioni L.R.15/08 e Diritti d'istruttoria/segreteria - Pratiche Edilizie Servizio SUE/SUAP - per n.11 ditte - Versamenti effettuati su C/c postale n.1046349344 Dicembre 2026",
-          "data": "2026-12-30",
-          "tipo": "",
-          "numero": "",
-          "url": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=49285"
-        },
-        {
-          "titolo": "Modifiche puntuali al Regolamento per le progressioni tra le aree, approvato con deliberazione di Giunta comunale n. 295 del 15.12.2023, per l'adeguamento della disciplina delle progressioni ordinarie all'art. 52, comma 1-bis, del D.Lgs. n. 165/2001 e al vigente CCNL Funzioni Locali.",
-          "data": "2023-12-15",
-          "tipo": "",
-          "numero": "",
-          "url": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=49282"
+          "url": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=49290"
         }
       ]
     },
@@ -731,7 +717,7 @@
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059028/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059028",
-      "aggiornato": "2027-01-01T09:39:58+01:00",
+      "aggiornato": "2027-01-01T11:46:21+01:00",
       "atti": [
         {
           "titolo": "Impegno di spesa \"Natale Setino 2026\" Enoteca La Botte s.r.l.s.",
@@ -876,12 +862,19 @@
       ]
     },
     "priverno": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile: il sito non ha risposto in tempo",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://www.halleyweb.com/c059019/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059019",
-      "aggiornato": "2027-01-01T09:41:31+01:00",
+      "aggiornato": "2027-01-01T11:55:14+01:00",
       "atti": [
+        {
+          "titolo": "POSTA CERTIFICATA: Prot.: G698_30122026_1 - Comune: SO.G.E.T. spa - Richiesta affissione all'Albo Pretorio on-line ai sensi dell'art. 60 D.P.R. 29/09/73 n. 600",
+          "data": "2026-12-31",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=32138"
+        },
         {
           "titolo": "Servizio di supporto all'attività dell'ufficio tributi - Mercurio Supporto Riscossioni SRL LIQUIDAZIONE cig : B59ED1F2F5",
           "data": "2026-09-07",
@@ -937,13 +930,6 @@
           "tipo": "",
           "numero": "",
           "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=32131"
-        },
-        {
-          "titolo": "L.R. N. 24/2019. D.G.R. n. 442/2025 - Avviso pubblico finalizzato all'assegnazione di contributi a favore dei servizi culturali inseriti nelle organizzazioni regionali O.B.R., O.M.R. E O.A.R. per l'anno 2025 per attività e ammodernamento MUSEI di Priverno (Museo Archeologico Priverno - Museo Medievale Fossanova Parco Archeologico \"Privernum\" e Museo per la Matematica) Affidamento acquisto apparecchiature informatiche MUSEO ARCHEOLOGICO (Linea B voce B1) ditta Venditti Roberto di Priverno - CIG: ",
-          "data": "2026-02-19",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.halleyweb.com/c059019/mc/mc_p_dettaglio.php?id_pubbl=32128"
         },
         {
           "titolo": "SETTIMANA EUROPEA DELLO SPORT \"GIORNATA DELLO SPORT 2025\" DEL 14.09.2025 - 2^ LIQUIDAZIONE DI SPESA: SOCRATE SOCIETA' COOPERATIVA SOCIALE - CIG: B82EE05380",
@@ -1174,125 +1160,125 @@
       ]
     },
     "sermoneta": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "https://www.comunedisermoneta.it/c059027/mc/mc_p_ricerca.php",
-      "aggiornato": "2027-01-01T09:41:31+01:00",
+      "aggiornato": "2027-01-01T11:56:51+01:00",
       "atti": [
         {
-          "titolo": "Procedimento Unico finalizzato al rilascio di Permesso di Costruire - Società FAITI IMMOBILIARE SRL - Determinazione di conclusione negativa della conferenza di servizi decisoria ex art. 14, co. 2, legge n. 241/1990 e smi - Forma semplificata e modalità asincrona",
-          "data": "2026-12-30",
+          "titolo": "Attribuzioni delle funzioni di vice Segretario Comunale fino al 31/12/2027 alla dott.ssa Michela Francini",
+          "data": "2027-12-31",
           "tipo": "",
           "numero": "",
-          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29870"
+          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29876"
         },
         {
-          "titolo": "Delega alle funzioni di ufficiale di Stato Civile al dipendente Gianni Piccione",
-          "data": "2026-12-30",
+          "titolo": "Nomina della Responsabile dell'Area 5 PALOMBO Barbara e relativo conferimento dell'incarico di Elevata Qualificazione per il periodo dal 01/01/2027 e fino al 10/01/2027",
+          "data": "2027-01-01",
           "tipo": "",
           "numero": "",
-          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29865"
+          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29875"
         },
         {
-          "titolo": "Delega alle funzioni di ufficiale di Stato Civile al dipendente Carlotta Tora",
-          "data": "2026-12-30",
+          "titolo": "Nomina della Responsabile dell'Area 4 CASETI Giuseppe e relativo conferimento dell'incarico di Elevata Qualificazione per il periodo dal 01/01/2027 e fino al 31/12/2027",
+          "data": "2027-01-01",
           "tipo": "",
           "numero": "",
-          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29864"
+          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29874"
         },
         {
-          "titolo": "Affidamento diretto, ai sensi dell'art.50, comma 1, lett. b), del D.Lgs. n. 36/2023, dell'incarico professionale per la redazione della \"Nuova Variante Generale al PRG del Comune di Sermoneta\" e della relativa Valutazione Ambientale Strategica (VAS). Determinazione a contrarre, affidamento all'Arch. Francesco Nigro e contestuale impegno di spesa pluriennale sul Bilancio di Previsione 2026/2028 con attivazione del Fondo Pluriennale Vincolato (FPV). CIG: BE896C1DC8",
-          "data": "2026-12-30",
+          "titolo": "Nomina della Responsabile dell'Area 3 IANIRI Riccardo e relativo conferimento dell'incarico di Elevata Qualificazione per il periodo dal 01/01/2027 e fino al 31/12/2027",
+          "data": "2027-01-01",
           "tipo": "",
           "numero": "",
-          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29861"
+          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29873"
         },
         {
-          "titolo": "Ricognizione annuale della situazione gestionale dei servizi pubblici locali di rilevanza economica ai sensi dell'art. 30 del D.Lgs. 201/2022",
-          "data": "2026-12-29",
+          "titolo": "Nomina della Responsabile dell'Area 2 FRANCINI Michela e relativo conferimento dell'incarico di Elevata Qualificazione per il periodo dal 01/01/2027 e fino al 31/12/2027",
+          "data": "2027-01-01",
           "tipo": "",
           "numero": "",
-          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29862"
+          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29872"
         },
         {
-          "titolo": "Det. Impegno-Liquidazione per rilascio Patenti di Servizio Polizia Locale da parte della Prefettura di Latina",
-          "data": "2026-12-29",
+          "titolo": "Nomina del Responsabile dell'Area 1 SCRETI Alfredo e relativo conferimento dell'incarico di Elevata Qualificazione per il periodo dal 01/01/2027 e fino al 31/12/2027",
+          "data": "2027-01-01",
           "tipo": "",
           "numero": "",
-          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29869"
+          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29871"
         },
         {
-          "titolo": "Det. IMPEGNO SPESA ed Affidamento lavori di \" Interventi di manutenzione, stabilizzazione operativa e potenziamento del Sistema di Videosorveglianza Comunale )",
-          "data": "2026-12-29",
+          "titolo": "ISCRIZIONE NELLA LISTA DI LEVA DEI GIOVANI NATI NELL'ANNO2010",
+          "data": "2027-01-01",
           "tipo": "",
           "numero": "",
-          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29867"
+          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29738"
         },
         {
-          "titolo": "Det. IMPEGNO SPESA Fornitura segnaletica mobile su cavalletto",
-          "data": "2026-12-29",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29868"
-        },
-        {
-          "titolo": "D.LGS. 81/2008 - ART. 18 COMMA 1 - SERVIZIO TRIENNALE DI SORVEGLIANZA SANITARIA DEL PERSONALE DIPENDENTE DELL'ENTE / NOMINA DEL MEDICO COMPETENTE",
-          "data": "2026-12-29",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29858"
-        },
-        {
-          "titolo": "Approvazione concessione contributo in favore dell'Ass.ne Drago on Bike per attività sportiva del ciclismo",
-          "data": "2026-12-29",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29863"
-        },
-        {
-          "titolo": "Accordo di collaborazione scientifica e tecnica ai sensi dell'art. 15 della Legge 7 agosto 1990, n. 241 e dell'art. 7, comma 4, del D.Lgs. 31 marzo 2023, n. 36 tra il Comune di Sermoneta e l'Università degli Studi di Roma Tre - Dipartimento di Architettura (DIPAR), nell'ambito delle attività propedeutiche alla \"Nuova variante al PRG del Comune di Sermoneta\". Impegno di spesa complessivo con attivazione del Fondo Pluriennale Vincolato (FPV).",
-          "data": "2026-12-29",
-          "tipo": "",
-          "numero": "",
-          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29860"
-        },
-        {
-          "titolo": "Liquidazione performance anno 2025 - Dipendenti Area 6",
+          "titolo": "Inserimento temporaneo e precauzionale di un minore presso la Comunità Residenziale Educativa Formativa \"Il Monello\" di Monte San Giovanni Campano (FR). Assunzione impegno di spesa per il periodo dal 28/12/2026 al 30/06/2027",
           "data": "2026-12-28",
           "tipo": "",
           "numero": "",
-          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29859"
+          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29881"
         },
         {
-          "titolo": "Det. IMPEGNO SPESA Fornitura Stock n° 30 Transenne Stradali zincate con barra rifrangente ( Rif. Ditta Macchedil di Mantova)",
-          "data": "2026-12-23",
+          "titolo": "INDIZIONE CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI UN POSTO A TEMPO PIENO E INDETERMINATO NEL PROFILO FUNZIONARIO CONTABILE- AREA DEI FUNZIIONARI ED EQ - CCNL PERSONALE COMPARTO FUNZIONI LOCALI",
+          "data": "2026-12-28",
           "tipo": "",
           "numero": "",
-          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29866"
+          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29884"
         },
         {
-          "titolo": "Determina restituzione 50% cauzione pagamento sanzione art. 193/2 C.d.S. per avvenuta demolizione del veicolo a favore del Sig. BRAGA Cristian",
+          "titolo": "Prosecuzione inserimento in comunità alloggio residente in condizione di fragilità",
           "data": "2026-12-22",
           "tipo": "",
           "numero": "",
-          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29856"
+          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29882"
         },
         {
-          "titolo": "Det. LIQUIDAZIONE Rinnovo Polizza Infortunio Volontari ( n° 05 unità)",
-          "data": "2026-12-22",
+          "titolo": "Trasporto scolastico degli alunni con disabilità residenti nel Comune di Sermoneta e frequentanti le scuole secondarie di secondo grado o i percorsi triennali di IeFP. Anno scolastico 2025/2026. Impegno di spesa di  5.575,00 per contributi alle famiglie.",
+          "data": "2026-12-17",
           "tipo": "",
           "numero": "",
-          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29857"
+          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29879"
+        },
+        {
+          "titolo": "Liquidazione fattura elettronica n. 1594 del 17/12/2026 (Prot. n. 21999/2026) emessa dalla società \"Bioristoro Italia srl\", con sede in Roma, via Benedetto Stay, P.I. 01337360596, relativa al servizio di refezione scolastica, mese di novembre 2026.",
+          "data": "2026-12-17",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29880"
+        },
+        {
+          "titolo": "Liquidazione Performance annualità 2025 al personale dell'Area 1",
+          "data": "2026-12-16",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29878"
+        },
+        {
+          "titolo": "Integrazione della Determinazione Area 1 n. 278 del 13/11/2026 avente ad oggetto \"Procedura per l'attribuzione dei differenziali stipendiali ex art. 14 CCNL Funzioni Locali 16/11/2022 - Anno di decorrenza 2024. Approvazione delle graduatorie definitive e liquidazione arretrati anni 2024, 2025 e annualità corrente agli aventi diritto\" - Integrazione documentale per mancata allegazione delle graduatorie definitive",
+          "data": "2026-11-13",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29883"
+        },
+        {
+          "titolo": "Rettifica per mero errore materiale della Determinazione Area 1 n. 232 del 10/09/2026 e contestuale integrazione dell'impegno di spesa in assunto - CIG BCF03B95D4.",
+          "data": "2026-09-10",
+          "tipo": "",
+          "numero": "",
+          "url": "https://www.comunedisermoneta.it/c059027/mc/mc_p_dettaglio.php?id_pubbl=29877"
         }
       ]
     },
     "rocca-massima": {
-      "ok": false,
-      "esito": "errore",
-      "errore": "Fonte non raggiungibile",
+      "ok": true,
+      "esito": "atti",
+      "errore": "",
       "fonte": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_ricerca.php",
-      "aggiornato": "2027-01-01T09:41:31+01:00",
+      "aggiornato": "2027-01-01T11:57:22+01:00",
       "atti": [
         {
           "titolo": "AVVISO DI CONVOCAZIONE DEL CONSIGLIO COMUNALE - PROT. 5533/2026.",
