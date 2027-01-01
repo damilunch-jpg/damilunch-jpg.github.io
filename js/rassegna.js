@@ -1,19 +1,19 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2027-01-01T01:42:13+01:00",
+  "aggiornato": "2027-01-02T00:43:37+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 6
+      "nuove": 5
     },
     {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 8
+      "nuove": 9
     },
     {
       "id": "ilcaffe",
@@ -35,6 +35,30 @@ window.M5S_RASSEGNA = {
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinacorriere.it/priverno-maremmano-randagio-aggredisce-cagnolino-e-padrone",
+      "titolo": "Priverno, maremmano randagio aggredisce cagnolino e padrone",
+      "anteprima": "Intervengono le Guardie Zoofile Vigiles FIPSAS e il personale veterinario della ASL. L'animale molto aggressivo è stato trasferito presso il canile",
+      "data": "2027-01-01",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "priverno"
+      ]
+    },
+    {
+      "url": "https://www.latinatoday.it/politica/piano-triennale-opere-pubbliche-sermoneta.html",
+      "titolo": "Piano triennale delle opere pubbliche: investimenti per scuole, viabilità e impianti sportivi",
+      "anteprima": "A Sermoneta oltre 11,5 milioni di euro per le opere pubbliche e 3,9 milioni per beni e servizi",
+      "data": "2027-01-01",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "sermoneta"
+      ]
+    },
     {
       "url": "https://www.latinacorriere.it/terracina-spaccio-al-quartiere-capanne-in-carcere-due-uomini",
       "titolo": "Terracina, spaccio al quartiere Capanne: in carcere due uomini",
