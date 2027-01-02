@@ -1,25 +1,25 @@
 /* Generato da scripts/sync_rassegna.py. Anteprime prese solo dal campo description/summary del feed. */
 window.M5S_RASSEGNA = {
-  "aggiornato": "2027-01-02T00:43:37+01:00",
+  "aggiornato": "2027-01-02T15:33:44+01:00",
   "giorni": 60,
   "fonti": [
     {
       "id": "latinatoday",
       "nome": "Latina Today",
       "esito": "ok",
-      "nuove": 5
+      "nuove": 4
     },
     {
       "id": "latinacorriere",
       "nome": "Latina Corriere",
       "esito": "ok",
-      "nuove": 9
+      "nuove": 7
     },
     {
       "id": "ilcaffe",
       "nome": "Il Caffè",
       "esito": "ok",
-      "nuove": 1
+      "nuove": 0
     },
     {
       "id": "h24notizie",
@@ -31,10 +31,34 @@ window.M5S_RASSEGNA = {
       "id": "frosinonetoday",
       "nome": "Frosinone Today",
       "esito": "ok",
-      "nuove": 2
+      "nuove": 1
     }
   ],
   "notizie": [
+    {
+      "url": "https://www.latinatoday.it/attualita/raccolta-fondi-legambiente-terracina-animalhelp.html",
+      "titolo": "Raccolta fondi nella quarta edizione di Legambiente Terracina Alimalhelp",
+      "anteprima": "Legambiente chiede maggiore impegno al Comune per la cura e il benessere degli animali",
+      "data": "2027-01-02",
+      "testata": "latinatoday",
+      "testataNome": "Latina Today",
+      "logo": "img/testate/latinatoday.png",
+      "comuni": [
+        "terracina"
+      ]
+    },
+    {
+      "url": "https://www.latinacorriere.it/benacquista-vincere-con-montecatini-per-un-posto-nelle-final-four-di-coppa",
+      "titolo": "Benacquista, vincere con Montecatini per un posto nelle Final Four di Coppa",
+      "anteprima": "Domani al Palasport di Cisterna la diciassettesima e ultima del girone d'andata. La carica di Nikolic",
+      "data": "2027-01-02",
+      "testata": "latinacorriere",
+      "testataNome": "Latina Corriere",
+      "logo": "img/testate/latinacorriere.png",
+      "comuni": [
+        "cisterna-di-latina"
+      ]
+    },
     {
       "url": "https://www.latinacorriere.it/priverno-maremmano-randagio-aggredisce-cagnolino-e-padrone",
       "titolo": "Priverno, maremmano randagio aggredisce cagnolino e padrone",
