@@ -1,13 +1,13 @@
 /* Generato da scripts/sync_albo.py. Elenco degli atti letti dagli albi pretori. */
 window.M5S_ALBO = {
-  "aggiornato": "2027-01-01T11:57:32+01:00",
+  "aggiornato": "2027-01-02T04:24:12+01:00",
   "comuni": {
     "cori": {
       "ok": true,
       "esito": "atti",
       "errore": "",
       "fonte": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1233954",
-      "aggiornato": "2027-01-01T04:42:12+01:00",
+      "aggiornato": "2027-01-02T04:14:43+01:00",
       "atti": [
         {
           "titolo": "VARIAZIONE COMPENSATIVA. ART.175 DEL D.LGS. N.267/2000 C. 5-QUARTER, LETT. A) (DETERMINA/2026/1170/31-12-2026)( AREA 1- ECONOMICO - FINANZIARIA - 170)",
@@ -226,7 +226,7 @@ window.M5S_ALBO = {
       "esito": "atti",
       "errore": "",
       "fonte": "https://servizionline.comune.bassiano.lt.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200145",
-      "aggiornato": "2027-01-01T04:47:23+01:00",
+      "aggiornato": "2027-01-02T04:15:12+01:00",
       "atti": [
         {
           "titolo": "TRASPORTO SCOLASTICO AS 2026/20267 STUDENTI CON DISABILITÀ II° CICLO – IMPEGNO DI SPESA (DETERMINA/2026/343/31-12-2026)(AFFARI GENERALI - 99)",
@@ -445,7 +445,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Il portale dell'albo segnala una manutenzione in corso",
       "fonte": "https://servizionline.comune.sonnino.latina.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201895",
-      "aggiornato": "2027-01-01T11:57:32+01:00",
+      "aggiornato": "2027-01-02T04:24:12+01:00",
       "atti": []
     },
     "roccagorga": {
@@ -453,7 +453,7 @@ window.M5S_ALBO = {
       "esito": "atti",
       "errore": "",
       "fonte": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_roccagorga/",
-      "aggiornato": "2027-01-01T04:50:02+01:00",
+      "aggiornato": "2027-01-02T04:22:57+01:00",
       "atti": [
         {
           "titolo": "ORDINANZA AREA VIGILANZA n. 71 del 30.12.2026",
@@ -596,13 +596,6 @@ window.M5S_ALBO = {
           "url": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_roccagorga/delibere/2026/Pratica_1797616634400/"
         },
         {
-          "titolo": "DELIBERAZIONE DELLA GIUNTA COMUNALE N.101 DEL 16-12-2026 AVENTE AD OGGETTO: AVVISO NOVEMBRE 2026 PER “INTERVENTI DI MANUTENZIONE STRAORDINARIA” IN FAVORE DELLA VIABILITÀ RURALE, PREVISTI DALL’ART. 7 DELLA LEGGE REGIONALE N. 22/2024, PER STRADE SOGGETTE A PUBBLICO TRANSITO, CLASSIFICATE VICINALI, AI SENSI DELL’ARTICOLO 2 DEL DECRETO LEGISLATIVO 30 APRILE 1992, N. 285 (NUOVO CODICE DELLA STRADA) E SUCCESSIVE MODIFICHE E DELL’ARTICOLO 2 DELLA LEGGE REGIONALE 18 GIUGNO 1980, N. 72. (NORME RELATIVE A",
-          "data": "2026-12-16",
-          "tipo": "Delibere",
-          "numero": "101",
-          "url": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_roccagorga/delibere/2026/Pratica_1797433961539/"
-        },
-        {
           "titolo": "Pubblicazione avviso deposito del motociclo, di colore blu, marca Yamaha, modello Majesty, targato AF29968 presso custode acquirente convenzionato",
           "data": "2026-12-09",
           "tipo": "Avvisi",
@@ -616,7 +609,7 @@ window.M5S_ALBO = {
       "esito": "atti",
       "errore": "",
       "fonte": "https://www.halleyweb.com/c059016/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059016",
-      "aggiornato": "2027-01-01T11:55:51+01:00",
+      "aggiornato": "2027-01-02T04:15:53+01:00",
       "atti": [
         {
           "titolo": "AVVISO DI DEPOSITO ATTO NELLA CASA COMUNALE NEI CONFRONTI DEL SIG. C.V.C.",
@@ -674,7 +667,7 @@ window.M5S_ALBO = {
       "esito": "atti",
       "errore": "",
       "fonte": "https://cisterna-di-latina.halleyweb.it/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059005",
-      "aggiornato": "2027-01-01T11:46:56+01:00",
+      "aggiornato": "2027-01-02T04:01:33+01:00",
       "atti": [
         {
           "titolo": "Oggetto: Servizio di refezione scolastica a basso impatto ambientale - Ampliamento delle prestazioni per la fornitura di pasti aggiuntivi agli alunni e al personale docente avente diritto. Proroga tecnica per un periodo massimo di sei mesi dal 9 gennaio 2027, nelle more del nuovo affidamento. Impegni di spesa. Art. 106 del D.Lgs. n. 50/2016 e art. 226, comma 2, del D.Lgs. n. 36/2023. CIG 9400842C39.",
@@ -718,7 +711,7 @@ window.M5S_ALBO = {
       "esito": "errore",
       "errore": "Fonte non raggiungibile",
       "fonte": "https://www.halleyweb.com/c059028/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059028",
-      "aggiornato": "2027-01-01T11:46:21+01:00",
+      "aggiornato": "2027-01-02T04:01:02+01:00",
       "atti": [
         {
           "titolo": "Impegno di spesa \"Natale Setino 2026\" Enoteca La Botte s.r.l.s.",
@@ -867,7 +860,7 @@ window.M5S_ALBO = {
       "esito": "atti",
       "errore": "",
       "fonte": "https://www.halleyweb.com/c059019/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c059019",
-      "aggiornato": "2027-01-01T11:55:14+01:00",
+      "aggiornato": "2027-01-02T04:09:50+01:00",
       "atti": [
         {
           "titolo": "POSTA CERTIFICATA: Prot.: G698_30122026_1 - Comune: SO.G.E.T. spa - Richiesta affissione all'Albo Pretorio on-line ai sensi dell'art. 60 D.P.R. 29/09/73 n. 600",
@@ -946,7 +939,7 @@ window.M5S_ALBO = {
       "esito": "atti",
       "errore": "",
       "fonte": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00034611",
-      "aggiornato": "2027-01-01T04:33:52+01:00",
+      "aggiornato": "2027-01-02T04:14:12+01:00",
       "atti": [
         {
           "titolo": "VARIAZIONE AL BILANCIO DI PREVISIONE 2026-2028 ESERCIZIO 2026 - UTILIZZO ANTICIPAZIONE DI TESORERIA. (DETERMINA/2026/389/31-12-2026)",
@@ -1165,7 +1158,7 @@ window.M5S_ALBO = {
       "esito": "atti",
       "errore": "",
       "fonte": "https://www.comunedisermoneta.it/c059027/mc/mc_p_ricerca.php",
-      "aggiornato": "2027-01-01T11:56:51+01:00",
+      "aggiornato": "2027-01-02T04:17:50+01:00",
       "atti": [
         {
           "titolo": "Attribuzioni delle funzioni di vice Segretario Comunale fino al 31/12/2027 alla dott.ssa Michela Francini",
@@ -1279,7 +1272,7 @@ window.M5S_ALBO = {
       "esito": "atti",
       "errore": "",
       "fonte": "http://www.comune.roccamassima.latina.it/c059022/mc/mc_p_ricerca.php",
-      "aggiornato": "2027-01-01T11:57:22+01:00",
+      "aggiornato": "2027-01-02T04:18:23+01:00",
       "atti": [
         {
           "titolo": "AVVISO DI CONVOCAZIONE DEL CONSIGLIO COMUNALE - PROT. 5533/2026.",
@@ -1337,8 +1330,15 @@ window.M5S_ALBO = {
       "esito": "atti",
       "errore": "",
       "fonte": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597",
-      "aggiornato": "2027-01-01T04:55:11+01:00",
+      "aggiornato": "2027-01-02T04:24:04+01:00",
       "atti": [
+        {
+          "titolo": "FORMAZIONE DELLA LISTA DI LEVA DEI GIOVANI NATI NELL'ANNO 2010",
+          "data": "2027-01-01",
+          "tipo": "Manifesti del Comune",
+          "numero": "1/2027",
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21672"
+        },
         {
           "titolo": "SERVIZIO DI ACCOGLIENZA ED INTEGRAZIONE SAI. PROSECUZIONE DEL SERVIZIO PERIODO 1/01/2027 - 28/02/2027 AI SENSI DEL D. M. N. 62362 DEL 21/12/2026. ACCERTAMENTO, IMPEGNO DI SPESA ED AFFIDAMENTO DEL SERVIZIO. CIG BE87F99DB (DETERMINA/2026/1471/31-12-2026)",
           "data": "2026-12-31",
@@ -1522,13 +1522,6 @@ window.M5S_ALBO = {
           "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21696"
         },
         {
-          "titolo": "IMPEGNO DI SPESA DI € 15.000,00 PER TRASFERIMENTO AL DISTRETTO SOCIALE B DI FROSINONE DEL SALDO RELATIVO ALLA COMPARTECIPAZIONE AL PAGAMENTO DELLA RETTA PER RSA E STRUTTURE RIABILITATIVE E DI MANTENIMENTO - ANNO 2026 (DETERMINA/2026/1453/23-12-2026)",
-          "data": "2026-12-23",
-          "tipo": "Determine",
-          "numero": "2219/2026",
-          "url": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n201597&w3cbt=S&StwEvent=91000302&IdMePubblica=21693"
-        },
-        {
           "titolo": "CONCESSIONE PATROCINIO ONEROSO IN FAVORE DELLA \"PRO LOCO DI CECCANO\" PER LA REALIZZAZIONE DELLE ATTIVITÀ PROGETTUALI \"BOTTEGA DI BABBO NATALE\" (PERIODO TEMPORALE DAL 19.12.2026 AL 06.01.2027) IN ESECUZIONE DELLA DELIBERAZIONE DI GIUNTA COMUNALE N. 322 DEL 17.12.2026. LI-QUIDAZIONE ANTICIPAZIONE SUL CONTRIBUTO ECONOMICO ASSEGNATO. (DETERMINA/2026/1455/23-12-2026)",
           "data": "2026-12-23",
           "tipo": "Determine",
@@ -1556,7 +1549,7 @@ window.M5S_ALBO = {
       "esito": "atti",
       "errore": "",
       "fonte": "https://comune.lenola.lt.it/albo-pretorio",
-      "aggiornato": "2027-01-01T04:47:46+01:00",
+      "aggiornato": "2027-01-02T04:16:42+01:00",
       "atti": [
         {
           "titolo": "Determinazione n 303 del 28.12.2026-Progetto di potenziamento della raccolta differenziata dei rifiuti urbani-Ampliamento ed adeguamento dell'Ecocentro comunale. CUP D31E24000210006-Rendicontazione delle spese ammesse, sostenute, liquidate e quietanziate.",
@@ -1746,27 +1739,6 @@ window.M5S_ALBO = {
           "tipo": "Atti di Liquidazione",
           "numero": "2026001410",
           "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/2373862/pubblicazioni/3705219-atto-liquidazione-n-14-11-12-2026"
-        },
-        {
-          "titolo": "Determinazione n 56 del 03.12.2026- Accertamenti per mancato o insufficiente versamento I.M.U. ANNO 2021.",
-          "data": "2026-12-17",
-          "tipo": "Determinazioni",
-          "numero": "2026001405",
-          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/1977859/pubblicazioni/3701737-determinazione-n-56-03-12-2026-accertamenti"
-        },
-        {
-          "titolo": "Convocazione del Consiglio Comunale del 29 Dicembre 2026 ore 18:00 in sessione ordinaria, in videoconferenza, con modalità mista (Modalità di trasmissione in diretta STREAMING sulla pagina FB Comune di Lenola).",
-          "data": "2026-12-17",
-          "tipo": "Convocazioni Consiglio Comunale",
-          "numero": "2026001403",
-          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/2263412/pubblicazioni/3701673-convocazione-consiglio-comunale-sessione"
-        },
-        {
-          "titolo": "Avviso convocazione del Consiglio Comunale del 29 Dicembre 2026 ore 18:00 in sessione ordinaria, in videoconferenza, con modalità mista (Modalità di trasmissione in diretta STREAMING sulla pagina FB Comune di Lenola).",
-          "data": "2026-12-17",
-          "tipo": "Avvisi",
-          "numero": "2026001404",
-          "url": "https://comune.lenola.lt.it/albo-pretorio/tipologie/1977861/pubblicazioni/3701676-avviso-convocazione-consiglio-comunale-sessione"
         }
       ]
     },
@@ -1775,77 +1747,77 @@ window.M5S_ALBO = {
       "esito": "atti",
       "errore": "",
       "fonte": "https://www.comune.montesanbiagio.lt.it/EG0/EGHOMEPAGE.HBL?ss=1&F=MC09&en=eg255&freeze=1",
-      "aggiornato": "2027-01-01T04:31:35+01:00",
+      "aggiornato": "2027-01-02T04:13:40+01:00",
       "atti": [
         {
           "titolo": "Avviso manifesto lista leva",
           "data": "2027-01-01",
           "tipo": "AVVISO",
           "numero": "",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCO059129.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCO076624.pdf"
         },
         {
           "titolo": "TRASPORTO SCOLASTICO DISABILI II CICLIO - ANNO SCOLASTICO 2026/2027 IMPEGNO DI SPESA E AFFIDAMENTO DIRETTO AI SENSI DELL'ART. 50, COMMA 1, LETT. B) DEL D.LGS. N. 36/2023 E S.M.I. - SERVIZIO DI (R.D.O. MEPA N. 7072494).",
           "data": "2026-12-31",
           "tipo": "DETERMINE",
           "numero": "211/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCO059186.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCO076678.pdf"
         },
         {
           "titolo": "INTERVENTI DI ACCESSIBILITÀ E LA RIQUALIFICAZIONE DELLA LOCALITÀ CASTELLO MEDIANTE MESSA IN SICUREZZA VERSANTE SOVRASTANTE - LOTTO DI COMPLETAMENTO\". CUP: G67H22002230001. RETTIFICA DETERMINAZIONE N. 329 DEL 07-08-2026",
           "data": "2026-12-31",
           "tipo": "DETERMINE",
           "numero": "428/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCO059264.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCO076753.pdf"
         },
         {
           "titolo": "AFFIDAMENTO DIRETTO AI SENSI DELL'ART. 50, COMMA 1, LETT. B), DEL D.LGS. N. 36/2023 PER LA FORNITURA DI N.269 NUMERI CIVICI ESTERNI (CPV 44423460-3) A FAVORE DI CONTESTABILE SRL. IMPEGNO DI SPESA. ID AFFIDAMENTO DIRETTO MEPA: 7059621 - CIG: BE7704CF69",
           "data": "2026-12-31",
           "tipo": "DETERMINE",
           "numero": "78/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCO059211.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCO076703.pdf"
         },
         {
           "titolo": "AFFIDAMENTO DEL SERVIZIO DI MONITORAGGIO FONDI PNRR SU PORTALE REGis - N. 1 CUP - ANNUALITA' 2026 - IMPEGNO DI SPESA - LAVORI DI MESSA IN SICUREZZA PER RISCHIO SISMICO CIMITERO COMUNALE - LOTTO 1\" - CUP G68H22000710001 - CIG BDF9FD26FA",
           "data": "2026-12-31",
           "tipo": "DETERMINE",
           "numero": "422/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCO059322.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCO076814.pdf"
         },
         {
           "titolo": "AFFIDAMENTO DEL SERVIZIO DI MONITORAGGIO FONDI PNRR SU PORTALE REGis - N. 1 CUP - ANNUALITA' 2026 - IMPEGNO DI SPESA - INTERVENTI PER L'ACCESSIBILITA' E LA RIQUALIFICAZIONE DELLA LOCALITA' CASTELLO MEDIANTE MESSA IN SICUREZZA VERSANTE SOVRASTANTE - LOTTO DI COMPLETAMENTO - CUP G67H22002230001 - CIG BDF9CF4942",
           "data": "2026-12-31",
           "tipo": "DETERMINE",
           "numero": "423/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCO059293.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCO076785.pdf"
         },
         {
           "titolo": "ADEGUAMENTO DELLE PREVISIONI RIGUARDANTI LE PARTITE DI GIRO, LE OPERAZIONI PER CONTO TERZI E LE ANTICIPAZIONI DI TESORERIA (ART. 175, COMMA 5-QUATER, LETT. E), D.LGS. N.267/2000)",
           "data": "2026-12-31",
           "tipo": "DETERMINE",
           "numero": "29/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCO059236.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCO076728.pdf"
         },
         {
           "titolo": "\"PNRR - AVVISO PUBBLICO 1/2022 - D.DIRETTORIALE N. 98 DEL 09/05/2022. INTERVENTO DENOMINATO \"RIQUALIFICAZIONE IMMOBILE PUBBLICO PER LA REALIZZAZIONE DI UN HOUSING FIRST\" (MISSIONE 5 \"INCLUSIONE E COESIONE\", INVESTIMENTO 1.3.1 POVERTÀ ESTREMA - HOUSING FIRST).\" - DETERMINAZIONE INCENTIVI FUNZIONI TECNICHE",
           "data": "2026-12-31",
           "tipo": "DETERMINE",
           "numero": "350/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCO059347.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCO076839.pdf"
         },
         {
           "titolo": "\"PNRR - AVVISO PUBBLICO 1/2022 - D.DIRETTORIALE N. 98 DEL 09/05/2022. INTERVENTO DENOMINATO \"RIQUALIFICAZIONE IMMOBILE PUBBLICO PER LA REALIZZAZIONE DI UN HOUSING FIRST\" (MISSIONE 5 \"INCLUSIONE E COESIONE\", INVESTIMENTO 1.3.1 POVERTÀ ESTREMA - HOUSING FIRST).\" - APPROVAZIONE STATO FINALE E CERTIFICATO DI REGOLARE ESECUZIONE",
           "data": "2026-12-31",
           "tipo": "DETERMINE",
           "numero": "297/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCO059388.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCO076880.pdf"
         },
         {
           "titolo": "\"LUMINARIE NATALIZIE 2026/2027 - APPROVAZIONE DELL'ELENCO DEGLI OPERATORI ECONOMICI SPONSOR (CANALE A), PRESA VISIONE DELLE EROGAZIONI LIBERALI IN NATURA (CANALE C) E AGGIORNAMENTO DEL PIANO FINANZIARIO A SEGUITO DI DELIBERAZIONE G.C. N. 148 DEL 13/11/2026\".",
           "data": "2026-12-31",
           "tipo": "DELIBERE",
           "numero": "175/2026",
-          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCO059161.pdf"
+          "url": "https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCO076653.pdf"
         }
       ]
     }

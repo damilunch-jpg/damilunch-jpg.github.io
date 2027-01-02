@@ -1,5 +1,5 @@
 {
-  "giorno": "2027-01-01",
+  "giorno": "2027-01-02",
   "chiavi": [
     "bassiano|466/2026|2026-11-09",
     "bassiano|467/2026|2026-11-09",
@@ -93,6 +93,7 @@
     "bassiano|555/2026|2026-12-31",
     "bassiano|556/2026|2026-12-31",
     "bassiano|557/2026|2026-12-31",
+    "ceccano|1/2027|2027-01-01",
     "ceccano|1934/2026|2026-11-17",
     "ceccano|1935/2026|2026-11-17",
     "ceccano|1936/2026|2026-11-17",
@@ -1162,6 +1163,7 @@
     "monte-san-biagio|url|https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCO034545.pdf",
     "monte-san-biagio|url|https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCO034570.pdf",
     "monte-san-biagio|url|https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCO059129.pdf",
+    "monte-san-biagio|url|https://www.comune.montesanbiagio.lt.it/halley//ht/eg255/DOCO076624.pdf",
     "norma|url|https://www.halleyweb.com/c059016/mc/mc_p_dettaglio.php?id_pubbl=4841",
     "norma|url|https://www.halleyweb.com/c059016/mc/mc_p_dettaglio.php?id_pubbl=4842",
     "norma|url|https://www.halleyweb.com/c059016/mc/mc_p_dettaglio.php?id_pubbl=4843",
